@@ -1,14 +1,14 @@
 backend:
   name: github
-  repo: adamdejesus/absite-atlas
+  repo: adamdejesus/ABSITE-Atlas
   branch: main
 publish_mode: editorial_workflow
-media_folder: site/media
+media_folder: surgical-atlas/site/media
 public_folder: /media
 collections:
 - name: topics
   label: Mnemonic topics
-  folder: content/topics
+  folder: surgical-atlas/content/topics
   create: true
   format: json
   extension: json
