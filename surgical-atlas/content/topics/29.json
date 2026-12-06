@@ -1,0 +1,36 @@
+{
+  "id": "29",
+  "title": "Left-to-right cardiac shunts",
+  "cat": "Pediatrics",
+  "cue": "VAP",
+  "body": "VSD, ASD, PDA. Typically acyanotic initially with pulmonary overcirculation. Chronic pulmonary vascular disease may cause shunt reversal (Eisenmenger physiology).",
+  "qa": [
+    {
+      "question": "Expand VAP.",
+      "answer": "Ventricular septal defect, atrial septal defect, patent ductus arteriosus.",
+      "key": "0"
+    },
+    {
+      "question": "Are these usually cyanotic initially?",
+      "answer": "No.",
+      "key": "1"
+    },
+    {
+      "question": "What is late shunt reversal from pulmonary hypertension called?",
+      "answer": "Eisenmenger syndrome.",
+      "key": "2"
+    }
+  ],
+  "photos": [
+    "IMG_1422.jpeg"
+  ],
+  "related": [
+    "30",
+    "31"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

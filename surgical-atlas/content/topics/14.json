@@ -1,0 +1,35 @@
+{
+  "id": "14",
+  "title": "Splenectomy vaccines",
+  "cat": "Immunology",
+  "cue": "SHiN",
+  "body": "@T|Cue|Encapsulated organism|Vaccine\nS|Streptococcus pneumoniae|Pneumococcal\nHi|Haemophilus influenzae type b|Hib\nN|Neisseria meningitidis|MenACWY and MenB\n@end\nAsplenia increases risk from encapsulated organisms. Elective vaccination ideally ≥14 days before splenectomy; after urgent splenectomy follow local/CDC timing and prior vaccination history. Annual influenza and routine immunizations also matter.",
+  "qa": [
+    {
+      "question": "What is SHiN?",
+      "answer": "S. pneumoniae, H. influenzae b, N. meningitidis.",
+      "key": "0"
+    },
+    {
+      "question": "Which two meningococcal vaccine groups are needed?",
+      "answer": "MenACWY and MenB.",
+      "key": "1"
+    },
+    {
+      "question": "Why vaccinate after splenectomy?",
+      "answer": "Increased severe infection risk from encapsulated bacteria.",
+      "key": "2"
+    }
+  ],
+  "photos": [
+    "IMG_1416.jpeg"
+  ],
+  "related": [
+    "11"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

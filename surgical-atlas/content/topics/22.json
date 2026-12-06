@@ -1,0 +1,35 @@
+{
+  "id": "22",
+  "title": "Benzodiazepines vs barbiturates",
+  "cat": "Pharmacology",
+  "cue": "Ben likes it more frequently. Barb likes it to last longer.",
+  "body": "Both enhance GABA-A receptor-mediated chloride conductance. Classic board distinction: benzodiazepines increase frequency of opening; barbiturates increase duration. Barbiturates at higher concentrations can directly activate the receptor.",
+  "qa": [
+    {
+      "question": "Benzodiazepines increase what?",
+      "answer": "Frequency of GABA-A chloride channel opening.",
+      "key": "0"
+    },
+    {
+      "question": "Barbiturates increase what?",
+      "answer": "Duration of GABA-A chloride channel opening.",
+      "key": "1"
+    },
+    {
+      "question": "What receptor?",
+      "answer": "GABA-A.",
+      "key": "2"
+    }
+  ],
+  "photos": [
+    "IMG_1419.jpeg"
+  ],
+  "related": [
+    "6"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

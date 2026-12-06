@@ -1,0 +1,31 @@
+{
+  "id": "31",
+  "title": "Tetralogy of Fallot",
+  "cat": "Pediatrics",
+  "cue": "PROVe",
+  "body": "Pulmonary stenosis / RV outflow tract obstruction; Right ventricular hypertrophy; Overriding aorta; Ventricular septal defect. Degree of RVOT obstruction drives right-to-left shunting and cyanosis.",
+  "qa": [
+    {
+      "question": "Expand PROVe.",
+      "answer": "Pulmonic stenosis/RVOTO, RVH, overriding aorta, VSD.",
+      "key": "0"
+    },
+    {
+      "question": "What is the determinant of cyanosis severity?",
+      "answer": "Degree of RV outflow obstruction and consequent shunting.",
+      "key": "1"
+    }
+  ],
+  "photos": [
+    "IMG_1422.jpeg"
+  ],
+  "related": [
+    "29",
+    "30"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

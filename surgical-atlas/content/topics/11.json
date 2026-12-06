@@ -1,0 +1,45 @@
+{
+  "id": "11",
+  "title": "Hypersensitivity reactions",
+  "cat": "Immunology",
+  "cue": "ACID",
+  "body": "@T|Type|Cue|Mechanism|Example\nI|Anaphylaxis|IgE / mast cells|Anaphylaxis\nII|Cytotoxic / cell-targeted|IgG/IgM directed against cell surface or matrix|Graves (receptor stimulation)\nIII|Immune complex|Immune complex deposition|Serum sickness / SLE\nIV|Delayed|T-cell-mediated|Contact dermatitis\n@end\nOriginal type II wording “cell mediated” refers to antibody targeting cells; T-cell-mediated hypersensitivity is type IV. Graves is functional receptor stimulation, not necessarily cell destruction.",
+  "qa": [
+    {
+      "question": "Type I mechanism?",
+      "answer": "IgE-mediated mast cell activation.",
+      "key": "0"
+    },
+    {
+      "question": "Graves disease hypersensitivity?",
+      "answer": "Type II (antibody-mediated receptor stimulation).",
+      "key": "1"
+    },
+    {
+      "question": "Serum sickness?",
+      "answer": "Type III immune complex.",
+      "key": "2"
+    },
+    {
+      "question": "Contact dermatitis?",
+      "answer": "Type IV T-cell mediated.",
+      "key": "3"
+    },
+    {
+      "question": "Expand ACID.",
+      "answer": "Anaphylactic, cytotoxic/antibody-mediated, immune complex, delayed.",
+      "key": "4"
+    }
+  ],
+  "photos": [
+    "IMG_1414.jpeg"
+  ],
+  "related": [
+    "14"
+  ],
+  "note": "Type II antibody-mediated, not T-cell mediated; original ACID acronym preserved.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

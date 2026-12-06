@@ -1,0 +1,45 @@
+{
+  "id": "33",
+  "title": "Parathyroid anatomy",
+  "cat": "Endocrine",
+  "cue": "Quadrant diagram — superior lateral / inferior medial",
+  "body": "Original diagram: RLN vertical, inferior thyroid artery horizontal; superior PT superolateral and inferior PT inferomedial as a teaching schematic. More reliable surgical relationship: superior gland posterior/dorsal to RLN plane, inferior gland anterior/ventral. Superior arises fourth pharyngeal pouch; inferior third with thymus, migrates farther, more variable. Inferior thyroid artery is a key landmark and commonly provides blood supply. Gland location varies; not a fixed quadrant rule.",
+  "qa": [
+    {
+      "question": "Superior parathyroid embryology?",
+      "answer": "Fourth pharyngeal pouch.",
+      "key": "0"
+    },
+    {
+      "question": "Inferior parathyroid embryology?",
+      "answer": "Third pouch with thymus.",
+      "key": "1"
+    },
+    {
+      "question": "Which gland is posterior to RLN plane?",
+      "answer": "Superior typically.",
+      "key": "2"
+    },
+    {
+      "question": "Which is anterior?",
+      "answer": "Inferior typically.",
+      "key": "3"
+    },
+    {
+      "question": "Which migrates farther?",
+      "answer": "Inferior, more variable.",
+      "key": "4"
+    }
+  ],
+  "photos": [
+    "IMG_1426.jpeg"
+  ],
+  "related": [
+    "4"
+  ],
+  "note": "Quadrant schematic is an aid; anterior/posterior relationship to RLN is more dependable.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

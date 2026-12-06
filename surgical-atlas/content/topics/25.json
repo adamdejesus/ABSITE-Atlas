@@ -1,0 +1,36 @@
+{
+  "id": "25",
+  "title": "MELD score",
+  "cat": "GI / HPB",
+  "cue": "BIC",
+  "body": "@T|Version|Inputs\nOriginal MELD|Bilirubin, INR, creatinine\nMELD-Na|BIC + sodium\nMELD 3.0|BIC + sodium, albumin, adult sex adjustment; updated coefficients/interactions\n@end\nMELD uses objective laboratory data. Current US liver transplant allocation uses MELD 3.0 in applicable candidates. It is not the same as Child–Pugh; use validated calculator for clinical scoring.",
+  "qa": [
+    {
+      "question": "BIC?",
+      "answer": "Bilirubin, INR, creatinine.",
+      "key": "0"
+    },
+    {
+      "question": "What is added in MELD-Na?",
+      "answer": "Sodium.",
+      "key": "1"
+    },
+    {
+      "question": "What additional variables are included in MELD 3.0?",
+      "answer": "Albumin and sex adjustment, in addition to MELD-Na inputs.",
+      "key": "2"
+    }
+  ],
+  "photos": [
+    "IMG_1421.jpeg"
+  ],
+  "related": [
+    "26",
+    "5"
+  ],
+  "note": "Original BIC describes MELD, not MELD-Na; newer versions added.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

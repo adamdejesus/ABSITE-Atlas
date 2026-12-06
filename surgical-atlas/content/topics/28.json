@@ -1,0 +1,32 @@
+{
+  "id": "28",
+  "title": "Pentalogy of Cantrell",
+  "cat": "Pediatrics",
+  "cue": "SCOPeD",
+  "body": "Sternal anomaly, Cardiac anomaly, Omphalocele/supraumbilical abdominal wall defect, Pericardial defect, Diaphragmatic defect. Classic clue: supraumbilical omphalocele plus ectopia cordis. Ventral midline thoracoabdominal defects.",
+  "qa": [
+    {
+      "question": "Expand SCOPeD.",
+      "answer": "Sternal, cardiac, omphalocele, pericardial, diaphragmatic defects.",
+      "key": "0"
+    },
+    {
+      "question": "Classic visual clue?",
+      "answer": "Supraumbilical omphalocele and ectopia cordis.",
+      "key": "1"
+    }
+  ],
+  "photos": [
+    "IMG_1421.jpeg"
+  ],
+  "related": [
+    "29",
+    "30",
+    "31"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

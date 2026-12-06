@@ -1,0 +1,35 @@
+{
+  "id": "19",
+  "title": "Squamous cell lung cancer",
+  "cat": "Oncology",
+  "cue": "3 C’s",
+  "body": "Central lesion; Cigarettes (strong smoking association); Calcium (PTHrP-mediated hypercalcemia). Central location and cigarettes are clinical associations, not paraneoplastic syndromes themselves.",
+  "qa": [
+    {
+      "question": "Expand the 3 C’s.",
+      "answer": "Central, cigarettes, calcium.",
+      "key": "0"
+    },
+    {
+      "question": "Mechanism of hypercalcemia?",
+      "answer": "PTHrP secretion.",
+      "key": "1"
+    },
+    {
+      "question": "Which lung cancer classically causes this?",
+      "answer": "Squamous cell carcinoma.",
+      "key": "2"
+    }
+  ],
+  "photos": [
+    "IMG_1418.jpeg"
+  ],
+  "related": [
+    "18"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

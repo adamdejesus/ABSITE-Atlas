@@ -1,0 +1,36 @@
+{
+  "id": "27",
+  "title": "Crohn’s disease",
+  "cat": "GI / HPB",
+  "cue": "GUTS",
+  "body": "Granulomas (noncaseating, not always present); Ulceration; Transmural inflammation; Skip lesions. Transmural inflammation explains fistulas, fibrosis, strictures and abscesses. Distinguish from typically continuous mucosal ulcerative colitis.",
+  "qa": [
+    {
+      "question": "Expand GUTS.",
+      "answer": "Granulomas, ulceration, transmural inflammation, skip lesions.",
+      "key": "0"
+    },
+    {
+      "question": "What explains fistula formation?",
+      "answer": "Transmural inflammation.",
+      "key": "1"
+    },
+    {
+      "question": "Does lack of granulomas exclude Crohn?",
+      "answer": "No.",
+      "key": "2"
+    }
+  ],
+  "photos": [
+    "IMG_1421.jpeg"
+  ],
+  "related": [
+    "32",
+    "1-colon"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

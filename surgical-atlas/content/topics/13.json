@@ -1,0 +1,46 @@
+{
+  "id": "13",
+  "title": "Tumor lysis vs refeeding syndrome",
+  "cat": "Critical care",
+  "cue": "KPMg down (refeeding) · KPU up, Ca down (TLS)",
+  "body": "@T|Lab|Tumor lysis|Refeeding\nPotassium|↑|↓\nPhosphate|↑|↓\nMagnesium|Variable|↓\nCalcium|↓|Variable\nUric acid|↑|Not defining\n@end\nTumor lysis releases intracellular solutes and nucleic acid metabolites; phosphate binds calcium. Refeeding insulin drives K, P, Mg into cells, with increased thiamine demand. Original board listed high Mg for TLS; this is not a diagnostic hallmark. Clinical prevention/treatment depends on risk, renal function, electrolytes and nutrition.",
+  "qa": [
+    {
+      "question": "Classic four TLS abnormalities?",
+      "answer": "Hyperkalemia, hyperphosphatemia, hyperuricemia, hypocalcemia.",
+      "key": "0"
+    },
+    {
+      "question": "Three electrolytes that fall in refeeding?",
+      "answer": "K, phosphate, Mg.",
+      "key": "1"
+    },
+    {
+      "question": "Why calcium falls in TLS?",
+      "answer": "Hyperphosphatemia and calcium phosphate binding/precipitation.",
+      "key": "2"
+    },
+    {
+      "question": "Why electrolytes shift in refeeding?",
+      "answer": "Insulin-driven intracellular uptake.",
+      "key": "3"
+    },
+    {
+      "question": "Is hypermagnesemia defining TLS?",
+      "answer": "No.",
+      "key": "4"
+    }
+  ],
+  "photos": [
+    "IMG_1414.jpeg"
+  ],
+  "related": [
+    "12",
+    "8"
+  ],
+  "note": "Original KPMg for TLS corrected: uric acid rises and calcium falls; high Mg is not defining.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

@@ -1,0 +1,52 @@
+{
+  "id": "38",
+  "title": "Named hernias",
+  "cat": "Anatomy",
+  "cue": "Richter · Littre · Amyand · De Garengeot · Pantaloon",
+  "body": "@T|Hernia|Contents / relationship\nRichter|Only a portion of bowel wall (often antimesenteric)\nLittre|Meckel diverticulum\nAmyand|Appendix within inguinal hernia\nDe Garengeot|Appendix within femoral hernia\nPantaloon|Direct + indirect defects straddling inferior epigastric vessels\n@end\nRichter may strangulate without complete intestinal obstruction. Direct medial, indirect lateral to inferior epigastric vessels.",
+  "qa": [
+    {
+      "question": "Only part of bowel wall in hernia?",
+      "answer": "Richter.",
+      "key": "0"
+    },
+    {
+      "question": "Meckel diverticulum?",
+      "answer": "Littre.",
+      "key": "1"
+    },
+    {
+      "question": "Appendix in inguinal hernia?",
+      "answer": "Amyand.",
+      "key": "2"
+    },
+    {
+      "question": "Appendix in femoral hernia?",
+      "answer": "De Garengeot.",
+      "key": "3"
+    },
+    {
+      "question": "Simultaneous direct + indirect?",
+      "answer": "Pantaloon.",
+      "key": "4"
+    },
+    {
+      "question": "Why can Richter lack complete obstruction?",
+      "answer": "Only part of bowel circumference trapped.",
+      "key": "5"
+    }
+  ],
+  "photos": [
+    "IMG_1398.jpeg"
+  ],
+  "related": [
+    "36",
+    "37",
+    "39"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

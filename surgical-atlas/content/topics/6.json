@@ -1,0 +1,56 @@
+{
+  "id": "6",
+  "title": "Chemotherapy toxicities",
+  "cat": "Oncology",
+  "cue": "Chemo Tox Man",
+  "body": "@T|Body region|Cue|Drugs|Classic toxicity\nEars / kidneys|C|Cisplatin (carboplatin less)|Ototoxicity / nephrotoxicity\nLungs|B|Bleomycin / busulfan|Pulmonary fibrosis\nArms / peripheral nerves|V|Vincristine|Peripheral neuropathy\nHeart|TD|Trastuzumab / doxorubicin|Cardiotoxicity\nBladder|Cy|Cyclophosphamide (also ifosfamide)|Hemorrhagic cystitis\nMarrow|M56|Methotrexate / 5-FU / 6-MP|Myelosuppression\n@end\nCarboplatin especially thrombocytopenia/myelosuppression. MESNA binds acrolein in urine to help prevent cystitis with ifosfamide and high-dose cyclophosphamide. Oxaliplatin neuropathy/cold sensitivity; taxanes neuropathy/myelosuppression; fluoropyrimidines mucositis/diarrhea/myelosuppression. See GI regimen family for FLOT, FOLFOX and CAPOX.",
+  "qa": [
+    {
+      "question": "Cisplatin major toxicities?",
+      "answer": "Nephrotoxicity and ototoxicity.",
+      "key": "0"
+    },
+    {
+      "question": "Carboplatin distinctive toxicity?",
+      "answer": "Myelosuppression, especially thrombocytopenia.",
+      "key": "1"
+    },
+    {
+      "question": "Two B drugs causing lung fibrosis?",
+      "answer": "Bleomycin and busulfan.",
+      "key": "2"
+    },
+    {
+      "question": "V drug causing neuropathy?",
+      "answer": "Vincristine.",
+      "key": "3"
+    },
+    {
+      "question": "TD drugs associated with cardiotoxicity?",
+      "answer": "Trastuzumab and doxorubicin.",
+      "key": "4"
+    },
+    {
+      "question": "Drug causing hemorrhagic cystitis and prevention?",
+      "answer": "Cyclophosphamide/ifosfamide; MESNA when indicated.",
+      "key": "5"
+    },
+    {
+      "question": "M56?",
+      "answer": "Methotrexate, 5-FU, 6-MP; myelosuppression.",
+      "key": "6"
+    }
+  ],
+  "photos": [
+    "IMG_1405.jpeg"
+  ],
+  "related": [
+    "1",
+    "20"
+  ],
+  "note": "Original C grouping retained; clinical distinction for carboplatin added.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

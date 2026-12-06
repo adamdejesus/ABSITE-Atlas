@@ -1,0 +1,35 @@
+{
+  "id": "34",
+  "title": "Hand interosseous muscles",
+  "cat": "Anatomy",
+  "cue": "PAD / DAB",
+  "body": "Palmar interossei ADduct fingers toward middle finger; Dorsal interossei ABduct away. Ulnar nerve (deep motor branch). Original handwritten expansions were reversed; acronym correct and retained.",
+  "qa": [
+    {
+      "question": "PAD?",
+      "answer": "Palmar ADduct.",
+      "key": "0"
+    },
+    {
+      "question": "DAB?",
+      "answer": "Dorsal ABduct.",
+      "key": "1"
+    },
+    {
+      "question": "Innervation?",
+      "answer": "Ulnar nerve.",
+      "key": "2"
+    }
+  ],
+  "photos": [
+    "IMG_1419.jpeg"
+  ],
+  "related": [
+    "21"
+  ],
+  "note": "Original handwritten muscle actions reversed; PAD/DAB expansion corrected.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

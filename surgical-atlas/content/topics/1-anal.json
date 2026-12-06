@@ -1,0 +1,60 @@
+{
+  "id": "1-anal",
+  "title": "Anal squamous cell carcinoma",
+  "cat": "Oncology",
+  "cue": "2–5–Organ · Around / Beyond / Combined · Nigro first, APR last",
+  "body": "## Size not depth (AJCC version 9)\n@T|T|Definition|N0 M0|N1 M0\nT1|≤2 cm|I|IIB\nT2|>2 to ≤5 cm|IIA|IIB\nT3|>5 cm|IIIA|IIIA\nT4|Invades adjacent organ (vagina, urethra, bladder)|IIIB|IIIC\n@end\nSphincter, rectal wall, perianal skin and subcutaneous involvement alone do not make T4. HSIL is preinvasive; no Tis category for invasive staging in version 9. M1 = IV. Small with nodes stays II; big becomes III.\n## N geography\nN1a inguinal, mesorectal, superior rectal, internal iliac or obturator. N1b external iliac. N1c both. Inguinal nodes are regional for anal SCC.\n## Rx\nHSIL: local treatment/ablation. Selected T1N0 anal margin or superficially invasive tumors may be locally excised. Most invasive anal canal SCC T1–4 M0: definitive chemoradiation (5-FU + mitomycin + RT; capecitabine alternative). Complete response surveillance. Persistent/progressive or recurrent localized disease: salvage APR if resectable. Allow continued regression for months in responding tumors. M1: systemic therapy; FDA approved retifanlimab + carboplatin/paclitaxel in May 2025 for inoperable locally recurrent/metastatic anal canal SCC.",
+  "qa": [
+    {
+      "question": "2 cm anal SCC?",
+      "answer": "T1.",
+      "key": "0"
+    },
+    {
+      "question": "Exactly 5 cm anal SCC?",
+      "answer": "T2.",
+      "key": "1"
+    },
+    {
+      "question": "3 cm tumor with sphincter involvement alone?",
+      "answer": "T2.",
+      "key": "2"
+    },
+    {
+      "question": "1 cm tumor invading vagina?",
+      "answer": "T4.",
+      "key": "3"
+    },
+    {
+      "question": "3 cm with positive inguinal nodes, M0?",
+      "answer": "T2 N1a M0, stage IIB (version 9).",
+      "key": "4"
+    },
+    {
+      "question": "6 cm with regional nodes, M0?",
+      "answer": "T3 N1 M0, stage IIIA (version 9).",
+      "key": "5"
+    },
+    {
+      "question": "What is definitive treatment for most localized anal SCC?",
+      "answer": "5-FU/mitomycin chemoradiation.",
+      "key": "6"
+    },
+    {
+      "question": "What is salvage treatment for localized recurrence?",
+      "answer": "APR if resectable.",
+      "key": "7"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "1",
+    "1-rectum",
+    "6"
+  ],
+  "note": "Anal version 9 grouping verified against the American Cancer Society (revised November 2025). Older edition 8 tables differ.",
+  "parent": "1",
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

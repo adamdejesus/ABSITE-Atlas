@@ -1,0 +1,46 @@
+{
+  "id": "8",
+  "title": "Fractional excretion of sodium",
+  "cat": "Critical care",
+  "cue": "PUUP! Creatinine before sodium",
+  "body": "## Formula\nFeNa (%) = 100 × (plasma Cr × urine Na) / (urine Cr × plasma Na).\nPUUP = P U on top, U P on bottom; Cr before Na. <1% typically prerenal, 1–2% indeterminate, >2% suggests tubular injury. Diuretics, CKD and other causes of AKI may limit interpretation; do not use FeNa alone.",
+  "qa": [
+    {
+      "question": "What is the FeNa formula?",
+      "answer": "100 × Pcr × Una / (Ucr × Pna).",
+      "key": "0"
+    },
+    {
+      "question": "What is PUUP?",
+      "answer": "Plasma then urine in numerator; urine then plasma in denominator; creatinine first.",
+      "key": "1"
+    },
+    {
+      "question": "FeNa <1% classically?",
+      "answer": "Prerenal pattern.",
+      "key": "2"
+    },
+    {
+      "question": "FeNa >2% classically?",
+      "answer": "Suggests tubular injury in context.",
+      "key": "3"
+    },
+    {
+      "question": "Pcr 2, Ucr 100, PNa 140, UNa 20?",
+      "answer": "0.29%.",
+      "key": "4"
+    }
+  ],
+  "photos": [
+    "IMG_1408.jpeg"
+  ],
+  "related": [
+    "12",
+    "13"
+  ],
+  "note": "×100 added to the original formula to report percentage.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

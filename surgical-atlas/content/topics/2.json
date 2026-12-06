@@ -1,0 +1,48 @@
+{
+  "id": "2",
+  "title": "Siewert–Stein classification",
+  "cat": "Oncology",
+  "cue": "5–1–0–2–5",
+  "body": "## Tumor epicenter relative to GEJ\n@T|Type|Epicenter|Classic operation\nI|1–5 cm above|Esophagectomy\nII|1 cm above to 2 cm below|Esophagectomy or gastrectomy-based resection\nIII|2–5 cm below|Gastrectomy + distal esophagus and D2 nodes\n@end\nI distal esophageal; II true cardia/GEJ; III subcardial gastric adenocarcinoma. Type II approach depends on tumor extension, achievable margins and nodal drainage. Siewert classification is an anatomic location system, not TNM. AJCC 8: tumors involving GEJ with epicenter ≤2 cm into proximal stomach staged as esophageal, >2 cm staged as gastric.",
+  "qa": [
+    {
+      "question": "What is Siewert I?",
+      "answer": "Epicenter 1–5 cm above GEJ.",
+      "key": "0"
+    },
+    {
+      "question": "What is Siewert II?",
+      "answer": "1 cm above to 2 cm below GEJ.",
+      "key": "1"
+    },
+    {
+      "question": "What is Siewert III?",
+      "answer": "2–5 cm below GEJ.",
+      "key": "2"
+    },
+    {
+      "question": "Classic Siewert III operation?",
+      "answer": "Gastrectomy with distal esophageal resection and D2 nodes.",
+      "key": "3"
+    },
+    {
+      "question": "Is type II always esophagectomy?",
+      "answer": "No; approach depends on anatomy, margins and lymphadenectomy.",
+      "key": "4"
+    }
+  ],
+  "photos": [
+    "IMG_1362.jpeg",
+    "IMG_C88E1F59-CB24-4141-BBE8-CB9F1C724C75.jpeg"
+  ],
+  "related": [
+    "1-esophagus",
+    "1-stomach",
+    "24"
+  ],
+  "note": "Type II approach qualified; distance is tumor epicenter relative to GEJ.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

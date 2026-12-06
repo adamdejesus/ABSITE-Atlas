@@ -1,0 +1,40 @@
+{
+  "id": "20",
+  "title": "Testicular cancer chemotherapy",
+  "cat": "Oncology",
+  "cue": "Eradicate Ball Cancer",
+  "body": "Etoposide, Bleomycin, Cisplatin. Standard regimen name BEP. Used in appropriate higher-stage/metastatic seminomatous and nonseminomatous germ cell tumors. Stage II does not universally require BEP; risk group and histology guide treatment. Link to Chemo Tox Man: bleomycin lung fibrosis, cisplatin kidney/ear toxicity.",
+  "qa": [
+    {
+      "question": "What does Eradicate Ball Cancer stand for?",
+      "answer": "Etoposide, bleomycin, cisplatin.",
+      "key": "0"
+    },
+    {
+      "question": "What is standard regimen acronym?",
+      "answer": "BEP.",
+      "key": "1"
+    },
+    {
+      "question": "Bleomycin toxicity?",
+      "answer": "Pulmonary fibrosis.",
+      "key": "2"
+    },
+    {
+      "question": "Cisplatin toxicity?",
+      "answer": "Nephrotoxicity and ototoxicity.",
+      "key": "3"
+    }
+  ],
+  "photos": [
+    "IMG_1419.jpeg"
+  ],
+  "related": [
+    "6"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

@@ -1,0 +1,61 @@
+{
+  "id": "1-colon",
+  "title": "Colon cancer",
+  "cat": "Oncology",
+  "cue": "One cuts, Two considers, Three treats · 4 or 2 → 6",
+  "body": "## T / N / M\nTis intramucosal; T1 submucosa; T2 muscularis propria; T3 pericolonic tissue; T4a visceral peritoneum; T4b adjacent organ. N1a=1, N1b=2–3, N1c deposits without positive nodes; N2a=4–6, N2b≥7. M1a one site, M1b ≥2, M1c peritoneum (± other sites).\n## Stage matrix (M0, AJCC 8)\n@T|T|N0|N1/N1c|N2a|N2b\nT1|I|IIIA|IIIA|IIIB\nT2|I|IIIA|IIIB|IIIB\nT3|IIA|IIIB|IIIB|IIIC\nT4a|IIB|IIIB|IIIC|IIIC\nT4b|IIC|IIIC|IIIC|IIIC\n@end\nStage 0 Tis N0 M0; M1a/b/c = IVA/B/C.\n## Treatment\nTis complete endoscopic excision; favorable T1 malignant polyp may be adequately treated endoscopically; high-risk T1/T2 oncologic colectomy. T3 N0 surgery ± risk-adapted chemotherapy; T4 N0 offer adjuvant chemotherapy; T4b en bloc multivisceral resection if feasible. Stage III surgery + adjuvant systemic treatment. Stage IV systemic therapy ± selected metastasectomy/ablation. Selected locally advanced cancers may receive neoadjuvant therapy.\n## LIMP-B — high-risk malignant polyp\nLymphovascular invasion; Incomplete excision; positive/concerning Margin; Poor differentiation; high tumor Budding. Deep submucosal invasion also matters, particularly in nonpedunculated lesions.\n## TOP-12 + LPN — high-risk stage II\nT4, Obstruction, Perforation, <12 nodes, Lymphovascular invasion, Poor differentiation, Perineural invasion. Consider margin status and high-grade budding. dMMR/MSI-H stage II generally avoid fluoropyrimidine monotherapy; high-risk cases may warrant oxaliplatin-based treatment.\n## 4 or 2 → think 6\nLow-risk stage III T1–3 N1: 3–6 months (3 months CAPOX often appropriate). Higher risk T4 and/or N2: generally 6 months; tailor regimen and toxicity. FDA approved atezolizumab with fluoropyrimidine/oxaliplatin on Oct 8, 2026 for resected stage III dMMR colon cancer.",
+  "qa": [
+    {
+      "question": "T3N0M0 stage and usual treatment?",
+      "answer": "IIA; colectomy ± adjuvant therapy based on risk.",
+      "key": "0"
+    },
+    {
+      "question": "T2N1aM0 stage and treatment?",
+      "answer": "IIIA; colectomy + adjuvant systemic therapy.",
+      "key": "1"
+    },
+    {
+      "question": "What is N1c?",
+      "answer": "Regional tumor deposits with no positive regional nodes.",
+      "key": "2"
+    },
+    {
+      "question": "Peritoneal metastases alone?",
+      "answer": "M1c, stage IVC.",
+      "key": "3"
+    },
+    {
+      "question": "What is LIMP-B?",
+      "answer": "LVI, incomplete excision, concerning margin, poor differentiation, high tumor budding.",
+      "key": "4"
+    },
+    {
+      "question": "What is TOP-12 + LPN?",
+      "answer": "T4, obstruction, perforation, <12 nodes, LVI, poor differentiation, perineural invasion.",
+      "key": "5"
+    },
+    {
+      "question": "What defines higher-risk stage III?",
+      "answer": "T4 or N2; generally six months of chemotherapy.",
+      "key": "6"
+    },
+    {
+      "question": "Stage II dMMR: what monotherapy is generally avoided?",
+      "answer": "Fluoropyrimidine alone.",
+      "key": "7"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "1",
+    "1-rectum",
+    "32",
+    "6"
+  ],
+  "note": "The October 2026 FDA atezolizumab update was verified. Staging matrix is AJCC 8.",
+  "parent": "1",
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

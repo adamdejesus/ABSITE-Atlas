@@ -1,0 +1,36 @@
+{
+  "id": "23",
+  "title": "Vagus nerve orientation",
+  "cat": "Anatomy",
+  "cue": "LARP",
+  "body": "Left vagus → Anterior vagal trunk. Right vagus → Posterior vagal trunk at distal esophagus, typical relationship. Fibers mix in esophageal plexus. Useful at hiatus and foregut surgery.",
+  "qa": [
+    {
+      "question": "What is LARP?",
+      "answer": "Left anterior, right posterior.",
+      "key": "0"
+    },
+    {
+      "question": "Which vagal trunk is usually anterior at distal esophagus?",
+      "answer": "Left.",
+      "key": "1"
+    },
+    {
+      "question": "Which is usually posterior?",
+      "answer": "Right.",
+      "key": "2"
+    }
+  ],
+  "photos": [
+    "IMG_1420.jpeg"
+  ],
+  "related": [
+    "24",
+    "1-esophagus"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

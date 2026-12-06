@@ -1,0 +1,63 @@
+{
+  "id": "32",
+  "title": "Colonoscopy surveillance",
+  "cat": "GI / HPB",
+  "cue": "Rule of 3’s",
+  "body": "## Post-polypectomy intervals (USMSTF 2020, high-quality exam, average-risk)\n@T|Number of small lesions (<10 mm)|Tubular adenomas|Sessile serrated lesions\n0 (normal)|10 years|10 years\n1–2|7–10 years|5–10 years\n3–4|3–5 years|3–5 years\n5–10|3 years|3 years\n>10|1 year; evaluate genetic risk|Assess serrated polyposis criteria; individualize\n@end\nThree advanced adenoma features → 3 years: size ≥10 mm, villous/tubulovillous histology, high-grade dysplasia. SSL ≥10 mm or with dysplasia → 3 years. Piecemeal resection of adenoma or SSL ≥20 mm → 6 months. Original one photo says 20 cm; other notes correctly say 2 cm. Assumes complete excision except piecemeal recommendation; not applicable to hereditary syndromes, IBD, malignant polyps or prior CRC without adjustment.",
+  "qa": [
+    {
+      "question": "Normal high-quality colonoscopy repeat?",
+      "answer": "10 years (average risk).",
+      "key": "0"
+    },
+    {
+      "question": "1–2 small tubular adenomas?",
+      "answer": "7–10 years.",
+      "key": "1"
+    },
+    {
+      "question": "1–2 small SSLs?",
+      "answer": "5–10 years.",
+      "key": "2"
+    },
+    {
+      "question": "3–4 small adenomas or SSLs?",
+      "answer": "3–5 years.",
+      "key": "3"
+    },
+    {
+      "question": "5–10 small adenomas?",
+      "answer": "3 years.",
+      "key": "4"
+    },
+    {
+      "question": ">10 adenomas?",
+      "answer": "1 year and evaluate for polyposis/genetic risk.",
+      "key": "5"
+    },
+    {
+      "question": "What is rule of 3’s?",
+      "answer": "≥1 cm, villous/tubulovillous, or HGD → 3 years.",
+      "key": "6"
+    },
+    {
+      "question": "Piecemeal ≥20 mm lesion?",
+      "answer": "6 months.",
+      "key": "7"
+    }
+  ],
+  "photos": [
+    "IMG_1423.jpeg",
+    "IMG_1424.jpeg",
+    "IMG_1425.jpeg"
+  ],
+  "related": [
+    "1-colon",
+    "27"
+  ],
+  "note": "Original 20 cm typo corrected to 20 mm, supported by your other boards.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

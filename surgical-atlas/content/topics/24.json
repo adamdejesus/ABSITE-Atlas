@@ -1,0 +1,42 @@
+{
+  "id": "24",
+  "title": "Esophageal surgical approaches",
+  "cat": "Anatomy",
+  "cue": "March: Left – Right – Left",
+  "body": "@T|Region|Classic exposure\nCervical|Left neck\nUpper / middle thoracic|Right chest\nDistal thoracic|Left chest\n@end\nThis is a classical exposure mnemonic, not a universal rule for modern esophagectomy or perforation management. Distal cancers may be resected via right transthoracic Ivor Lewis or other approaches depending on indication. LARP for vagus orientation.",
+  "qa": [
+    {
+      "question": "Classic cervical esophageal exposure?",
+      "answer": "Left neck.",
+      "key": "0"
+    },
+    {
+      "question": "Classic upper/mid thoracic exposure?",
+      "answer": "Right chest.",
+      "key": "1"
+    },
+    {
+      "question": "Classic distal thoracic exposure?",
+      "answer": "Left chest.",
+      "key": "2"
+    },
+    {
+      "question": "Does this dictate approach for all esophagectomies?",
+      "answer": "No.",
+      "key": "3"
+    }
+  ],
+  "photos": [
+    "IMG_1420.jpeg"
+  ],
+  "related": [
+    "23",
+    "2",
+    "1-esophagus"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

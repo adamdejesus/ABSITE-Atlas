@@ -1,0 +1,41 @@
+{
+  "id": "21",
+  "title": "Tibial and peroneal nerve functions",
+  "cat": "Anatomy",
+  "cue": "TIP / PED",
+  "body": "TIP = Tibial, Inversion, Plantarflexion. PED = Peroneal, Eversion, Dorsiflexion. Superficial peroneal primarily eversion; deep peroneal dorsiflexion. Tibialis anterior (deep peroneal) also contributes to inversion, so the mnemonic is not exclusive.",
+  "qa": [
+    {
+      "question": "TIP?",
+      "answer": "Tibial nerve, inversion, plantarflexion.",
+      "key": "0"
+    },
+    {
+      "question": "PED?",
+      "answer": "Peroneal nerve, eversion, dorsiflexion.",
+      "key": "1"
+    },
+    {
+      "question": "Superficial peroneal motor function?",
+      "answer": "Eversion.",
+      "key": "2"
+    },
+    {
+      "question": "Deep peroneal motor function?",
+      "answer": "Dorsiflexion.",
+      "key": "3"
+    }
+  ],
+  "photos": [
+    "IMG_1419.jpeg"
+  ],
+  "related": [
+    "34",
+    "36"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

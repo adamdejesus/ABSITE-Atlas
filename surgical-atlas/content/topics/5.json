@@ -1,0 +1,53 @@
+{
+  "id": "5",
+  "title": "Liver anatomy",
+  "cat": "GI / HPB",
+  "cue": "Hepatic vein columns / portal vein rows · 20–30–40",
+  "body": "## Couinaud grid\n@T|Section|Superior|Inferior\nRight posterior|VII|VI\nRight anterior|VIII|V\nLeft medial|IVa|IVb\nLeft lateral|II|III\n@end\nSegment I = caudate, may receive portal inflow from both sides and drains directly to IVC. RHV divides right anterior/posterior; MHV functional right/left (Cantlie plane); LHV roughly separates left medial/lateral in schematic. Portal pedicles run within segments and hepatic veins generally between sections. Portal plane helps separate superior/inferior. Right portal branches supply V–VIII; left II–IV; I variable.\n## FLR 20–30–40\n20% healthy liver; 30% chemotherapy-injured liver; 40% cirrhotic liver. Teaching estimates for standardized future liver remnant, individualized to function and quality. See gallbladder for IVb/V resection.",
+  "qa": [
+    {
+      "question": "What are right posterior segments?",
+      "answer": "VI and VII.",
+      "key": "0"
+    },
+    {
+      "question": "What are right anterior segments?",
+      "answer": "V and VIII.",
+      "key": "1"
+    },
+    {
+      "question": "What is left lateral section?",
+      "answer": "II and III.",
+      "key": "2"
+    },
+    {
+      "question": "What divides functional right and left liver?",
+      "answer": "Middle hepatic vein plane / Cantlie line.",
+      "key": "3"
+    },
+    {
+      "question": "Which segment is caudate?",
+      "answer": "I.",
+      "key": "4"
+    },
+    {
+      "question": "What is 20–30–40?",
+      "answer": "Common minimum FLR targets normal, chemotherapy-injured, cirrhotic liver respectively.",
+      "key": "5"
+    }
+  ],
+  "photos": [
+    "IMG_1400.jpeg"
+  ],
+  "related": [
+    "1-gallbladder",
+    "25",
+    "26",
+    "40"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

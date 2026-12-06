@@ -1,0 +1,69 @@
+{
+  "id": "1-esophagus",
+  "title": "Esophageal cancer",
+  "cat": "Oncology",
+  "cue": "M2 · PADPP / AVA · Bright–Dark–Bright–Dark–Bright",
+  "body": "## T and EUS wall layers\n@T|Depth|T\nHigh-grade dysplasia|Tis\nLamina propria / muscularis mucosae|T1a\nSubmucosa|T1b\nMuscularis propria|T2\nAdventitia|T3\nPleura, azygos, diaphragm, pericardium, peritoneum (PADPP)|T4a\nAorta, vertebral body, airway (AVA)|T4b\n@end\nEUS layers 1–5: bright superficial mucosa, dark deep mucosa, bright submucosa, dark muscularis propria, bright adventitial interface. The esophagus generally lacks serosa.\n## N / M / stage\nN0 none; N1 1–2; N2 3–6; N3 ≥7. M1 = IVB. pTNM: Tis N0 = 0; early N0 stage depends on grade, histology and for SCC location. T1 N1 = IIB; T1 N2 or T2 N1 = IIIA; T2 N2, T3 N1–2, T4a N0–1 = IIIB; T4a N2, T4b or N3 = IVA (M0). See NCI full histology-specific tables for precise pTNM/cTNM/ypTNM.\n## Rx — A Ablate, B Begin surgery, 2 Assess, 3 Treat first\n@T|Clinical stage|Typical pathway\nTis / favorable T1a N0|Endoscopic resection ± ablation\nT1b N0|Usually esophagectomy; selected superficial low-risk adenocarcinoma may be treated endoscopically\nLow-risk cT2 N0|Upfront surgery may be appropriate\nHigh-risk cT2 or N+|Multimodal therapy\nT3 / resectable T4a|Multimodal treatment + surgery when appropriate\nUnresectable T4b|Definitive chemoradiation or systemic therapy\nM1|Systemic therapy ± palliation\n@end\nHigh-risk cues from notebook: ≥3 cm, LVI, poor differentiation. Adenocarcinoma: perioperative FLOT for many fit patients; CROSS is another approach in selected cases. SCC: neoadjuvant CRT + surgery or definitive CRT. Residual disease after neoadjuvant CRT and R0 resection may warrant nivolumab.",
+  "qa": [
+    {
+      "question": "Which EUS layer is submucosa?",
+      "answer": "Layer 3, bright.",
+      "key": "0"
+    },
+    {
+      "question": "Which EUS layer is muscularis propria?",
+      "answer": "Layer 4, dark.",
+      "key": "1"
+    },
+    {
+      "question": "Adventitial invasion?",
+      "answer": "T3.",
+      "key": "2"
+    },
+    {
+      "question": "What are PADPP and AVA?",
+      "answer": "T4a pleura, azygos, diaphragm, pericardium, peritoneum; T4b aorta, vertebra, airway.",
+      "key": "3"
+    },
+    {
+      "question": "What is T1a N0 favorable treatment?",
+      "answer": "Endoscopic resection ± ablation.",
+      "key": "4"
+    },
+    {
+      "question": "T1b N0 typical treatment?",
+      "answer": "Esophagectomy, with selected superficial low-risk exceptions.",
+      "key": "5"
+    },
+    {
+      "question": "Three positive regional nodes?",
+      "answer": "N2.",
+      "key": "6"
+    },
+    {
+      "question": "What is CROSS?",
+      "answer": "Carboplatin, paclitaxel and radiotherapy.",
+      "key": "7"
+    },
+    {
+      "question": "What is a typical perioperative regimen for adenocarcinoma?",
+      "answer": "FLOT.",
+      "key": "8"
+    }
+  ],
+  "photos": [
+    "IMG_489A6836-6124-47F6-B04C-883894DCB17B.jpeg"
+  ],
+  "related": [
+    "1",
+    "2",
+    "23",
+    "24",
+    "6"
+  ],
+  "note": "",
+  "parent": "1",
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

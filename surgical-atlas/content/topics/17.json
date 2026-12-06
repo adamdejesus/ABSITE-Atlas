@@ -1,0 +1,41 @@
+{
+  "id": "17",
+  "title": "Pheochromocytoma preparation",
+  "cat": "Endocrine",
+  "cue": "Phirst — Phull",
+  "body": "Phirst: alpha blockade first (phenoxybenzamine or selective α1 blockade). Phull: restore intravascular volume with appropriate salt/fluid intake. Beta blocker only after adequate alpha blockade when needed for tachycardia. Never initiate beta blockade first because unopposed alpha effects may trigger severe hypertension. Coordinate surgery and endocrine/anesthesia evaluation.",
+  "qa": [
+    {
+      "question": "What does Phirst mean?",
+      "answer": "Alpha blockade first.",
+      "key": "0"
+    },
+    {
+      "question": "What does Phull mean?",
+      "answer": "Restore intravascular volume.",
+      "key": "1"
+    },
+    {
+      "question": "When can beta blockade be added?",
+      "answer": "After adequate alpha blockade, if indicated.",
+      "key": "2"
+    },
+    {
+      "question": "Why not beta first?",
+      "answer": "Unopposed alpha vasoconstriction and hypertensive crisis.",
+      "key": "3"
+    }
+  ],
+  "photos": [
+    "IMG_1418.jpeg"
+  ],
+  "related": [
+    "4",
+    "16"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

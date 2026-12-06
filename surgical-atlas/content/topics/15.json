@@ -1,0 +1,36 @@
+{
+  "id": "15",
+  "title": "Sarcoma lymphatic spread",
+  "cat": "Oncology",
+  "cue": "SCARE (traditional) / CARE (evidence nuance)",
+  "body": "@T|Letter|Sarcoma\nS|Synovial\nC|Clear cell\nA|Angiosarcoma\nR|Rhabdomyosarcoma\nE|Epithelioid\n@end\nMost soft-tissue sarcomas spread hematogenously, commonly to lung. SCARE is traditional teaching; synovial has relatively low nodal spread in newer series, so CARE more strongly identifies higher-risk histologies. Not all patients need routine lymphadenectomy.",
+  "qa": [
+    {
+      "question": "Usual metastatic route of sarcomas?",
+      "answer": "Hematogenous, often lung.",
+      "key": "0"
+    },
+    {
+      "question": "Expand SCARE.",
+      "answer": "Synovial, clear cell, angiosarcoma, rhabdomyosarcoma, epithelioid.",
+      "key": "1"
+    },
+    {
+      "question": "Which traditional SCARE member has relatively low nodal incidence in more recent studies?",
+      "answer": "Synovial sarcoma.",
+      "key": "2"
+    }
+  ],
+  "photos": [
+    "IMG_1417.jpeg"
+  ],
+  "related": [
+    "18",
+    "19"
+  ],
+  "note": "Traditional SCARE retained with CARE evidence nuance.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

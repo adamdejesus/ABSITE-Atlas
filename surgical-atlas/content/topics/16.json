@@ -1,0 +1,41 @@
+{
+  "id": "16",
+  "title": "Congenital adrenal hyperplasia",
+  "cat": "Endocrine",
+  "cue": "A–T digit grid: 21, 17, 11",
+  "body": "@T|Deficiency|A (mineralocorticoid activity)|T (androgen activity)|BP\n21-hydroxylase|2 (normal/low)|1 ↑|Normal/low\n17α-hydroxylase|1 ↑|7 ↓|High\n11β-hydroxylase|1 ↑|1 ↑|High\n@end\nThe digit 1 indicates increased activity in its column. 21 and 11 cause androgen excess/virilization; 17 causes androgen deficiency. Important correction: elevated BP in 11β and 17α deficiency is driven primarily by DOC, with aldosterone typically suppressed, not elevated. A = aldosterone-like activity, not serum aldosterone.",
+  "qa": [
+    {
+      "question": "21-hydroxylase deficiency: BP and androgens?",
+      "answer": "Normal/low BP; high androgens.",
+      "key": "0"
+    },
+    {
+      "question": "17α deficiency?",
+      "answer": "High BP, low androgens.",
+      "key": "1"
+    },
+    {
+      "question": "11β deficiency?",
+      "answer": "High BP, high androgens.",
+      "key": "2"
+    },
+    {
+      "question": "Why hypertension in 11β and 17α deficiency?",
+      "answer": "DOC mineralocorticoid excess, not elevated aldosterone.",
+      "key": "3"
+    }
+  ],
+  "photos": [
+    "IMG_1418.jpeg"
+  ],
+  "related": [
+    "17",
+    "4"
+  ],
+  "note": "A interpreted as mineralocorticoid activity rather than aldosterone concentration.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

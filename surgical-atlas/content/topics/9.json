@@ -1,0 +1,36 @@
+{
+  "id": "9",
+  "title": "Cryoprecipitate",
+  "cat": "Hematology",
+  "cue": "Cryoprecipit-8 · 13-year-old Very White Females with Fibromyalgia",
+  "body": "@T|Cue|Component\nCryoprecipit-8|Factor VIII\n13-year-old|Factor XIII\nVery White Females|von Willebrand factor\nFibromyalgia|Fibrinogen\n@end\nAlso contains fibronectin. Main modern use is fibrinogen replacement; specific factor concentrates preferred for hemophilia A. Original phrase preserved as a memory cue, not an epidemiologic association.",
+  "qa": [
+    {
+      "question": "What factors are concentrated in cryo?",
+      "answer": "VIII, XIII, vWF, fibrinogen, fibronectin.",
+      "key": "0"
+    },
+    {
+      "question": "What is the principal current use?",
+      "answer": "Fibrinogen replacement.",
+      "key": "1"
+    },
+    {
+      "question": "Is cryo preferred for hemophilia A?",
+      "answer": "No, specific factor concentrate is preferred.",
+      "key": "2"
+    }
+  ],
+  "photos": [
+    "IMG_1410.jpeg"
+  ],
+  "related": [
+    "10",
+    "12"
+  ],
+  "note": "Original phrase preserved; modern indication qualified.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "10",
+  "title": "Warfarin and coagulation",
+  "cat": "Hematology",
+  "cue": "WEPT — Warfarin Extrinsic PT",
+  "body": "PT/INR is used to monitor warfarin; early sensitivity to short half-life factor VII. Warfarin impairs vitamin K-dependent factors II, VII, IX, X and proteins C/S.\nIntrinsic (aPTT): XII → XI → IX + VIII. Extrinsic (PT): tissue factor + VII. Common: X + V → II (thrombin) → fibrinogen to fibrin. Warfarin affects both pathways, not only extrinsic.",
+  "qa": [
+    {
+      "question": "WEPT expansion?",
+      "answer": "Warfarin, Extrinsic, Prothrombin Time.",
+      "key": "0"
+    },
+    {
+      "question": "Which factor contributes to early INR change?",
+      "answer": "VII.",
+      "key": "1"
+    },
+    {
+      "question": "Vitamin K-dependent coagulation factors?",
+      "answer": "II, VII, IX, X (also proteins C/S).",
+      "key": "2"
+    },
+    {
+      "question": "What measures intrinsic pathway?",
+      "answer": "aPTT.",
+      "key": "3"
+    }
+  ],
+  "photos": [
+    "IMG_1414.jpeg"
+  ],
+  "related": [
+    "9"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "36",
+  "title": "Inguinal nerve anatomy",
+  "cat": "Anatomy",
+  "cue": "High — In front — Inside",
+  "body": "@T|Nerve|Position cue|Distribution\nIliohypogastric|High|Suprapubic\nIlioinguinal|In front of cord|Upper medial thigh, penile root, anterior scrotum (or mons/labia)\nGenital branch of genitofemoral|Inside cord|Scrotal/labial sensation, cremaster motor\n@end\nSensory overlap and variation. Genital branch enters deep ring with cord; ilioinguinal nerve enters canal through abdominal wall rather than deep ring.",
+  "qa": [
+    {
+      "question": "High nerve?",
+      "answer": "Iliohypogastric.",
+      "key": "0"
+    },
+    {
+      "question": "In front of cord?",
+      "answer": "Ilioinguinal.",
+      "key": "1"
+    },
+    {
+      "question": "Inside cord?",
+      "answer": "Genital branch of genitofemoral.",
+      "key": "2"
+    },
+    {
+      "question": "Which provides cremaster motor supply?",
+      "answer": "Genital branch of genitofemoral.",
+      "key": "3"
+    }
+  ],
+  "photos": [
+    "IMG_1398.jpeg"
+  ],
+  "related": [
+    "37",
+    "38",
+    "39"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

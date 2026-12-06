@@ -1,0 +1,44 @@
+{
+  "id": "1-small-bowel",
+  "title": "Small bowel adenocarcinoma",
+  "cat": "Oncology",
+  "cue": "SB shares · Treat like colon, operate by location",
+  "body": "## TNM and stage\nT1a lamina propria; T1b submucosa (both T1); T2 muscularis propria; T3 subserosa or nonperitonealized perimuscular tissue; T4 serosal perforation or adjacent organs. N1 1–2, N2 ≥3, M1 distant disease.\n@T|Stage|TNM (M0 unless IV)\n0|Tis N0\nI|T1–2 N0\nIIA|T3 N0\nIIB|T4 N0\nIIIA|Any T N1\nIIIB|Any T N2\nIV|M1\n@end\n## Treatment\nT1–2 N0: oncologic resection. T3 N0: surgery ± adjuvant treatment based on risk. T4 N0: resect if feasible and strongly consider adjuvant treatment. N+: resection + adjuvant chemotherapy (FOLFOX/CAPOX often used; evidence less robust than colon). M1 systemic therapy.\n@T|Location|Operation\nD2 / near ampulla (nonampullary primary)|Pancreaticoduodenectomy when needed\nSelected distal duodenum|Segmental duodenal resection\nJejunum / ileum|Segmental resection + mesenteric nodes\nNear ileocecal valve|May require ileocecal or right colon resection\n@end",
+  "qa": [
+    {
+      "question": "Lamina propria invasion in small bowel?",
+      "answer": "T1a (within T1).",
+      "key": "0"
+    },
+    {
+      "question": "Three positive regional nodes?",
+      "answer": "N2, stage IIIB if M0.",
+      "key": "1"
+    },
+    {
+      "question": "T4 N0 M0 stage?",
+      "answer": "IIB.",
+      "key": "2"
+    },
+    {
+      "question": "Jejunal adenocarcinoma usual operation?",
+      "answer": "Segmental bowel resection and mesenteric lymphadenectomy.",
+      "key": "3"
+    },
+    {
+      "question": "Node-positive resected small bowel adenocarcinoma treatment?",
+      "answer": "Adjuvant chemotherapy commonly FOLFOX or CAPOX.",
+      "key": "4"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "1",
+    "1-colon"
+  ],
+  "note": "Earlier comparison grouped both T1 depths together; the detailed AJCC definitions distinguish T1a and T1b. Both group as T1.",
+  "parent": "1",
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

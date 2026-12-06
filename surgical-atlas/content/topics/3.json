@@ -1,0 +1,47 @@
+{
+  "id": "3",
+  "title": "Thoracic outlet anatomy",
+  "cat": "Anatomy",
+  "cue": "Veins Pass Anteriorly, Arteries Behind Muscle",
+  "body": "## Anterior → posterior\n@T|Cue|Structure\nV — Veins|Subclavian vein\nP — Pass|Phrenic nerve\nA — Anteriorly|Anterior scalene\nA — Arteries|Subclavian artery\nB — Behind|Brachial plexus\nM — Muscle|Middle scalene\n@end\nVein travels anterior to anterior scalene. Phrenic nerve lies on its anterior surface, running lateral to medial as it descends. Artery and plexus pass between anterior and middle scalenes above first rib. Neurogenic TOS = brachial plexus; venous = subclavian vein; arterial = subclavian artery.",
+  "qa": [
+    {
+      "question": "What passes anterior to the anterior scalene?",
+      "answer": "Subclavian vein; phrenic nerve lies on its anterior surface.",
+      "key": "0"
+    },
+    {
+      "question": "What is between the anterior and middle scalenes?",
+      "answer": "Subclavian artery and brachial plexus.",
+      "key": "1"
+    },
+    {
+      "question": "Which nerve crosses anterior scalene?",
+      "answer": "Phrenic.",
+      "key": "2"
+    },
+    {
+      "question": "What structure is affected in neurogenic TOS?",
+      "answer": "Brachial plexus.",
+      "key": "3"
+    },
+    {
+      "question": "Recite VP AABM.",
+      "answer": "Vein, phrenic, anterior scalene, artery, brachial plexus, middle scalene.",
+      "key": "4"
+    }
+  ],
+  "photos": [
+    "IMG_1395.jpeg",
+    "IMG_1393.jpeg"
+  ],
+  "related": [
+    "35",
+    "36"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

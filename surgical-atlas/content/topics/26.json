@@ -1,0 +1,46 @@
+{
+  "id": "26",
+  "title": "Child–Turcotte–Pugh score",
+  "cat": "GI / HPB",
+  "cue": "ABEAP / A’BAPE — Alcohol Brings About Patients’ Encephalitis",
+  "body": "ABEAP = Ascites, Bilirubin, Encephalopathy, Albumin, PT/INR. A’BAPE = Ascites, Bilirubin, Albumin, PT/INR, Encephalopathy. The phrase uses “encephalitis” as a word cue only; the clinical parameter is encephalopathy.\nEach parameter 1–3 points. A 5–6; B 7–9; C 10–15. Ascites and encephalopathy are partly subjective. Used to assess hepatic reserve and prognosis, not alone to establish operative candidacy.",
+  "qa": [
+    {
+      "question": "Five Child–Pugh parameters?",
+      "answer": "Ascites, bilirubin, albumin, PT/INR, encephalopathy.",
+      "key": "0"
+    },
+    {
+      "question": "Class A score?",
+      "answer": "5–6.",
+      "key": "1"
+    },
+    {
+      "question": "Class B score?",
+      "answer": "7–9.",
+      "key": "2"
+    },
+    {
+      "question": "Class C score?",
+      "answer": "10–15.",
+      "key": "3"
+    },
+    {
+      "question": "What are the two clinical rather than lab parameters?",
+      "answer": "Ascites and encephalopathy.",
+      "key": "4"
+    }
+  ],
+  "photos": [
+    "IMG_1421.jpeg"
+  ],
+  "related": [
+    "25",
+    "5"
+  ],
+  "note": "Both handwritten acronym variants retained; encephalitis corrected clinically to encephalopathy.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

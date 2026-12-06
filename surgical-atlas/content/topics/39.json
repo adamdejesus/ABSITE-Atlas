@@ -1,0 +1,42 @@
+{
+  "id": "39",
+  "title": "Laparoscopic inguinal hernia anatomy",
+  "cat": "Anatomy",
+  "cue": "Pain versus Doom",
+  "body": "Triangle of doom: between vas deferens (medial) and gonadal vessels (lateral), contains external iliac artery/vein. Triangle of pain: lateral to gonadal vessels and inferior to iliopubic tract, nerves include lateral femoral cutaneous and femoral branch genitofemoral; avoid fixation in these areas. Direct defect medial to inferior epigastric vessels; indirect lateral. Hesselbach boundaries: rectus lateral border, inferior epigastric vessels, inguinal ligament.",
+  "qa": [
+    {
+      "question": "Triangle of doom contents?",
+      "answer": "External iliac artery and vein.",
+      "key": "0"
+    },
+    {
+      "question": "Triangle of doom boundaries?",
+      "answer": "Vas deferens medially and gonadal vessels laterally.",
+      "key": "1"
+    },
+    {
+      "question": "Triangle of pain key nerves?",
+      "answer": "Lateral femoral cutaneous and femoral branch of genitofemoral (other deep neural structures).",
+      "key": "2"
+    },
+    {
+      "question": "Direct vs indirect relative to inferior epigastrics?",
+      "answer": "Direct medial; indirect lateral.",
+      "key": "3"
+    }
+  ],
+  "photos": [
+    "IMG_1398.jpeg"
+  ],
+  "related": [
+    "36",
+    "37",
+    "38"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "37",
+  "title": "Femoral triangle anatomy",
+  "cat": "Anatomy",
+  "cue": "LEVAN (medial → lateral)",
+  "body": "Lymphatics, Empty space/femoral canal, Vein, Artery, Nerve. Femoral sheath contains artery, vein and canal (lymphatics/potential space within canal); femoral nerve is outside sheath. Reverse order lateral to medial = NAVEL.",
+  "qa": [
+    {
+      "question": "Expand LEVAN medial to lateral.",
+      "answer": "Lymphatics, empty canal, vein, artery, nerve.",
+      "key": "0"
+    },
+    {
+      "question": "Which structure lies outside femoral sheath?",
+      "answer": "Femoral nerve.",
+      "key": "1"
+    },
+    {
+      "question": "Where do femoral hernias occur relative to vein?",
+      "answer": "Medial to vein in femoral canal.",
+      "key": "2"
+    }
+  ],
+  "photos": [
+    "IMG_1398.jpeg"
+  ],
+  "related": [
+    "36",
+    "38",
+    "39"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

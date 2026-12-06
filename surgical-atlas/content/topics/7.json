@@ -1,0 +1,46 @@
+{
+  "id": "7",
+  "title": "Pancreatic neuroendocrine tumor locations",
+  "cat": "Endocrine",
+  "cue": "G → backward G · Sideways I / V",
+  "body": "@T|Visual cue|Tumor|Typical location\nG at head|Gastrinoma|Duodenum / pancreatic head\nS inside G|Somatostatinoma|Pancreatic head / duodenum\nSideways I|Insulinoma|Throughout pancreas\nSideways V|VIPoma|Predominantly body/tail (often tail)\nBackward G|Glucagonoma|Body/tail\n@end\nGastrinoma triangle: cystic duct–CBD junction, pancreatic neck/body junction, second/third duodenal junction. Many gastrinomas are duodenal, particularly in MEN1. Insulinomas can be anywhere throughout pancreas. The drawn locations are tendencies, not rules for localization.",
+  "qa": [
+    {
+      "question": "Where do gastrinomas commonly arise?",
+      "answer": "Duodenum or pancreatic head.",
+      "key": "0"
+    },
+    {
+      "question": "What are the gastrinoma triangle boundaries?",
+      "answer": "Cystic duct/CBD junction, pancreatic neck/body junction, D2/D3 junction.",
+      "key": "1"
+    },
+    {
+      "question": "Where are insulinomas found?",
+      "answer": "Throughout pancreas.",
+      "key": "2"
+    },
+    {
+      "question": "Which tumors favor pancreatic tail/body?",
+      "answer": "VIPoma and glucagonoma.",
+      "key": "3"
+    },
+    {
+      "question": "What syndrome is associated with gastrinoma?",
+      "answer": "MEN1.",
+      "key": "4"
+    }
+  ],
+  "photos": [
+    "IMG_1407.jpeg"
+  ],
+  "related": [
+    "4",
+    "5"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

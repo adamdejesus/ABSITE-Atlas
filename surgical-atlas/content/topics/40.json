@@ -1,0 +1,56 @@
+{
+  "id": "40",
+  "title": "Todani classification",
+  "cat": "GI / HPB",
+  "cue": "I / Di / Duo / All / Bile / Cannoli",
+  "body": "@T|Type|Mnemonic / anatomy|Typical management\nI|Roman I, fusiform extrahepatic duct dilation|Cyst excision + cholecystectomy + biliary reconstruction\nII|Di, true extrahepatic diverticulum|Diverticulectomy ± duct repair\nIII|Three / Duo, intraduodenal choledochocele|Endoscopic sphincterotomy/unroofing in appropriate cases\nIVA|A = ALL ducts (intra + extrahepatic)|Extrahepatic excision + reconstruction ± liver resection\nIVB|B = Bile duct (multiple extrahepatic only)|Extrahepatic excision + reconstruction\nV|Caroli disease, stuffed cannoli liver (intrahepatic)|Localized liver resection, selected diffuse disease transplant\n@end\nRoux-en-Y hepaticojejunostomy common; hepaticoduodenostomy possible in selected cases. Caroli syndrome = Caroli disease + congenital hepatic fibrosis. Classic association ARPKD, PKHD1 (not PKD1 as original notebook said). Cysts carry risks of cholangitis, stones and malignancy.",
+  "qa": [
+    {
+      "question": "Type I morphology?",
+      "answer": "Fusiform extrahepatic dilation (common form).",
+      "key": "0"
+    },
+    {
+      "question": "Type II?",
+      "answer": "True extrahepatic bile duct diverticulum.",
+      "key": "1"
+    },
+    {
+      "question": "Type III and treatment?",
+      "answer": "Intraduodenal choledochocele; endoscopic sphincterotomy/unroofing in selected cases.",
+      "key": "2"
+    },
+    {
+      "question": "IVA vs IVB?",
+      "answer": "IVA intra+extrahepatic; IVB multiple extrahepatic only.",
+      "key": "3"
+    },
+    {
+      "question": "Type V?",
+      "answer": "Caroli disease, intrahepatic duct dilation.",
+      "key": "4"
+    },
+    {
+      "question": "Caroli syndrome?",
+      "answer": "Caroli disease + congenital hepatic fibrosis.",
+      "key": "5"
+    },
+    {
+      "question": "Associated renal condition/gene?",
+      "answer": "ARPKD, PKHD1.",
+      "key": "6"
+    }
+  ],
+  "photos": [
+    "IMG_9ADE1B5A-C8B5-4319-84E2-F896B1258981.jpeg"
+  ],
+  "related": [
+    "5",
+    "1-gallbladder"
+  ],
+  "note": "Original PKD1 association corrected to PKHD1/ARPKD (Caroli syndrome).",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

@@ -1,0 +1,84 @@
+{
+  "id": "1",
+  "title": "Master GI cancer staging & treatment",
+  "cat": "Oncology",
+  "cue": "M2 · ES splits · SB shares · CR waits · GB skips · Anal measures",
+  "body": "## T — Depth: the shared anchor\nFive organs hit T2 at the muscularis propria. Gallbladder lacks submucosa and muscularis mucosae, so muscle invasion is T1b. Anal SCC uses size rather than wall depth.\n@T|Deepest invasion|Esophagus|Stomach|Small bowel|Colon|Rectum|Gallbladder\nIntraepithelial|Tis|Tis|Tis|Tis|Tis|Tis\nLamina propria|T1a|T1a|T1a|Tis|Tis|T1a\nSubmucosa|T1b|T1b|T1b|T1|T1|Absent\nMain muscle|T2|T2|T2|T2|T2|T1b\nBeyond muscle|T3|T3|T3|T3|T3|T2a/b\nSerosa breached|—|T4a|T4|T4a|T4a*|T3\nAdjacent organ|T4a/b|T4b|T4|T4b|T4b|T3/T4\n@end\n*Rectal T4a only at a peritonealized surface; esophageal T3 = adventitia. Colon/rectum Tis includes intramucosal carcinoma (lamina propria, no extension through muscularis mucosae). Gastric and esophageal T1a include muscularis mucosae. Small-bowel adenocarcinoma T1a = lamina propria; T1b = submucosa; both group as T1. Anal SCC: T1 ≤2 cm; T2 >2–5 cm; T3 >5 cm; T4 adjacent organ invasion.\n**4A Across / 4B Beyond:** stomach, colon, rectum: T4a serosal penetration, T4b adjacent structure. Esophagus uses specific structures (PADPP vs AVA); gallbladder shifts earlier; small bowel has no T4 subdivisions.\n## N — Nodes: 2–6 / 3 / 2\n@T|Organ|N1|N2|N3|Nodes examined (common target)\nEsophagus|1–2|3–6|≥7|≥15\nStomach|1–2|3–6|≥7|≥16\nSmall bowel|1–2|≥3|—|≥8 overall\nColon / rectum|1–3 or N1c deposits|≥4|—|≥12 (when feasible)\nGallbladder|1–3|≥4|—|≥6\nAnal SCC|By geography|—|—|No routine harvest\n@end\nES 2–6; gastric N3a 7–15 / N3b ≥16 (2–6–15). CRG 3; SB 2. Colorectal N1a=1, N1b=2–3, N2a=4–6, N2b≥7; N1c deposits without positive nodes. Anal N1a = inguinal, mesorectal, superior rectal, internal iliac or obturator; N1b external iliac; N1c both. N0 = no regional metastases. Examined node targets differ from positive nodes and may vary after neoadjuvant treatment.\n## M — Metastasis: M1 = IV\nM0 no distant metastasis; M1 distant disease. All M1 disease is stage IV, but some esophageal and gallbladder stage IV tumors are M0. Colorectal Alone/Both/Cavity: M1a one distant site without peritoneal disease (IVA), M1b ≥2 sites without peritoneal disease (IVB), M1c peritoneal disease ± other sites (IVC). Positive gastric peritoneal cytology is M1, even without visible implants.\n## Stage grouping — Muscle → More → Nodes → Mets\nColon, rectum, small bowel: stage I T1–2 N0; stage II T3–4 N0; stage III regional nodes or qualifying colorectal deposits; stage IV distant metastasis. All I–III assume M0. Stage 0 Tis N0 M0. See individual pages for subdivisions and exceptions.\n## Rx — Before / After / Instead\n@T|Before|After|Instead\nEsophagus, stomach, rectum: locally advanced disease often treated preoperatively|Small bowel, colon, gallbladder: usually surgery first, then risk-adapted adjuvant treatment|Anal SCC: definitive chemoradiation, salvage surgery if needed\n@end\n## Regimen families\n@T|Regimen|Components / typical association\nFOLFOX|5-FU + leucovorin + oxaliplatin; colon, rectum, small bowel\nFLOT|FOLFOX components + docetaxel (different schedule); esophageal/GEJ/gastric adenocarcinoma\nCAPOX|Capecitabine + oxaliplatin; oral fluoropyrimidine alternative\nCROSS|Carboplatin + paclitaxel + radiotherapy; esophageal CRT\nNigro|5-FU + mitomycin + radiation; anal SCC\nBiliary|Adjuvant capecitabine; advanced gemcitabine/cisplatin + durvalumab\n@end\nTreatment is not determined by T alone. Separate cTNM, pTNM and ypTNM; consider histology, nodes, MMR/MSI, margins, resectability, fitness and multidisciplinary assessment. AJCC 8 reference tables except anal version 9. Use the organ pages for staging matrices and treatment.",
+  "qa": [
+    {
+      "question": "What does M2 mean?",
+      "answer": "Esophagus, stomach, small bowel, colon and rectum: muscularis propria invasion = T2.",
+      "key": "0"
+    },
+    {
+      "question": "Which organ has muscle invasion at T1b?",
+      "answer": "Gallbladder.",
+      "key": "1"
+    },
+    {
+      "question": "What does ES splits mean?",
+      "answer": "Esophagus and stomach: mucosal T1a, submucosal T1b.",
+      "key": "2"
+    },
+    {
+      "question": "What does CR waits mean?",
+      "answer": "Colorectal cancer must invade submucosa to become T1.",
+      "key": "3"
+    },
+    {
+      "question": "Which organs share N1=1–2, N2=3–6, N3≥7?",
+      "answer": "Esophagus and stomach.",
+      "key": "4"
+    },
+    {
+      "question": "Three positive nodes in colon vs small bowel?",
+      "answer": "Colon N1b; small bowel N2.",
+      "key": "5"
+    },
+    {
+      "question": "Four positive gallbladder nodes, M0?",
+      "answer": "N2, stage IVB.",
+      "key": "6"
+    },
+    {
+      "question": "What is the distinction between M1a and M1c colorectal disease?",
+      "answer": "M1a one distant site without peritoneal disease; M1c peritoneal metastasis with or without other sites.",
+      "key": "7"
+    },
+    {
+      "question": "Positive gastric peritoneal cytology with no visible implants?",
+      "answer": "M1.",
+      "key": "8"
+    },
+    {
+      "question": "What is Before / After / Instead?",
+      "answer": "Locally advanced esophagus/stomach/rectum often receive preoperative treatment; colon/small bowel/GB usually surgery first; anal SCC definitive CRT.",
+      "key": "9"
+    },
+    {
+      "question": "FLOT versus FOLFOX components?",
+      "answer": "FLOT adds docetaxel to the components of FOLFOX (different dosing).",
+      "key": "10"
+    },
+    {
+      "question": "What is T4a vs T4b in stomach/colon/rectum?",
+      "answer": "Serosal penetration vs direct adjacent structure invasion.",
+      "key": "11"
+    }
+  ],
+  "photos": [
+    "IMG_489A6836-6124-47F6-B04C-883894DCB17B.jpeg",
+    "IMG_FA29BBBA-5030-4AE1-A53F-78C5965FD1D9.jpeg"
+  ],
+  "related": [
+    "2",
+    "6",
+    "32",
+    "25"
+  ],
+  "note": "This synthesis adds stomach, small bowel, colon, rectum and anal SCC to the original esophageal and gallbladder notes. Numeric reference tables are educational; consult the relevant current staging manual for a clinical case.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

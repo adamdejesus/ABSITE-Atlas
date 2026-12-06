@@ -1,0 +1,36 @@
+{
+  "id": "18",
+  "title": "Small cell lung cancer",
+  "cat": "Oncology",
+  "cue": "3 A’s",
+  "body": "@T|A|Association\nACTH|Ectopic Cushing syndrome\nADH|SIADH\nAntibody against Ca channels|Lambert–Eaton myasthenic syndrome (presynaptic P/Q-type voltage-gated calcium channels)\n@end",
+  "qa": [
+    {
+      "question": "What are the 3 A’s?",
+      "answer": "ACTH, ADH, antibody against calcium channels.",
+      "key": "0"
+    },
+    {
+      "question": "Small cell with euvolemic hyponatremia?",
+      "answer": "SIADH from ADH.",
+      "key": "1"
+    },
+    {
+      "question": "Lambert–Eaton antibody target?",
+      "answer": "Presynaptic P/Q-type voltage-gated calcium channels.",
+      "key": "2"
+    }
+  ],
+  "photos": [
+    "IMG_1418.jpeg"
+  ],
+  "related": [
+    "19",
+    "15"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

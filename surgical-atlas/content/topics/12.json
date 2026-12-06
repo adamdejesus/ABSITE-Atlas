@@ -1,0 +1,46 @@
+{
+  "id": "12",
+  "title": "Hyperkalemia treatment",
+  "cat": "Critical care",
+  "cue": "CB DIAL K",
+  "body": "@T|Cue|Intervention\nC|IV calcium gluconate (membrane stabilization)\nB|Bicarbonate in selected acidotic patients\nD|Dialysis\nI|Insulin + dextrose\nA|Albuterol\nL|Loop diuretic (Lasix)\nK|Potassium binders (Kayexalate / Lokelma)\n@end\nSequence by mechanism: stabilize myocardium with calcium when indicated; shift intracellularly with insulin/dextrose and albuterol (bicarbonate selected cases); remove via dialysis, appropriate loop diuresis or binders. IV calcium does not lower K. Oral binders are not substitutes for emergency stabilization. Monitor glucose after insulin, ECG and repeat potassium.",
+  "qa": [
+    {
+      "question": "Which therapy stabilizes myocardium without lowering K?",
+      "answer": "IV calcium.",
+      "key": "0"
+    },
+    {
+      "question": "Which two therapies rapidly shift K into cells?",
+      "answer": "Insulin/dextrose and albuterol.",
+      "key": "1"
+    },
+    {
+      "question": "When is bicarbonate particularly considered?",
+      "answer": "Significant metabolic acidosis.",
+      "key": "2"
+    },
+    {
+      "question": "Definitive removal options?",
+      "answer": "Dialysis, appropriate diuresis, binders.",
+      "key": "3"
+    },
+    {
+      "question": "Does the acronym dictate sequence?",
+      "answer": "No; stabilize, shift, remove.",
+      "key": "4"
+    }
+  ],
+  "photos": [
+    "IMG_1414.jpeg"
+  ],
+  "related": [
+    "8",
+    "13"
+  ],
+  "note": "Memory list is not the emergency administration order.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

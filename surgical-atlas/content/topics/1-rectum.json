@@ -1,0 +1,55 @@
+{
+  "id": "1-rectum",
+  "title": "Rectal cancer",
+  "cat": "Oncology",
+  "cue": "One local, Two TME, Three TNT · 3–30–8",
+  "body": "## TNM\nSame T/N/M and stage groups as colon. T3 extends into mesorectal tissue; T4a penetrates peritoneum where present, T4b invades adjacent structures. Upper third has anterior/lateral peritoneal coverage, middle anterior, lower none (approximate). Involved mesorectal fascia alone is not T4. Inguinal nodes are generally nonregional for rectal adenocarcinoma (unlike anal SCC).\n## Treatment\n@T|Stage|Typical pathway\nTis|Complete local excision\nFavorable T1 N0|Transanal local excision/TEM/TAMIS\nHigh-risk T1 / T2 N0|Radical oncologic resection with appropriate mesorectal excision\nT3–4 or N+|Usually neoadjuvant therapy, often TNT, then appropriate surgery\nM1|Systemic therapy ± selected local/metastatic resection\n@end\nTME total mesorectal excision; TNT total neoadjuvant therapy. 3–30–8 local excision classic selection: <3 cm, <30% circumference, within 8 cm of anal verge; mobile favorable T1N0, well/moderately differentiated, no adverse histology, complete excision possible. TEM/TAMIS may access higher lesions.\nHigh-risk MRI features: T4, threatened MRF, EMVI, substantial nodes/deposits. PROSPECT approach: selected lower-risk patients may use neoadjuvant chemotherapy with selective radiation; selected upper rectal cancers surgery first. dMMR/MSI-H locally advanced: consider initial immunotherapy. Clinical complete response can support watch-and-wait with intensive surveillance in appropriate programs.",
+  "qa": [
+    {
+      "question": "Tumor in mesorectal fat?",
+      "answer": "T3.",
+      "key": "0"
+    },
+    {
+      "question": "Does a threatened mesorectal fascia make T4?",
+      "answer": "No, it is a risk feature rather than a T4 definition.",
+      "key": "1"
+    },
+    {
+      "question": "Direct invasion into prostate?",
+      "answer": "T4b.",
+      "key": "2"
+    },
+    {
+      "question": "What is 3–30–8?",
+      "answer": "<3 cm, <30% circumference, within 8 cm of verge (classic local excision criteria, plus favorable T1N0 histology).",
+      "key": "3"
+    },
+    {
+      "question": "Typical T2N0 treatment?",
+      "answer": "Radical oncologic resection with appropriate mesorectal excision.",
+      "key": "4"
+    },
+    {
+      "question": "What does TNT mean?",
+      "answer": "Total neoadjuvant therapy.",
+      "key": "5"
+    },
+    {
+      "question": "What is a possible option after complete clinical response?",
+      "answer": "Watch-and-wait with intensive surveillance.",
+      "key": "6"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "1",
+    "1-colon",
+    "1-anal"
+  ],
+  "note": "",
+  "parent": "1",
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

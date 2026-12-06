@@ -1,0 +1,36 @@
+{
+  "id": "30",
+  "title": "Cyanotic congenital heart disease",
+  "cat": "Pediatrics",
+  "cue": "5 T’s",
+  "body": "Tricuspid atresia; Transposition of great arteries; Total anomalous pulmonary venous return (TAPVR); Tetralogy of Fallot; Truncus arteriosus. Classically cyanotic defects; not all are simple right-to-left shunts (mixing or parallel circulation also occurs).",
+  "qa": [
+    {
+      "question": "Name the 5 T’s.",
+      "answer": "Tricuspid atresia, transposition, TAPVR, tetralogy, truncus.",
+      "key": "0"
+    },
+    {
+      "question": "What does TAPVR mean?",
+      "answer": "Total anomalous pulmonary venous return.",
+      "key": "1"
+    },
+    {
+      "question": "Are all five simple right-to-left shunts?",
+      "answer": "No, some involve mixing or parallel circuits.",
+      "key": "2"
+    }
+  ],
+  "photos": [
+    "IMG_1422.jpeg"
+  ],
+  "related": [
+    "29",
+    "31"
+  ],
+  "note": "",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

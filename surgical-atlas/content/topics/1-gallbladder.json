@@ -1,0 +1,62 @@
+{
+  "id": "1-gallbladder",
+  "title": "Gallbladder cancer",
+  "cat": "Oncology",
+  "cue": "GB skips · A Alone, B Bigger · A Away, B Beside",
+  "body": "## Wall and T stage\nNo muscularis mucosae or submucosa. Tis epithelial; T1a lamina propria; T1b muscle; T2 perimuscular CT (a peritoneal, b hepatic; no liver invasion); T3 serosal perforation, direct liver invasion and/or one adjacent extrahepatic organ; T4 main portal vein, hepatic artery or ≥2 extrahepatic organs/structures.\n## Stage groups (M0, AJCC 8)\n@T|T|N0|N1 (1–3)|N2 (≥4)\nT1a/b|I|IIIB|IVB\nT2a|IIA|IIIB|IVB\nT2b|IIB|IIIB|IVB\nT3|IIIA|IIIB|IVB\nT4|IVA|IVA|IVB\n@end\nTis N0 M0 stage 0. M1 = IVB. T3 is III; N2 is IV.\n## Operation — A Alone, B Bigger\nTis/T1a simple cholecystectomy. T1b/T2 and selected resectable T3 extended cholecystectomy: hepatic bed wedge or IVb/V resection + regional portal lymphadenectomy. Incidental T1b+ after cholecystectomy merits completion-resection evaluation. CBD resection only when needed for margin clearance. T4 usually systemic therapy; selected R0 resection may be considered. Adjuvant capecitabine for 6 months is standard in appropriate resected biliary tract cancer beyond very early disease. Advanced disease: gemcitabine/cisplatin + durvalumab.",
+  "qa": [
+    {
+      "question": "Muscular invasion in GB?",
+      "answer": "T1b.",
+      "key": "0"
+    },
+    {
+      "question": "T2a vs T2b?",
+      "answer": "Peritoneal vs hepatic side of perimuscular connective tissue, without direct liver invasion.",
+      "key": "1"
+    },
+    {
+      "question": "Direct liver invasion?",
+      "answer": "T3.",
+      "key": "2"
+    },
+    {
+      "question": "Four positive nodes M0?",
+      "answer": "N2, stage IVB.",
+      "key": "3"
+    },
+    {
+      "question": "T1a operation?",
+      "answer": "Simple cholecystectomy.",
+      "key": "4"
+    },
+    {
+      "question": "T1b usual operation?",
+      "answer": "Extended cholecystectomy with liver bed resection and regional nodes.",
+      "key": "5"
+    },
+    {
+      "question": "Is CBD resection routine?",
+      "answer": "No; only when necessary for clear margins.",
+      "key": "6"
+    },
+    {
+      "question": "Typical adjuvant drug?",
+      "answer": "Capecitabine.",
+      "key": "7"
+    }
+  ],
+  "photos": [
+    "IMG_FA29BBBA-5030-4AE1-A53F-78C5965FD1D9.jpeg"
+  ],
+  "related": [
+    "1",
+    "5",
+    "40"
+  ],
+  "note": "",
+  "parent": "1",
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

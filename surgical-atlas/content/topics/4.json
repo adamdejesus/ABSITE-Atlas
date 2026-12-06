@@ -1,0 +1,64 @@
+{
+  "id": "4",
+  "title": "Multiple endocrine neoplasia",
+  "cat": "Endocrine",
+  "cue": "DST — Diamond, Square, Triangle · 3P / 2P1M / 1P2M",
+  "body": "@T|Feature|MEN1 (Diamond)|MEN2A (Square)|MEN2B (Triangle)\nMnemonic|3P|2P1M|1P2M (plus phenotype)\nPituitary|Adenoma (often prolactinoma)|—|—\nParathyroid|Multigland hyperplasia|Hyperparathyroidism|—\nPancreatic/duodenal NET|Often gastrinoma|—|—\nPheochromocytoma|—|Yes|Yes\nMTC|—|Yes|Yes, aggressive\nOther|—|Hirschsprung association (some RET variants)|Mucosal neuromas, marfanoid habitus, intestinal ganglioneuromatosis\nGene|MEN1 (menin) LOF|RET GOF|RET GOF (M918T classic)\nInheritance|AD|AD|AD\n@end\n5 vs 1: high-risk MEN2A RET codon 634 generally thyroidectomy by age 5; MEN2B M918T within first year, often first months. Timing mutation-specific. Screen for pheo and address it before thyroid surgery when present. Your B→13→1m drawing cues intestinal ganglioneuromatosis, mucosal neuromas and marfanoid habitus.",
+  "qa": [
+    {
+      "question": "MEN1 3 Ps?",
+      "answer": "Pituitary, parathyroid, pancreatic/duodenal NET.",
+      "key": "0"
+    },
+    {
+      "question": "MEN2A 2P1M?",
+      "answer": "Parathyroid, pheo, MTC.",
+      "key": "1"
+    },
+    {
+      "question": "MEN2B additional findings?",
+      "answer": "Mucosal neuromas, marfanoid habitus, intestinal ganglioneuromatosis.",
+      "key": "2"
+    },
+    {
+      "question": "MEN1 gene and mutation?",
+      "answer": "MEN1/menin loss of function, AD.",
+      "key": "3"
+    },
+    {
+      "question": "MEN2 gene and mutation?",
+      "answer": "RET gain of function, AD.",
+      "key": "4"
+    },
+    {
+      "question": "MEN2B classic RET mutation?",
+      "answer": "M918T.",
+      "key": "5"
+    },
+    {
+      "question": "5 vs 1?",
+      "answer": "High-risk MEN2A codon 634 by age 5; M918T MEN2B within first year, often first months.",
+      "key": "6"
+    },
+    {
+      "question": "Which tumor must be addressed first if coexisting MTC and pheo?",
+      "answer": "Pheochromocytoma.",
+      "key": "7"
+    }
+  ],
+  "photos": [
+    "IMG_1415.jpeg",
+    "IMG_1397.jpeg",
+    "IMG_1414.jpeg"
+  ],
+  "related": [
+    "7",
+    "17",
+    "33"
+  ],
+  "note": "Age-based thyroidectomy memory cue is genotype-dependent, not universal.",
+  "parent": null,
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}

@@ -1,0 +1,50 @@
+{
+  "id": "1-stomach",
+  "title": "Gastric cancer",
+  "cat": "Oncology",
+  "cue": "2–6–15 · T1a Endoscopy, T1b Excision, T2+ Therapy first",
+  "body": "## T / N / M\nTis intraepithelial; T1a lamina propria/muscularis mucosae; T1b submucosa; T2 muscularis propria; T3 subserosa; T4a serosa; T4b adjacent organs. N1 1–2; N2 3–6; N3a 7–15; N3b ≥16. Positive peritoneal cytology = M1.\n## Gastric pathologic stage (AJCC 8, M0)\n@T|T|N0|N1|N2|N3a|N3b\nT1|IA|IB|IIA|IIB|IIIB\nT2|IB|IIA|IIB|IIIA|IIIB\nT3|IIA|IIB|IIIA|IIIB|IIIC\nT4a|IIB|IIIA|IIIA|IIIB|IIIC\nT4b|IIIA|IIIB|IIIB|IIIC|IIIC\n@end\nTis N0 M0 = 0; M1 = IV. This is pTNM after primary resection; do not use the table as cTNM/ypTNM.\n## Treatment\n@T|Stage|Typical pathway\nFavorable Tis / T1a|Endoscopic resection (often ESD)\nUnfavorable T1a / T1b|Gastrectomy + lymphadenectomy\ncT2–4 or N+|Perioperative systemic therapy + gastrectomy when resectable\nUnresectable / M1|Systemic therapy ± palliation\n@end\nSubtotal vs total depends on location and margins. D2 lymphadenectomy for locally advanced resectable tumors. Staging laparoscopy/washings in appropriate locally advanced cases. FDA approved perioperative durvalumab + FLOT followed by durvalumab on Nov 25, 2025 for resectable gastric/GEJ adenocarcinoma. Individualize using tumor biology and clinical status.",
+  "qa": [
+    {
+      "question": "What is gastric N3b?",
+      "answer": "≥16 positive regional nodes.",
+      "key": "0"
+    },
+    {
+      "question": "Gastric T2N0M0 pathologic stage?",
+      "answer": "IB.",
+      "key": "1"
+    },
+    {
+      "question": "Gastric T4aN0M0 pathologic stage?",
+      "answer": "IIB.",
+      "key": "2"
+    },
+    {
+      "question": "Positive peritoneal washings without implants?",
+      "answer": "M1.",
+      "key": "3"
+    },
+    {
+      "question": "Favorable mucosal gastric cancer treatment?",
+      "answer": "Endoscopic resection, commonly ESD.",
+      "key": "4"
+    },
+    {
+      "question": "cT3 resectable gastric cancer treatment?",
+      "answer": "Perioperative systemic therapy + oncologic gastrectomy.",
+      "key": "5"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "1",
+    "2",
+    "6"
+  ],
+  "note": "The 2025 FDA durvalumab update was verified. Treatment examples are not blanket recommendations.",
+  "parent": "1",
+  "reviewed": "2026-12-06",
+  "video": "",
+  "references": []
+}
