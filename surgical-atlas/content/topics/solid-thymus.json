@@ -1,0 +1,140 @@
+{
+  "id": "solid-thymus",
+  "title": "Thymoma / thymic carcinoma",
+  "cat": "Oncology",
+  "cue": "5 → P/L/N → V → A",
+  "body": "## 1. Staging system\nAJCC version 9 (2025)\n## 2. T / defining features\n@T|Feature|Definition\nT1a/b|≤5 / >5 cm, confined to thymus/mediastinal fat or mediastinal pleura\nT2|Pericardium, lung or phrenic nerve\nT3|Brachiocephalic vein, SVC, chest wall or extrapericardial pulmonary vessels\nT4|Aorta/arch branches, intrapericardial pulmonary vessels, myocardium, trachea or esophagus\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|No nodes\nN1|Anterior/perithymic nodes\nN2|Deep intrathoracic or cervical nodes\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM1a|Separate pleural/pericardial nodules\nM1b|Pulmonary intraparenchymal or distant organ metastasis\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|T1 N0\nII|T2 N0\nIIIA|T3 N0\nIIIB|T4 N0\nIVA|N1 M0 or M1a with N0–1\nIVB|N2 or M1b\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-thymus-treatment.svg\n@T|Situation|Definition\nResectable|Complete thymectomy/en bloc involved structures\nHigher risk|Consider postoperative RT by margins, stage and histology\nBorderline/unresectable|Induction platinum-based therapy then reassess\nDisseminated|Histology-specific systemic therapy ± selected local treatments\n@end\n## 7. ABSITE pitfalls\nMasaoka-Koga is older capsular invasion staging; don't mix with TNM. Version 9 moved lung/phrenic invasion to T2. Evaluate myasthenia gravis before thymectomy; avoid unnecessary biopsy in a classic resectable thymoma.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Thymoma / thymic carcinoma: T1a/b — t / defining features?",
+      "answer": "≤5 / >5 cm, confined to thymus/mediastinal fat or mediastinal pleura"
+    },
+    {
+      "key": "q02",
+      "question": "Thymoma / thymic carcinoma: T2 — t / defining features?",
+      "answer": "Pericardium, lung or phrenic nerve"
+    },
+    {
+      "key": "q03",
+      "question": "Thymoma / thymic carcinoma: T3 — t / defining features?",
+      "answer": "Brachiocephalic vein, SVC, chest wall or extrapericardial pulmonary vessels"
+    },
+    {
+      "key": "q04",
+      "question": "Thymoma / thymic carcinoma: T4 — t / defining features?",
+      "answer": "Aorta/arch branches, intrapericardial pulmonary vessels, myocardium, trachea or esophagus"
+    },
+    {
+      "key": "q05",
+      "question": "Thymoma / thymic carcinoma: N0 — n / spread?",
+      "answer": "No nodes"
+    },
+    {
+      "key": "q06",
+      "question": "Thymoma / thymic carcinoma: N1 — n / spread?",
+      "answer": "Anterior/perithymic nodes"
+    },
+    {
+      "key": "q07",
+      "question": "Thymoma / thymic carcinoma: N2 — n / spread?",
+      "answer": "Deep intrathoracic or cervical nodes"
+    },
+    {
+      "key": "q08",
+      "question": "Thymoma / thymic carcinoma: M1a — m / dissemination?",
+      "answer": "Separate pleural/pericardial nodules"
+    },
+    {
+      "key": "q09",
+      "question": "Thymoma / thymic carcinoma: M1b — m / dissemination?",
+      "answer": "Pulmonary intraparenchymal or distant organ metastasis"
+    },
+    {
+      "key": "q10",
+      "question": "Thymoma / thymic carcinoma: I — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q11",
+      "question": "Thymoma / thymic carcinoma: II — stage grouping?",
+      "answer": "T2 N0"
+    },
+    {
+      "key": "q12",
+      "question": "Thymoma / thymic carcinoma: IIIA — stage grouping?",
+      "answer": "T3 N0"
+    },
+    {
+      "key": "q13",
+      "question": "Thymoma / thymic carcinoma: IIIB — stage grouping?",
+      "answer": "T4 N0"
+    },
+    {
+      "key": "q14",
+      "question": "Thymoma / thymic carcinoma: IVA — stage grouping?",
+      "answer": "N1 M0 or M1a with N0–1"
+    },
+    {
+      "key": "q15",
+      "question": "Thymoma / thymic carcinoma: IVB — stage grouping?",
+      "answer": "N2 or M1b"
+    },
+    {
+      "key": "q16",
+      "question": "Thymoma / thymic carcinoma: Resectable — treatment?",
+      "answer": "Complete thymectomy/en bloc involved structures"
+    },
+    {
+      "key": "q17",
+      "question": "Thymoma / thymic carcinoma: Higher risk — treatment?",
+      "answer": "Consider postoperative RT by margins, stage and histology"
+    },
+    {
+      "key": "q18",
+      "question": "Thymoma / thymic carcinoma: Borderline/unresectable — treatment?",
+      "answer": "Induction platinum-based therapy then reassess"
+    },
+    {
+      "key": "q19",
+      "question": "Thymoma / thymic carcinoma: Disseminated — treatment?",
+      "answer": "Histology-specific systemic therapy ± selected local treatments"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://itmig.org/about-thymic-tumors/staging/",
+    "https://www.cancer.gov/types/thymus-cancer/hp/thymoma-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1a/b",
+      "meaning": "≤5 / >5 cm, confined to thymus/mediastinal fat or mediastinal pleura"
+    },
+    {
+      "cue": "T2",
+      "meaning": "Pericardium, lung or phrenic nerve"
+    },
+    {
+      "cue": "T3",
+      "meaning": "Brachiocephalic vein, SVC, chest wall or extrapericardial pulmonary vessels"
+    },
+    {
+      "cue": "T4",
+      "meaning": "Aorta/arch branches, intrapericardial pulmonary vessels, myocardium, trachea or esophagus"
+    }
+  ],
+  "primaryImage": "solid-thymus-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Thoracic",
+  "treatmentImage": "solid-thymus-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

@@ -1,0 +1,147 @@
+{
+  "id": "solid-rcc",
+  "title": "Renal cell carcinoma",
+  "cat": "Oncology",
+  "cue": "4–7–10; Vein then Gerota",
+  "body": "## 1. Staging system\nAJCC 8\n## 2. T / defining features\n@T|Feature|Definition\nT1a/b|≤4 / >4–7 cm confined to kidney\nT2a/b|>7–10 / >10 cm confined\nT3a|Renal vein/segmental branches, pelvicalyceal system, renal sinus/perinephric fat but within Gerota\nT3b|IVC below diaphragm\nT3c|IVC above diaphragm or caval wall invasion\nT4|Beyond Gerota including direct ipsilateral adrenal invasion\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|None\nN1|Regional nodes\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant metastasis\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|T1 N0\nII|T2 N0\nIII|T3 N0 or T1–3 N1\nIV|T4 or M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-rcc-treatment.svg\n@T|Situation|Definition\nT1|Partial nephrectomy when feasible; selected small masses surveillance/ablation\nT2|Radical nephrectomy often, partial selected\nT3|Nephrectomy ± thrombectomy in selected fit patients\nHigh-risk clear cell|Consider adjuvant pembrolizumab\nM1|IO/TKI or IO/IO; selected cytoreductive surgery\n@end\n## 7. ABSITE pitfalls\nDirect adrenal invasion is T4; discontinuous adrenal metastasis M1. Vein invasion is T3, not automatically M1. No routine adrenalectomy with normal gland.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Renal cell carcinoma: T1a/b — t / defining features?",
+      "answer": "≤4 / >4–7 cm confined to kidney"
+    },
+    {
+      "key": "q02",
+      "question": "Renal cell carcinoma: T2a/b — t / defining features?",
+      "answer": ">7–10 / >10 cm confined"
+    },
+    {
+      "key": "q03",
+      "question": "Renal cell carcinoma: T3a — t / defining features?",
+      "answer": "Renal vein/segmental branches, pelvicalyceal system, renal sinus/perinephric fat but within Gerota"
+    },
+    {
+      "key": "q04",
+      "question": "Renal cell carcinoma: T3b — t / defining features?",
+      "answer": "IVC below diaphragm"
+    },
+    {
+      "key": "q05",
+      "question": "Renal cell carcinoma: T3c — t / defining features?",
+      "answer": "IVC above diaphragm or caval wall invasion"
+    },
+    {
+      "key": "q06",
+      "question": "Renal cell carcinoma: T4 — t / defining features?",
+      "answer": "Beyond Gerota including direct ipsilateral adrenal invasion"
+    },
+    {
+      "key": "q07",
+      "question": "Renal cell carcinoma: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q08",
+      "question": "Renal cell carcinoma: N1 — n / spread?",
+      "answer": "Regional nodes"
+    },
+    {
+      "key": "q09",
+      "question": "Renal cell carcinoma: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q10",
+      "question": "Renal cell carcinoma: M1 — m / dissemination?",
+      "answer": "Distant metastasis"
+    },
+    {
+      "key": "q11",
+      "question": "Renal cell carcinoma: I — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q12",
+      "question": "Renal cell carcinoma: II — stage grouping?",
+      "answer": "T2 N0"
+    },
+    {
+      "key": "q13",
+      "question": "Renal cell carcinoma: III — stage grouping?",
+      "answer": "T3 N0 or T1–3 N1"
+    },
+    {
+      "key": "q14",
+      "question": "Renal cell carcinoma: IV — stage grouping?",
+      "answer": "T4 or M1"
+    },
+    {
+      "key": "q15",
+      "question": "Renal cell carcinoma: T1 — treatment?",
+      "answer": "Partial nephrectomy when feasible; selected small masses surveillance/ablation"
+    },
+    {
+      "key": "q16",
+      "question": "Renal cell carcinoma: T2 — treatment?",
+      "answer": "Radical nephrectomy often, partial selected"
+    },
+    {
+      "key": "q17",
+      "question": "Renal cell carcinoma: T3 — treatment?",
+      "answer": "Nephrectomy ± thrombectomy in selected fit patients"
+    },
+    {
+      "key": "q18",
+      "question": "Renal cell carcinoma: High-risk clear cell — treatment?",
+      "answer": "Consider adjuvant pembrolizumab"
+    },
+    {
+      "key": "q19",
+      "question": "Renal cell carcinoma: M1 — treatment?",
+      "answer": "IO/TKI or IO/IO; selected cytoreductive surgery"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/kidney/hp/kidney-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1a/b",
+      "meaning": "≤4 / >4–7 cm confined to kidney"
+    },
+    {
+      "cue": "T2a/b",
+      "meaning": ">7–10 / >10 cm confined"
+    },
+    {
+      "cue": "T3a",
+      "meaning": "Renal vein/segmental branches, pelvicalyceal system, renal sinus/perinephric fat but within Gerota"
+    },
+    {
+      "cue": "T3b",
+      "meaning": "IVC below diaphragm"
+    },
+    {
+      "cue": "T3c",
+      "meaning": "IVC above diaphragm or caval wall invasion"
+    },
+    {
+      "cue": "T4",
+      "meaning": "Beyond Gerota including direct ipsilateral adrenal invasion"
+    }
+  ],
+  "primaryImage": "solid-rcc-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Genitourinary",
+  "treatmentImage": "solid-rcc-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

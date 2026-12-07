@@ -1,0 +1,167 @@
+{
+  "id": "solid-oral",
+  "title": "Oral cavity / anterior two-thirds tongue SCC",
+  "cat": "Oncology",
+  "cue": "2–4 cm plus 5–10 mm DOI",
+  "body": "## 1. Staging system\nAJCC 8\n## 2. T / defining features\n@T|Feature|Definition\nTis|In situ\nT1|≤2 cm AND DOI ≤5 mm\nT2|≤2 cm with DOI >5 mm OR >2–4 cm with DOI ≤10 mm\nT3|>2–4 cm with DOI >10 mm OR >4 cm with DOI ≤10 mm\nT4a|>4 cm with DOI >10 mm or invasion of adjacent structures (e.g. through cortical bone, maxillary sinus, facial skin)\nT4b|Masticator space, pterygoid plates, skull base or carotid encasement\n@end\n## 3. N / regional spread\n@T|Feature|Definition\ncN1|Single ipsilateral node ≤3 cm ENE negative\ncN2|Selected larger/multiple/bilateral nodes ≤6 cm or single small ipsilateral ENE positive\ncN3|>6 cm or advanced clinical ENE\npN|Different ENE-based details\nN0|None\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant disease\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|T1 N0\nII|T2 N0\nIII|T3 N0 or T1–3 N1\nIVA|T4a N0–1 or T1–4a N2\nIVB|T4b or N3\nIVC|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-oral-treatment.svg\n@T|Situation|Definition\nEarly|Resection with appropriate neck staging\nAdvanced resectable|Composite resection/reconstruction + neck dissection\nAdverse features|Postop RT; positive margins or ENE → concurrent cisplatin/RT if eligible\nUnresectable/relapsed|Systemic/RT strategies\n@end\n## 7. ABSITE pitfalls\nDOI measures from reconstructed basement membrane, not tumor thickness. Tongue base is oropharynx, not oral cavity. Superficial erosion of bone/tooth socket alone in gingival primary is not T4.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: Tis — t / defining features?",
+      "answer": "In situ"
+    },
+    {
+      "key": "q02",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: T1 — t / defining features?",
+      "answer": "≤2 cm AND DOI ≤5 mm"
+    },
+    {
+      "key": "q03",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: T2 — t / defining features?",
+      "answer": "≤2 cm with DOI >5 mm OR >2–4 cm with DOI ≤10 mm"
+    },
+    {
+      "key": "q04",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: T3 — t / defining features?",
+      "answer": ">2–4 cm with DOI >10 mm OR >4 cm with DOI ≤10 mm"
+    },
+    {
+      "key": "q05",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: T4a — t / defining features?",
+      "answer": ">4 cm with DOI >10 mm or invasion of adjacent structures (e.g. through cortical bone, maxillary sinus, facial skin)"
+    },
+    {
+      "key": "q06",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: T4b — t / defining features?",
+      "answer": "Masticator space, pterygoid plates, skull base or carotid encasement"
+    },
+    {
+      "key": "q07",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: cN1 — n / spread?",
+      "answer": "Single ipsilateral node ≤3 cm ENE negative"
+    },
+    {
+      "key": "q08",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: cN2 — n / spread?",
+      "answer": "Selected larger/multiple/bilateral nodes ≤6 cm or single small ipsilateral ENE positive"
+    },
+    {
+      "key": "q09",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: cN3 — n / spread?",
+      "answer": ">6 cm or advanced clinical ENE"
+    },
+    {
+      "key": "q10",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: pN — n / spread?",
+      "answer": "Different ENE-based details"
+    },
+    {
+      "key": "q11",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q12",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q13",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: M1 — m / dissemination?",
+      "answer": "Distant disease"
+    },
+    {
+      "key": "q14",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: I — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q15",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: II — stage grouping?",
+      "answer": "T2 N0"
+    },
+    {
+      "key": "q16",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: III — stage grouping?",
+      "answer": "T3 N0 or T1–3 N1"
+    },
+    {
+      "key": "q17",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: IVA — stage grouping?",
+      "answer": "T4a N0–1 or T1–4a N2"
+    },
+    {
+      "key": "q18",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: IVB — stage grouping?",
+      "answer": "T4b or N3"
+    },
+    {
+      "key": "q19",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: IVC — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q20",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: Early — treatment?",
+      "answer": "Resection with appropriate neck staging"
+    },
+    {
+      "key": "q21",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: Advanced resectable — treatment?",
+      "answer": "Composite resection/reconstruction + neck dissection"
+    },
+    {
+      "key": "q22",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: Adverse features — treatment?",
+      "answer": "Postop RT; positive margins or ENE → concurrent cisplatin/RT if eligible"
+    },
+    {
+      "key": "q23",
+      "question": "Oral cavity / anterior two-thirds tongue SCC: Unresectable/relapsed — treatment?",
+      "answer": "Systemic/RT strategies"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/head-and-neck/hp/adult/lip-mouth-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "Tis",
+      "meaning": "In situ"
+    },
+    {
+      "cue": "T1",
+      "meaning": "≤2 cm AND DOI ≤5 mm"
+    },
+    {
+      "cue": "T2",
+      "meaning": "≤2 cm with DOI >5 mm OR >2–4 cm with DOI ≤10 mm"
+    },
+    {
+      "cue": "T3",
+      "meaning": ">2–4 cm with DOI >10 mm OR >4 cm with DOI ≤10 mm"
+    },
+    {
+      "cue": "T4a",
+      "meaning": ">4 cm with DOI >10 mm or invasion of adjacent structures (e.g. through cortical bone, maxillary sinus, facial skin)"
+    },
+    {
+      "cue": "T4b",
+      "meaning": "Masticator space, pterygoid plates, skull base or carotid encasement"
+    }
+  ],
+  "primaryImage": "solid-oral-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Head and neck",
+  "treatmentImage": "solid-oral-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

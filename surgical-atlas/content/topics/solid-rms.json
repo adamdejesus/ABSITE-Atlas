@@ -1,0 +1,115 @@
+{
+  "id": "solid-rms",
+  "title": "Rhabdomyosarcoma (skeletal muscle differentiation)",
+  "cat": "Oncology",
+  "cue": "Site → 5 → Nodes → Mets; then residual group",
+  "body": "## 1. Staging system\nCOG pretreatment stage + clinical group\n## 2. T / defining features\n@T|Feature|Definition\nT1|Confined to anatomic site\nT2|Extension/fixation beyond site\na/b|≤5 / >5 cm\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|No regional involvement\nN1|Regional involvement\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|No distant spread\nM1|Distant disease\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\n1|Favorable site M0\n2|Unfavorable site ≤5 cm N0/NX M0\n3|Unfavorable site >5 cm or N1 M0\n4|M1\nClinical group I–IV|Completely resected / microscopic residual or resected regional nodes / gross residual / distant disease\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-rms-treatment.svg\n@T|Situation|Definition\nDiagnosis|Planned biopsy with pediatric sarcoma team\nLocalized|Risk-adapted chemotherapy plus surgery and/or RT\nMetastatic|Multiagent systemic plus selected local control\n@end\n## 7. ABSITE pitfalls\nFavorable sites include orbit, nonparameningeal head/neck, GU except bladder/prostate and biliary tract in classic staging. Fusion status and age affect risk. Do not apply adult 5–10–15 soft-tissue sarcoma stage groups.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Rhabdomyosarcoma (skeletal muscle differentiation): T1 — t / defining features?",
+      "answer": "Confined to anatomic site"
+    },
+    {
+      "key": "q02",
+      "question": "Rhabdomyosarcoma (skeletal muscle differentiation): T2 — t / defining features?",
+      "answer": "Extension/fixation beyond site"
+    },
+    {
+      "key": "q03",
+      "question": "Rhabdomyosarcoma (skeletal muscle differentiation): a/b — t / defining features?",
+      "answer": "≤5 / >5 cm"
+    },
+    {
+      "key": "q04",
+      "question": "Rhabdomyosarcoma (skeletal muscle differentiation): N0 — n / spread?",
+      "answer": "No regional involvement"
+    },
+    {
+      "key": "q05",
+      "question": "Rhabdomyosarcoma (skeletal muscle differentiation): N1 — n / spread?",
+      "answer": "Regional involvement"
+    },
+    {
+      "key": "q06",
+      "question": "Rhabdomyosarcoma (skeletal muscle differentiation): M0 — m / dissemination?",
+      "answer": "No distant spread"
+    },
+    {
+      "key": "q07",
+      "question": "Rhabdomyosarcoma (skeletal muscle differentiation): M1 — m / dissemination?",
+      "answer": "Distant disease"
+    },
+    {
+      "key": "q08",
+      "question": "Rhabdomyosarcoma (skeletal muscle differentiation): 1 — stage grouping?",
+      "answer": "Favorable site M0"
+    },
+    {
+      "key": "q09",
+      "question": "Rhabdomyosarcoma (skeletal muscle differentiation): 2 — stage grouping?",
+      "answer": "Unfavorable site ≤5 cm N0/NX M0"
+    },
+    {
+      "key": "q10",
+      "question": "Rhabdomyosarcoma (skeletal muscle differentiation): 3 — stage grouping?",
+      "answer": "Unfavorable site >5 cm or N1 M0"
+    },
+    {
+      "key": "q11",
+      "question": "Rhabdomyosarcoma (skeletal muscle differentiation): 4 — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q12",
+      "question": "Rhabdomyosarcoma (skeletal muscle differentiation): Clinical group I–IV — stage grouping?",
+      "answer": "Completely resected / microscopic residual or resected regional nodes / gross residual / distant disease"
+    },
+    {
+      "key": "q13",
+      "question": "Rhabdomyosarcoma (skeletal muscle differentiation): Diagnosis — treatment?",
+      "answer": "Planned biopsy with pediatric sarcoma team"
+    },
+    {
+      "key": "q14",
+      "question": "Rhabdomyosarcoma (skeletal muscle differentiation): Localized — treatment?",
+      "answer": "Risk-adapted chemotherapy plus surgery and/or RT"
+    },
+    {
+      "key": "q15",
+      "question": "Rhabdomyosarcoma (skeletal muscle differentiation): Metastatic — treatment?",
+      "answer": "Multiagent systemic plus selected local control"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/rhabdomyosarcoma-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "Confined to anatomic site"
+    },
+    {
+      "cue": "T2",
+      "meaning": "Extension/fixation beyond site"
+    },
+    {
+      "cue": "a/b",
+      "meaning": "≤5 / >5 cm"
+    }
+  ],
+  "primaryImage": "solid-rms-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Sarcoma and abdominal tumors",
+  "treatmentImage": "solid-rms-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

@@ -1,0 +1,135 @@
+{
+  "id": "solid-pnet",
+  "title": "Pancreatic well-differentiated NET",
+  "cat": "GI / HPB",
+  "cue": "2–4, duo/bile, then organs",
+  "body": "## 1. Staging system\nAJCC version 9 (2024)\n## 2. T / defining features\n@T|Feature|Definition\nT1|<2 cm confined to pancreas\nT2|2–4 cm confined\nT3|>4 cm or duodenum/CBD invasion\nT4|Adjacent organs or major vessel wall invasion\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|None\nN1|Regional nodes\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1a|Liver only\nM1b|Extrahepatic only\nM1c|Both\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|T1 N0\nII|T2–3 N0\nIII|T4 N0 or N1 M0\nIV|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-pnet-treatment.svg\n@T|Situation|Definition\nFunctional localized|Resection or selected enucleation by location, size and duct relationship\nSmall asymptomatic nonfunctional|Selected surveillance\nHigher risk|Formal pancreatic resection with appropriate nodes\nAdvanced|Somatostatin analogs, targeted therapy, PRRT or other systemic/liver-directed options according to grade and biology\n@end\n## 7. ABSITE pitfalls\nDifferent from PDAC and from poorly differentiated neuroendocrine carcinoma. Ki-67/mitoses determine grade; hormone secretion and somatostatin receptor expression matter. Connect to existing PNET location mnemonic.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Pancreatic well-differentiated NET: T1 — t / defining features?",
+      "answer": "<2 cm confined to pancreas"
+    },
+    {
+      "key": "q02",
+      "question": "Pancreatic well-differentiated NET: T2 — t / defining features?",
+      "answer": "2–4 cm confined"
+    },
+    {
+      "key": "q03",
+      "question": "Pancreatic well-differentiated NET: T3 — t / defining features?",
+      "answer": ">4 cm or duodenum/CBD invasion"
+    },
+    {
+      "key": "q04",
+      "question": "Pancreatic well-differentiated NET: T4 — t / defining features?",
+      "answer": "Adjacent organs or major vessel wall invasion"
+    },
+    {
+      "key": "q05",
+      "question": "Pancreatic well-differentiated NET: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q06",
+      "question": "Pancreatic well-differentiated NET: N1 — n / spread?",
+      "answer": "Regional nodes"
+    },
+    {
+      "key": "q07",
+      "question": "Pancreatic well-differentiated NET: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q08",
+      "question": "Pancreatic well-differentiated NET: M1a — m / dissemination?",
+      "answer": "Liver only"
+    },
+    {
+      "key": "q09",
+      "question": "Pancreatic well-differentiated NET: M1b — m / dissemination?",
+      "answer": "Extrahepatic only"
+    },
+    {
+      "key": "q10",
+      "question": "Pancreatic well-differentiated NET: M1c — m / dissemination?",
+      "answer": "Both"
+    },
+    {
+      "key": "q11",
+      "question": "Pancreatic well-differentiated NET: I — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q12",
+      "question": "Pancreatic well-differentiated NET: II — stage grouping?",
+      "answer": "T2–3 N0"
+    },
+    {
+      "key": "q13",
+      "question": "Pancreatic well-differentiated NET: III — stage grouping?",
+      "answer": "T4 N0 or N1 M0"
+    },
+    {
+      "key": "q14",
+      "question": "Pancreatic well-differentiated NET: IV — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q15",
+      "question": "Pancreatic well-differentiated NET: Functional localized — treatment?",
+      "answer": "Resection or selected enucleation by location, size and duct relationship"
+    },
+    {
+      "key": "q16",
+      "question": "Pancreatic well-differentiated NET: Small asymptomatic nonfunctional — treatment?",
+      "answer": "Selected surveillance"
+    },
+    {
+      "key": "q17",
+      "question": "Pancreatic well-differentiated NET: Higher risk — treatment?",
+      "answer": "Formal pancreatic resection with appropriate nodes"
+    },
+    {
+      "key": "q18",
+      "question": "Pancreatic well-differentiated NET: Advanced — treatment?",
+      "answer": "Somatostatin analogs, targeted therapy, PRRT or other systemic/liver-directed options according to grade and biology"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/pancreatic/hp/pnet-treatment-pdq",
+    "https://acsjournals.onlinelibrary.wiley.com/doi/10.3322/caac.21840"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "<2 cm confined to pancreas"
+    },
+    {
+      "cue": "T2",
+      "meaning": "2–4 cm confined"
+    },
+    {
+      "cue": "T3",
+      "meaning": ">4 cm or duodenum/CBD invasion"
+    },
+    {
+      "cue": "T4",
+      "meaning": "Adjacent organs or major vessel wall invasion"
+    }
+  ],
+  "primaryImage": "solid-pnet-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Hepatobiliary",
+  "treatmentImage": "solid-pnet-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

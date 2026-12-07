@@ -1,0 +1,97 @@
+{
+  "id": "solid-acute-leukemia",
+  "title": "Acute leukemia (AML / ALL) and CML",
+  "cat": "Hematology",
+  "cue": "Genes not TNM; APL = ATRA now",
+  "body": "## 1. Staging system\nELN / lineage-specific risk; CML phases\n## 2. T / defining features\n@T|Feature|Definition\nAML|Genetics, marrow blasts, response/MRD\nALL|Lineage, genetics, CNS disease, MRD\nCML|Chronic vs blast phase (classification-dependent accelerated phase)\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN|Not applicable\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM|Not applicable\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nNo I–IV|Risk groups and response determine treatment; APL separate emergency\nCML BCR|:ABL1 monitoring\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-acute-leukemia-treatment.svg\n@T|Situation|Definition\nAPL suspected|Urgent ATRA with heme team and DIC correction\nAML|Induction or lower-intensity therapy then risk-adapted consolidation/transplant\nALL|Multiagent therapy + CNS prophylaxis ± targeted agents\nCML|TKI and molecular monitoring\n@end\n## 7. ABSITE pitfalls\nSurgical issues: neutropenic enterocolitis usually nonoperative unless perforation, uncontrolled bleeding or deterioration; infection/bleeding risks; tumor lysis (K/phosphate/urate up, Ca down). No TNM.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Acute leukemia (AML / ALL) and CML: AML — t / defining features?",
+      "answer": "Genetics, marrow blasts, response/MRD"
+    },
+    {
+      "key": "q02",
+      "question": "Acute leukemia (AML / ALL) and CML: ALL — t / defining features?",
+      "answer": "Lineage, genetics, CNS disease, MRD"
+    },
+    {
+      "key": "q03",
+      "question": "Acute leukemia (AML / ALL) and CML: CML — t / defining features?",
+      "answer": "Chronic vs blast phase (classification-dependent accelerated phase)"
+    },
+    {
+      "key": "q04",
+      "question": "Acute leukemia (AML / ALL) and CML: N — n / spread?",
+      "answer": "Not applicable"
+    },
+    {
+      "key": "q05",
+      "question": "Acute leukemia (AML / ALL) and CML: M — m / dissemination?",
+      "answer": "Not applicable"
+    },
+    {
+      "key": "q06",
+      "question": "Acute leukemia (AML / ALL) and CML: No I–IV — stage grouping?",
+      "answer": "Risk groups and response determine treatment; APL separate emergency"
+    },
+    {
+      "key": "q07",
+      "question": "Acute leukemia (AML / ALL) and CML: CML BCR — stage grouping?",
+      "answer": ":ABL1 monitoring"
+    },
+    {
+      "key": "q08",
+      "question": "Acute leukemia (AML / ALL) and CML: APL suspected — treatment?",
+      "answer": "Urgent ATRA with heme team and DIC correction"
+    },
+    {
+      "key": "q09",
+      "question": "Acute leukemia (AML / ALL) and CML: AML — treatment?",
+      "answer": "Induction or lower-intensity therapy then risk-adapted consolidation/transplant"
+    },
+    {
+      "key": "q10",
+      "question": "Acute leukemia (AML / ALL) and CML: ALL — treatment?",
+      "answer": "Multiagent therapy + CNS prophylaxis ± targeted agents"
+    },
+    {
+      "key": "q11",
+      "question": "Acute leukemia (AML / ALL) and CML: CML — treatment?",
+      "answer": "TKI and molecular monitoring"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq",
+    "https://www.cancer.gov/types/leukemia/hp/adult-all-treatment-pdq",
+    "https://www.cancer.gov/types/leukemia/hp"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "AML",
+      "meaning": "Genetics, marrow blasts, response/MRD"
+    },
+    {
+      "cue": "ALL",
+      "meaning": "Lineage, genetics, CNS disease, MRD"
+    },
+    {
+      "cue": "CML",
+      "meaning": "Chronic vs blast phase (classification-dependent accelerated phase)"
+    }
+  ],
+  "primaryImage": "solid-acute-leukemia-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Hematologic and splenic",
+  "treatmentImage": "solid-acute-leukemia-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

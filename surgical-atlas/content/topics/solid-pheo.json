@@ -1,0 +1,120 @@
+{
+  "id": "solid-pheo",
+  "title": "Pheochromocytoma / sympathetic paraganglioma",
+  "cat": "Endocrine",
+  "cue": "5–Outside; Phirst, Phull",
+  "body": "## 1. Staging system\nAJCC 8\n## 2. T / defining features\n@T|Feature|Definition\nT1|Pheo <5 cm without extra-adrenal invasion\nT2|Pheo ≥5 cm or sympathetic PGL any size, no surrounding invasion\nT3|Invasion of surrounding tissues\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|None\nN1|Regional nodes\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM1a|Bone only\nM1b|Distant nodes, liver or lung without bone\nM1c|Bone plus other distant sites\nM0|None\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|T1 N0\nII|T2 N0\nIII|T3 or N1 M0\nIV|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-pheo-treatment.svg\n@T|Situation|Definition\nBefore surgery|Alpha blockade then volume expansion; beta only after adequate alpha blockade if needed\nLocalized|Adrenalectomy or site-directed resection\nMetastatic|Genotype/functional imaging-guided systemic, radionuclide or local treatments\n@end\n## 7. ABSITE pitfalls\nAll PPGL have metastatic potential. Histology cannot reliably declare benignity. Parasympathetic head/neck PGL not covered by this AJCC scheme. Genetic evaluation is important.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: T1 — t / defining features?",
+      "answer": "Pheo <5 cm without extra-adrenal invasion"
+    },
+    {
+      "key": "q02",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: T2 — t / defining features?",
+      "answer": "Pheo ≥5 cm or sympathetic PGL any size, no surrounding invasion"
+    },
+    {
+      "key": "q03",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: T3 — t / defining features?",
+      "answer": "Invasion of surrounding tissues"
+    },
+    {
+      "key": "q04",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q05",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: N1 — n / spread?",
+      "answer": "Regional nodes"
+    },
+    {
+      "key": "q06",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: M1a — m / dissemination?",
+      "answer": "Bone only"
+    },
+    {
+      "key": "q07",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: M1b — m / dissemination?",
+      "answer": "Distant nodes, liver or lung without bone"
+    },
+    {
+      "key": "q08",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: M1c — m / dissemination?",
+      "answer": "Bone plus other distant sites"
+    },
+    {
+      "key": "q09",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q10",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: I — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q11",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: II — stage grouping?",
+      "answer": "T2 N0"
+    },
+    {
+      "key": "q12",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: III — stage grouping?",
+      "answer": "T3 or N1 M0"
+    },
+    {
+      "key": "q13",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: IV — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q14",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: Before surgery — treatment?",
+      "answer": "Alpha blockade then volume expansion; beta only after adequate alpha blockade if needed"
+    },
+    {
+      "key": "q15",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: Localized — treatment?",
+      "answer": "Adrenalectomy or site-directed resection"
+    },
+    {
+      "key": "q16",
+      "question": "Pheochromocytoma / sympathetic paraganglioma: Metastatic — treatment?",
+      "answer": "Genotype/functional imaging-guided systemic, radionuclide or local treatments"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/pheochromocytoma/hp/pheochromocytoma-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "Pheo <5 cm without extra-adrenal invasion"
+    },
+    {
+      "cue": "T2",
+      "meaning": "Pheo ≥5 cm or sympathetic PGL any size, no surrounding invasion"
+    },
+    {
+      "cue": "T3",
+      "meaning": "Invasion of surrounding tissues"
+    }
+  ],
+  "primaryImage": "solid-pheo-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Endocrine",
+  "treatmentImage": "solid-pheo-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

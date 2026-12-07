@@ -1,0 +1,192 @@
+{
+  "id": "solid-melanoma",
+  "title": "Cutaneous melanoma",
+  "cat": "Oncology",
+  "cue": "0.8–1–2–4 mm; Ulceration upgrades B",
+  "body": "## 1. Staging system\nAJCC 8\n## 2. T / defining features\n@T|Feature|Definition\nTis|In situ\nT1a|<0.8 mm without ulceration\nT1b|<0.8 ulcerated OR 0.8–1 mm with/without ulceration\nT2a/b|>1–2 mm without/with ulceration\nT3a/b|>2–4 mm without/with ulceration\nT4a/b|>4 mm without/with ulceration\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN1|1 node or in-transit/satellite/microsatellite with no nodes (N1c)\nN2|2–3 nodes or one node with in-transit disease\nN3|≥4/matted nodes or ≥2 nodes with in-transit disease\nN0|None\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM1a|Skin/soft tissue/nonregional nodes\nM1b|Lung\nM1c|Non-CNS visceral\nM1d|CNS\nM0|None\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\n0|Tis N0\npIA|T1a/b N0\npIB|T2a N0\npIIA|T2b/T3a N0\npIIB|T3b/T4a N0\npIIC|T4b N0\nIII|Regional nodes or satellites/in-transit\nIV|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-melanoma-treatment.svg\n@T|Situation|Definition\nBiopsy|Excisional narrow margins if feasible\nWLE|In situ 0.5–1 cm, ≤1 mm 1 cm, >1–2 mm 1–2 cm, >2 mm 2 cm\nSLNB|Discuss T1b, recommend/offer for >1 mm as appropriate\nHigh-risk II/III|Adjuvant immunotherapy, BRAF/MEK in selected stage III\nM1|Immunotherapy/targeted therapy\n@end\n## 7. ABSITE pitfalls\nBreslow thickness, not Clark level, drives T. Ulceration B rule applies T2–4, not all T1. Positive SLN does not automatically require completion dissection. Neoadjuvant immunotherapy for selected resectable macroscopic stage III is evolving.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Cutaneous melanoma: Tis — t / defining features?",
+      "answer": "In situ"
+    },
+    {
+      "key": "q02",
+      "question": "Cutaneous melanoma: T1a — t / defining features?",
+      "answer": "<0.8 mm without ulceration"
+    },
+    {
+      "key": "q03",
+      "question": "Cutaneous melanoma: T1b — t / defining features?",
+      "answer": "<0.8 ulcerated OR 0.8–1 mm with/without ulceration"
+    },
+    {
+      "key": "q04",
+      "question": "Cutaneous melanoma: T2a/b — t / defining features?",
+      "answer": ">1–2 mm without/with ulceration"
+    },
+    {
+      "key": "q05",
+      "question": "Cutaneous melanoma: T3a/b — t / defining features?",
+      "answer": ">2–4 mm without/with ulceration"
+    },
+    {
+      "key": "q06",
+      "question": "Cutaneous melanoma: T4a/b — t / defining features?",
+      "answer": ">4 mm without/with ulceration"
+    },
+    {
+      "key": "q07",
+      "question": "Cutaneous melanoma: N1 — n / spread?",
+      "answer": "1 node or in-transit/satellite/microsatellite with no nodes (N1c)"
+    },
+    {
+      "key": "q08",
+      "question": "Cutaneous melanoma: N2 — n / spread?",
+      "answer": "2–3 nodes or one node with in-transit disease"
+    },
+    {
+      "key": "q09",
+      "question": "Cutaneous melanoma: N3 — n / spread?",
+      "answer": "≥4/matted nodes or ≥2 nodes with in-transit disease"
+    },
+    {
+      "key": "q10",
+      "question": "Cutaneous melanoma: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q11",
+      "question": "Cutaneous melanoma: M1a — m / dissemination?",
+      "answer": "Skin/soft tissue/nonregional nodes"
+    },
+    {
+      "key": "q12",
+      "question": "Cutaneous melanoma: M1b — m / dissemination?",
+      "answer": "Lung"
+    },
+    {
+      "key": "q13",
+      "question": "Cutaneous melanoma: M1c — m / dissemination?",
+      "answer": "Non-CNS visceral"
+    },
+    {
+      "key": "q14",
+      "question": "Cutaneous melanoma: M1d — m / dissemination?",
+      "answer": "CNS"
+    },
+    {
+      "key": "q15",
+      "question": "Cutaneous melanoma: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q16",
+      "question": "Cutaneous melanoma: 0 — stage grouping?",
+      "answer": "Tis N0"
+    },
+    {
+      "key": "q17",
+      "question": "Cutaneous melanoma: pIA — stage grouping?",
+      "answer": "T1a/b N0"
+    },
+    {
+      "key": "q18",
+      "question": "Cutaneous melanoma: pIB — stage grouping?",
+      "answer": "T2a N0"
+    },
+    {
+      "key": "q19",
+      "question": "Cutaneous melanoma: pIIA — stage grouping?",
+      "answer": "T2b/T3a N0"
+    },
+    {
+      "key": "q20",
+      "question": "Cutaneous melanoma: pIIB — stage grouping?",
+      "answer": "T3b/T4a N0"
+    },
+    {
+      "key": "q21",
+      "question": "Cutaneous melanoma: pIIC — stage grouping?",
+      "answer": "T4b N0"
+    },
+    {
+      "key": "q22",
+      "question": "Cutaneous melanoma: III — stage grouping?",
+      "answer": "Regional nodes or satellites/in-transit"
+    },
+    {
+      "key": "q23",
+      "question": "Cutaneous melanoma: IV — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q24",
+      "question": "Cutaneous melanoma: Biopsy — treatment?",
+      "answer": "Excisional narrow margins if feasible"
+    },
+    {
+      "key": "q25",
+      "question": "Cutaneous melanoma: WLE — treatment?",
+      "answer": "In situ 0.5–1 cm, ≤1 mm 1 cm, >1–2 mm 1–2 cm, >2 mm 2 cm"
+    },
+    {
+      "key": "q26",
+      "question": "Cutaneous melanoma: SLNB — treatment?",
+      "answer": "Discuss T1b, recommend/offer for >1 mm as appropriate"
+    },
+    {
+      "key": "q27",
+      "question": "Cutaneous melanoma: High-risk II/III — treatment?",
+      "answer": "Adjuvant immunotherapy, BRAF/MEK in selected stage III"
+    },
+    {
+      "key": "q28",
+      "question": "Cutaneous melanoma: M1 — treatment?",
+      "answer": "Immunotherapy/targeted therapy"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/skin/hp/melanoma-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "Tis",
+      "meaning": "In situ"
+    },
+    {
+      "cue": "T1a",
+      "meaning": "<0.8 mm without ulceration"
+    },
+    {
+      "cue": "T1b",
+      "meaning": "<0.8 ulcerated OR 0.8–1 mm with/without ulceration"
+    },
+    {
+      "cue": "T2a/b",
+      "meaning": ">1–2 mm without/with ulceration"
+    },
+    {
+      "cue": "T3a/b",
+      "meaning": ">2–4 mm without/with ulceration"
+    },
+    {
+      "cue": "T4a/b",
+      "meaning": ">4 mm without/with ulceration"
+    }
+  ],
+  "primaryImage": "solid-melanoma-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Skin and cutaneous oncology",
+  "treatmentImage": "solid-melanoma-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

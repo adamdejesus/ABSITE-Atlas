@@ -1,0 +1,176 @@
+{
+  "id": "solid-penile",
+  "title": "Penile squamous cell carcinoma",
+  "cat": "Oncology",
+  "cue": "1 Under; 2 Sponge; 3 Cave; 4 Others",
+  "body": "## 1. Staging system\nAJCC 8\n## 2. T / defining features\n@T|Feature|Definition\nTis|In situ\nTa|Noninvasive localized SCC\nT1a|Subepithelial invasion without LVI/PNI and not high grade\nT1b|LVI/PNI or high grade\nT2|Corpus spongiosum ± urethra\nT3|Corpus cavernosum ± urethra\nT4|Adjacent structures\n@end\n## 3. N / regional spread\n@T|Feature|Definition\npN1|1–2 unilateral inguinal nodes, no ENE\npN2|≥3 unilateral or bilateral inguinal, no ENE\npN3|Pelvic nodes or extranodal extension\npN0|None\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant metastasis\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\n0|Tis/Ta N0\nI|T1a N0\nIIA|T1b/T2 N0\nIIB|T3 N0\nIIIA|T1–3 N1\nIIIB|T1–3 N2\nIV|T4 or N3 or M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-penile-treatment.svg\n@T|Situation|Definition\nSuperficial|Organ-preserving excision/laser/topical treatment in selected patients\nInvasive|Glans-sparing or partial/total penectomy depending on extent\nGroin|Risk-adapted sentinel or inguinal staging/dissection\nBulky/fixed nodes|Often induction cisplatin-based TIP then consolidative surgery if responsive\n@end\n## 7. ABSITE pitfalls\nUrethral involvement alone does not make T3. Inguinal node status critical; clinically negative groin may still need staging.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Penile squamous cell carcinoma: Tis — t / defining features?",
+      "answer": "In situ"
+    },
+    {
+      "key": "q02",
+      "question": "Penile squamous cell carcinoma: Ta — t / defining features?",
+      "answer": "Noninvasive localized SCC"
+    },
+    {
+      "key": "q03",
+      "question": "Penile squamous cell carcinoma: T1a — t / defining features?",
+      "answer": "Subepithelial invasion without LVI/PNI and not high grade"
+    },
+    {
+      "key": "q04",
+      "question": "Penile squamous cell carcinoma: T1b — t / defining features?",
+      "answer": "LVI/PNI or high grade"
+    },
+    {
+      "key": "q05",
+      "question": "Penile squamous cell carcinoma: T2 — t / defining features?",
+      "answer": "Corpus spongiosum ± urethra"
+    },
+    {
+      "key": "q06",
+      "question": "Penile squamous cell carcinoma: T3 — t / defining features?",
+      "answer": "Corpus cavernosum ± urethra"
+    },
+    {
+      "key": "q07",
+      "question": "Penile squamous cell carcinoma: T4 — t / defining features?",
+      "answer": "Adjacent structures"
+    },
+    {
+      "key": "q08",
+      "question": "Penile squamous cell carcinoma: pN1 — n / spread?",
+      "answer": "1–2 unilateral inguinal nodes, no ENE"
+    },
+    {
+      "key": "q09",
+      "question": "Penile squamous cell carcinoma: pN2 — n / spread?",
+      "answer": "≥3 unilateral or bilateral inguinal, no ENE"
+    },
+    {
+      "key": "q10",
+      "question": "Penile squamous cell carcinoma: pN3 — n / spread?",
+      "answer": "Pelvic nodes or extranodal extension"
+    },
+    {
+      "key": "q11",
+      "question": "Penile squamous cell carcinoma: pN0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q12",
+      "question": "Penile squamous cell carcinoma: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q13",
+      "question": "Penile squamous cell carcinoma: M1 — m / dissemination?",
+      "answer": "Distant metastasis"
+    },
+    {
+      "key": "q14",
+      "question": "Penile squamous cell carcinoma: 0 — stage grouping?",
+      "answer": "Tis/Ta N0"
+    },
+    {
+      "key": "q15",
+      "question": "Penile squamous cell carcinoma: I — stage grouping?",
+      "answer": "T1a N0"
+    },
+    {
+      "key": "q16",
+      "question": "Penile squamous cell carcinoma: IIA — stage grouping?",
+      "answer": "T1b/T2 N0"
+    },
+    {
+      "key": "q17",
+      "question": "Penile squamous cell carcinoma: IIB — stage grouping?",
+      "answer": "T3 N0"
+    },
+    {
+      "key": "q18",
+      "question": "Penile squamous cell carcinoma: IIIA — stage grouping?",
+      "answer": "T1–3 N1"
+    },
+    {
+      "key": "q19",
+      "question": "Penile squamous cell carcinoma: IIIB — stage grouping?",
+      "answer": "T1–3 N2"
+    },
+    {
+      "key": "q20",
+      "question": "Penile squamous cell carcinoma: IV — stage grouping?",
+      "answer": "T4 or N3 or M1"
+    },
+    {
+      "key": "q21",
+      "question": "Penile squamous cell carcinoma: Superficial — treatment?",
+      "answer": "Organ-preserving excision/laser/topical treatment in selected patients"
+    },
+    {
+      "key": "q22",
+      "question": "Penile squamous cell carcinoma: Invasive — treatment?",
+      "answer": "Glans-sparing or partial/total penectomy depending on extent"
+    },
+    {
+      "key": "q23",
+      "question": "Penile squamous cell carcinoma: Groin — treatment?",
+      "answer": "Risk-adapted sentinel or inguinal staging/dissection"
+    },
+    {
+      "key": "q24",
+      "question": "Penile squamous cell carcinoma: Bulky/fixed nodes — treatment?",
+      "answer": "Often induction cisplatin-based TIP then consolidative surgery if responsive"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/penile/hp/penile-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "Tis",
+      "meaning": "In situ"
+    },
+    {
+      "cue": "Ta",
+      "meaning": "Noninvasive localized SCC"
+    },
+    {
+      "cue": "T1a",
+      "meaning": "Subepithelial invasion without LVI/PNI and not high grade"
+    },
+    {
+      "cue": "T1b",
+      "meaning": "LVI/PNI or high grade"
+    },
+    {
+      "cue": "T2",
+      "meaning": "Corpus spongiosum ± urethra"
+    },
+    {
+      "cue": "T3",
+      "meaning": "Corpus cavernosum ± urethra"
+    },
+    {
+      "cue": "T4",
+      "meaning": "Adjacent structures"
+    }
+  ],
+  "primaryImage": "solid-penile-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Genitourinary",
+  "treatmentImage": "solid-penile-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

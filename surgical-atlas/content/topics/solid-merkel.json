@@ -1,0 +1,154 @@
+{
+  "id": "solid-merkel",
+  "title": "Merkel cell carcinoma",
+  "cat": "Oncology",
+  "cue": "2–5–Deep; Stage the silent nodes",
+  "body": "## 1. Staging system\nAJCC 8\n## 2. T / defining features\n@T|Feature|Definition\nT1|≤2 cm\nT2|>2–5 cm\nT3|>5 cm\nT4|Fascia, muscle, cartilage or bone invasion\n@end\n## 3. N / regional spread\n@T|Feature|Definition\npN1a|Occult nodal disease\npN1b|Clinically detected nodal metastasis\nN2|In-transit without nodal disease\nN3|In-transit with nodal disease\nN0|None\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM1a|Skin/subcutaneous/distant nodes\nM1b|Lung\nM1c|Other visceral\nM0|None\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|T1 N0\nIIA|T2–3 N0\nIIB|T4 N0\nIII|Regional node/in-transit (subgroup by mode of detection and primary)\nIV|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-merkel-treatment.svg\n@T|Situation|Definition\nLocalized|Wide excision with SLNB in clinically node-negative patients where feasible\nAdjuvant|RT frequently considered\nRegional|RT and/or nodal surgery\nAdvanced|PD-1/PD-L1 immunotherapy\n@end\n## 7. ABSITE pitfalls\nAEIOU recognition: Asymptomatic, Expanding rapidly, Immune suppression, Older, UV-exposed fair skin. Occult nodal risk even small lesions. Clinical vs pathologic N0 stage prognostic differences.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Merkel cell carcinoma: T1 — t / defining features?",
+      "answer": "≤2 cm"
+    },
+    {
+      "key": "q02",
+      "question": "Merkel cell carcinoma: T2 — t / defining features?",
+      "answer": ">2–5 cm"
+    },
+    {
+      "key": "q03",
+      "question": "Merkel cell carcinoma: T3 — t / defining features?",
+      "answer": ">5 cm"
+    },
+    {
+      "key": "q04",
+      "question": "Merkel cell carcinoma: T4 — t / defining features?",
+      "answer": "Fascia, muscle, cartilage or bone invasion"
+    },
+    {
+      "key": "q05",
+      "question": "Merkel cell carcinoma: pN1a — n / spread?",
+      "answer": "Occult nodal disease"
+    },
+    {
+      "key": "q06",
+      "question": "Merkel cell carcinoma: pN1b — n / spread?",
+      "answer": "Clinically detected nodal metastasis"
+    },
+    {
+      "key": "q07",
+      "question": "Merkel cell carcinoma: N2 — n / spread?",
+      "answer": "In-transit without nodal disease"
+    },
+    {
+      "key": "q08",
+      "question": "Merkel cell carcinoma: N3 — n / spread?",
+      "answer": "In-transit with nodal disease"
+    },
+    {
+      "key": "q09",
+      "question": "Merkel cell carcinoma: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q10",
+      "question": "Merkel cell carcinoma: M1a — m / dissemination?",
+      "answer": "Skin/subcutaneous/distant nodes"
+    },
+    {
+      "key": "q11",
+      "question": "Merkel cell carcinoma: M1b — m / dissemination?",
+      "answer": "Lung"
+    },
+    {
+      "key": "q12",
+      "question": "Merkel cell carcinoma: M1c — m / dissemination?",
+      "answer": "Other visceral"
+    },
+    {
+      "key": "q13",
+      "question": "Merkel cell carcinoma: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q14",
+      "question": "Merkel cell carcinoma: I — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q15",
+      "question": "Merkel cell carcinoma: IIA — stage grouping?",
+      "answer": "T2–3 N0"
+    },
+    {
+      "key": "q16",
+      "question": "Merkel cell carcinoma: IIB — stage grouping?",
+      "answer": "T4 N0"
+    },
+    {
+      "key": "q17",
+      "question": "Merkel cell carcinoma: III — stage grouping?",
+      "answer": "Regional node/in-transit (subgroup by mode of detection and primary)"
+    },
+    {
+      "key": "q18",
+      "question": "Merkel cell carcinoma: IV — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q19",
+      "question": "Merkel cell carcinoma: Localized — treatment?",
+      "answer": "Wide excision with SLNB in clinically node-negative patients where feasible"
+    },
+    {
+      "key": "q20",
+      "question": "Merkel cell carcinoma: Adjuvant — treatment?",
+      "answer": "RT frequently considered"
+    },
+    {
+      "key": "q21",
+      "question": "Merkel cell carcinoma: Regional — treatment?",
+      "answer": "RT and/or nodal surgery"
+    },
+    {
+      "key": "q22",
+      "question": "Merkel cell carcinoma: Advanced — treatment?",
+      "answer": "PD-1/PD-L1 immunotherapy"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/skin/hp/merkel-cell-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "≤2 cm"
+    },
+    {
+      "cue": "T2",
+      "meaning": ">2–5 cm"
+    },
+    {
+      "cue": "T3",
+      "meaning": ">5 cm"
+    },
+    {
+      "cue": "T4",
+      "meaning": "Fascia, muscle, cartilage or bone invasion"
+    }
+  ],
+  "primaryImage": "solid-merkel-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Skin and cutaneous oncology",
+  "treatmentImage": "solid-merkel-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

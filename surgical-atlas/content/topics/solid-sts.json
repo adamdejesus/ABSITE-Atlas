@@ -1,0 +1,139 @@
+{
+  "id": "solid-sts",
+  "title": "Extremity / trunk soft-tissue sarcoma (muscle tumor family)",
+  "cat": "Oncology",
+  "cue": "5–10–15 + Grade; SCARE nodes",
+  "body": "## 1. Staging system\nAJCC 8 TNMG\n## 2. T / defining features\n@T|Feature|Definition\nT1|≤5 cm\nT2|>5–10 cm\nT3|>10–15 cm\nT4|>15 cm\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|None\nN1|Regional metastasis (uncommon, histology dependent)\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant disease\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nIA|T1 G1/GX N0\nIB|T2–4 G1/GX N0\nII|T1 G2–3 N0\nIIIA|T2 G2–3 N0\nIIIB|T3–4 G2–3 N0\nIV|N1 or M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-sts-treatment.svg\n@T|Situation|Definition\nSuspicious mass|MRI and planned image-guided core biopsy along resection tract\nLocalized|Wide R0 resection\nRT|Consider pre/postop based on grade, size, depth and margins\nHigh risk|Selected systemic therapy\nMetastatic|Histology-specific systemic ± selected metastasectomy\n@end\n## 7. ABSITE pitfalls\nFNCLCC grade = differentiation, mitoses, necrosis. SCARE = synovial (less consistent), clear cell, angiosarcoma, rhabdomyosarcoma, epithelioid; most sarcomas hematogenous to lung. Avoid unplanned excision. Rhabdomyosarcoma uses distinct pediatric risk staging; do not apply this table universally.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): T1 — t / defining features?",
+      "answer": "≤5 cm"
+    },
+    {
+      "key": "q02",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): T2 — t / defining features?",
+      "answer": ">5–10 cm"
+    },
+    {
+      "key": "q03",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): T3 — t / defining features?",
+      "answer": ">10–15 cm"
+    },
+    {
+      "key": "q04",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): T4 — t / defining features?",
+      "answer": ">15 cm"
+    },
+    {
+      "key": "q05",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q06",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): N1 — n / spread?",
+      "answer": "Regional metastasis (uncommon, histology dependent)"
+    },
+    {
+      "key": "q07",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q08",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): M1 — m / dissemination?",
+      "answer": "Distant disease"
+    },
+    {
+      "key": "q09",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): IA — stage grouping?",
+      "answer": "T1 G1/GX N0"
+    },
+    {
+      "key": "q10",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): IB — stage grouping?",
+      "answer": "T2–4 G1/GX N0"
+    },
+    {
+      "key": "q11",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): II — stage grouping?",
+      "answer": "T1 G2–3 N0"
+    },
+    {
+      "key": "q12",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): IIIA — stage grouping?",
+      "answer": "T2 G2–3 N0"
+    },
+    {
+      "key": "q13",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): IIIB — stage grouping?",
+      "answer": "T3–4 G2–3 N0"
+    },
+    {
+      "key": "q14",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): IV — stage grouping?",
+      "answer": "N1 or M1"
+    },
+    {
+      "key": "q15",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): Suspicious mass — treatment?",
+      "answer": "MRI and planned image-guided core biopsy along resection tract"
+    },
+    {
+      "key": "q16",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): Localized — treatment?",
+      "answer": "Wide R0 resection"
+    },
+    {
+      "key": "q17",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): RT — treatment?",
+      "answer": "Consider pre/postop based on grade, size, depth and margins"
+    },
+    {
+      "key": "q18",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): High risk — treatment?",
+      "answer": "Selected systemic therapy"
+    },
+    {
+      "key": "q19",
+      "question": "Extremity / trunk soft-tissue sarcoma (muscle tumor family): Metastatic — treatment?",
+      "answer": "Histology-specific systemic ± selected metastasectomy"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/adult-soft-tissue-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "≤5 cm"
+    },
+    {
+      "cue": "T2",
+      "meaning": ">5–10 cm"
+    },
+    {
+      "cue": "T3",
+      "meaning": ">10–15 cm"
+    },
+    {
+      "cue": "T4",
+      "meaning": ">15 cm"
+    }
+  ],
+  "primaryImage": "solid-sts-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Sarcoma and abdominal tumors",
+  "treatmentImage": "solid-sts-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

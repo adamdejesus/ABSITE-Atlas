@@ -1,0 +1,153 @@
+{
+  "id": "solid-oropharynx-negative",
+  "title": "HPV-independent oropharyngeal SCC",
+  "cat": "Oncology",
+  "cue": "2–4–Epiglottis–Invasion; classic neck N",
+  "body": "## 1. Staging system\nAJCC 8\n## 2. T / defining features\n@T|Feature|Definition\nT1|≤2 cm\nT2|>2–4 cm\nT3|>4 cm or lingual epiglottic surface\nT4a|Larynx, deep extrinsic tongue muscle, medial pterygoid, hard palate or mandible\nT4b|Lateral pterygoid, pterygoid plates, lateral nasopharynx, skull base or carotid encasement\n@end\n## 3. N / regional spread\n@T|Feature|Definition\ncN0|None\ncN1|Single ipsilateral ≤3 cm ENE negative\ncN2|Selected single/multiple/bilateral ≤6 cm nodes incl small ENE positive\ncN3|>6 cm or advanced ENE\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|T1 N0\nII|T2 N0\nIII|T3 N0 or T1–3 N1\nIVA|T4a N0–1 or T1–4a N2\nIVB|T4b or N3\nIVC|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-oropharynx-negative-treatment.svg\n@T|Situation|Definition\nEarly|Surgery or RT\nAdvanced|CRT or surgery + risk-adapted adjuvant therapy\nPositive margin/ENE|Postop concurrent CRT if eligible\nM1|Systemic therapy\n@end\n## 7. ABSITE pitfalls\nSame primary size ruler as HPV-associated, different N and final stage grouping. Base of tongue and tonsil are oropharynx.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "HPV-independent oropharyngeal SCC: T1 — t / defining features?",
+      "answer": "≤2 cm"
+    },
+    {
+      "key": "q02",
+      "question": "HPV-independent oropharyngeal SCC: T2 — t / defining features?",
+      "answer": ">2–4 cm"
+    },
+    {
+      "key": "q03",
+      "question": "HPV-independent oropharyngeal SCC: T3 — t / defining features?",
+      "answer": ">4 cm or lingual epiglottic surface"
+    },
+    {
+      "key": "q04",
+      "question": "HPV-independent oropharyngeal SCC: T4a — t / defining features?",
+      "answer": "Larynx, deep extrinsic tongue muscle, medial pterygoid, hard palate or mandible"
+    },
+    {
+      "key": "q05",
+      "question": "HPV-independent oropharyngeal SCC: T4b — t / defining features?",
+      "answer": "Lateral pterygoid, pterygoid plates, lateral nasopharynx, skull base or carotid encasement"
+    },
+    {
+      "key": "q06",
+      "question": "HPV-independent oropharyngeal SCC: cN0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q07",
+      "question": "HPV-independent oropharyngeal SCC: cN1 — n / spread?",
+      "answer": "Single ipsilateral ≤3 cm ENE negative"
+    },
+    {
+      "key": "q08",
+      "question": "HPV-independent oropharyngeal SCC: cN2 — n / spread?",
+      "answer": "Selected single/multiple/bilateral ≤6 cm nodes incl small ENE positive"
+    },
+    {
+      "key": "q09",
+      "question": "HPV-independent oropharyngeal SCC: cN3 — n / spread?",
+      "answer": ">6 cm or advanced ENE"
+    },
+    {
+      "key": "q10",
+      "question": "HPV-independent oropharyngeal SCC: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q11",
+      "question": "HPV-independent oropharyngeal SCC: M1 — m / dissemination?",
+      "answer": "Distant"
+    },
+    {
+      "key": "q12",
+      "question": "HPV-independent oropharyngeal SCC: I — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q13",
+      "question": "HPV-independent oropharyngeal SCC: II — stage grouping?",
+      "answer": "T2 N0"
+    },
+    {
+      "key": "q14",
+      "question": "HPV-independent oropharyngeal SCC: III — stage grouping?",
+      "answer": "T3 N0 or T1–3 N1"
+    },
+    {
+      "key": "q15",
+      "question": "HPV-independent oropharyngeal SCC: IVA — stage grouping?",
+      "answer": "T4a N0–1 or T1–4a N2"
+    },
+    {
+      "key": "q16",
+      "question": "HPV-independent oropharyngeal SCC: IVB — stage grouping?",
+      "answer": "T4b or N3"
+    },
+    {
+      "key": "q17",
+      "question": "HPV-independent oropharyngeal SCC: IVC — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q18",
+      "question": "HPV-independent oropharyngeal SCC: Early — treatment?",
+      "answer": "Surgery or RT"
+    },
+    {
+      "key": "q19",
+      "question": "HPV-independent oropharyngeal SCC: Advanced — treatment?",
+      "answer": "CRT or surgery + risk-adapted adjuvant therapy"
+    },
+    {
+      "key": "q20",
+      "question": "HPV-independent oropharyngeal SCC: Positive margin/ENE — treatment?",
+      "answer": "Postop concurrent CRT if eligible"
+    },
+    {
+      "key": "q21",
+      "question": "HPV-independent oropharyngeal SCC: M1 — treatment?",
+      "answer": "Systemic therapy"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/head-and-neck/hp/adult/oropharyngeal-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "≤2 cm"
+    },
+    {
+      "cue": "T2",
+      "meaning": ">2–4 cm"
+    },
+    {
+      "cue": "T3",
+      "meaning": ">4 cm or lingual epiglottic surface"
+    },
+    {
+      "cue": "T4a",
+      "meaning": "Larynx, deep extrinsic tongue muscle, medial pterygoid, hard palate or mandible"
+    },
+    {
+      "cue": "T4b",
+      "meaning": "Lateral pterygoid, pterygoid plates, lateral nasopharynx, skull base or carotid encasement"
+    }
+  ],
+  "primaryImage": "solid-oropharynx-negative-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Head and neck",
+  "treatmentImage": "solid-oropharynx-negative-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

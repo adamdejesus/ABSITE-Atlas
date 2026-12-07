@@ -1,0 +1,181 @@
+{
+  "id": "solid-bladder",
+  "title": "Urothelial bladder cancer",
+  "cat": "Oncology",
+  "cue": "M2 again: Ta, Tis, 1, Muscle 2, Fat 3, Organs 4",
+  "body": "## 1. Staging system\nAJCC 8\n## 2. T / defining features\n@T|Feature|Definition\nTa|Noninvasive papillary\nTis|Flat CIS\nT1|Lamina propria\nT2a/b|Inner/outer muscularis propria\nT3a/b|Microscopic/macroscopic perivesical tissue\nT4a|Prostatic stroma, seminal vesicles, uterus or vagina\nT4b|Pelvic/abdominal wall\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN1|Single true pelvic node\nN2|Multiple true pelvic nodes\nN3|Common iliac nodes\nN0|None\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM1a|Nonregional lymph nodes\nM1b|Other distant metastases\nM0|None\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\n0a/0is|Ta/Tis N0\nI|T1 N0\nII|T2 N0\nIIIA|T3–4a N0 or T1–4a N1\nIIIB|T1–4a N2–3\nIVA|T4b M0 or M1a\nIVB|M1b\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-bladder-treatment.svg\n@T|Situation|Definition\nTa/Tis/T1|TURBT with risk-adapted intravesical therapy; high-grade T1 often repeat TURBT\nhighest-risk/BCG-unresponsive|Consider early cystectomy\nT2–4a M0|Cisplatin-based neoadjuvant regimen then radical cystectomy + pelvic nodes, or selected trimodality preservation\nAdvanced|Enfortumab vedotin + pembrolizumab when appropriate\n@end\n## 7. ABSITE pitfalls\nMuscle = treatment pivot. TURBT specimen should include detrusor when needed. CIS is high grade. Perioperative immunotherapy regimens are evolving; review current eligibility before use.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Urothelial bladder cancer: Ta — t / defining features?",
+      "answer": "Noninvasive papillary"
+    },
+    {
+      "key": "q02",
+      "question": "Urothelial bladder cancer: Tis — t / defining features?",
+      "answer": "Flat CIS"
+    },
+    {
+      "key": "q03",
+      "question": "Urothelial bladder cancer: T1 — t / defining features?",
+      "answer": "Lamina propria"
+    },
+    {
+      "key": "q04",
+      "question": "Urothelial bladder cancer: T2a/b — t / defining features?",
+      "answer": "Inner/outer muscularis propria"
+    },
+    {
+      "key": "q05",
+      "question": "Urothelial bladder cancer: T3a/b — t / defining features?",
+      "answer": "Microscopic/macroscopic perivesical tissue"
+    },
+    {
+      "key": "q06",
+      "question": "Urothelial bladder cancer: T4a — t / defining features?",
+      "answer": "Prostatic stroma, seminal vesicles, uterus or vagina"
+    },
+    {
+      "key": "q07",
+      "question": "Urothelial bladder cancer: T4b — t / defining features?",
+      "answer": "Pelvic/abdominal wall"
+    },
+    {
+      "key": "q08",
+      "question": "Urothelial bladder cancer: N1 — n / spread?",
+      "answer": "Single true pelvic node"
+    },
+    {
+      "key": "q09",
+      "question": "Urothelial bladder cancer: N2 — n / spread?",
+      "answer": "Multiple true pelvic nodes"
+    },
+    {
+      "key": "q10",
+      "question": "Urothelial bladder cancer: N3 — n / spread?",
+      "answer": "Common iliac nodes"
+    },
+    {
+      "key": "q11",
+      "question": "Urothelial bladder cancer: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q12",
+      "question": "Urothelial bladder cancer: M1a — m / dissemination?",
+      "answer": "Nonregional lymph nodes"
+    },
+    {
+      "key": "q13",
+      "question": "Urothelial bladder cancer: M1b — m / dissemination?",
+      "answer": "Other distant metastases"
+    },
+    {
+      "key": "q14",
+      "question": "Urothelial bladder cancer: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q15",
+      "question": "Urothelial bladder cancer: 0a/0is — stage grouping?",
+      "answer": "Ta/Tis N0"
+    },
+    {
+      "key": "q16",
+      "question": "Urothelial bladder cancer: I — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q17",
+      "question": "Urothelial bladder cancer: II — stage grouping?",
+      "answer": "T2 N0"
+    },
+    {
+      "key": "q18",
+      "question": "Urothelial bladder cancer: IIIA — stage grouping?",
+      "answer": "T3–4a N0 or T1–4a N1"
+    },
+    {
+      "key": "q19",
+      "question": "Urothelial bladder cancer: IIIB — stage grouping?",
+      "answer": "T1–4a N2–3"
+    },
+    {
+      "key": "q20",
+      "question": "Urothelial bladder cancer: IVA — stage grouping?",
+      "answer": "T4b M0 or M1a"
+    },
+    {
+      "key": "q21",
+      "question": "Urothelial bladder cancer: IVB — stage grouping?",
+      "answer": "M1b"
+    },
+    {
+      "key": "q22",
+      "question": "Urothelial bladder cancer: Ta/Tis/T1 — treatment?",
+      "answer": "TURBT with risk-adapted intravesical therapy; high-grade T1 often repeat TURBT"
+    },
+    {
+      "key": "q23",
+      "question": "Urothelial bladder cancer: highest-risk/BCG-unresponsive — treatment?",
+      "answer": "Consider early cystectomy"
+    },
+    {
+      "key": "q24",
+      "question": "Urothelial bladder cancer: T2–4a M0 — treatment?",
+      "answer": "Cisplatin-based neoadjuvant regimen then radical cystectomy + pelvic nodes, or selected trimodality preservation"
+    },
+    {
+      "key": "q25",
+      "question": "Urothelial bladder cancer: Advanced — treatment?",
+      "answer": "Enfortumab vedotin + pembrolizumab when appropriate"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "Ta",
+      "meaning": "Noninvasive papillary"
+    },
+    {
+      "cue": "Tis",
+      "meaning": "Flat CIS"
+    },
+    {
+      "cue": "T1",
+      "meaning": "Lamina propria"
+    },
+    {
+      "cue": "T2a/b",
+      "meaning": "Inner/outer muscularis propria"
+    },
+    {
+      "cue": "T3a/b",
+      "meaning": "Microscopic/macroscopic perivesical tissue"
+    },
+    {
+      "cue": "T4a",
+      "meaning": "Prostatic stroma, seminal vesicles, uterus or vagina"
+    },
+    {
+      "cue": "T4b",
+      "meaning": "Pelvic/abdominal wall"
+    }
+  ],
+  "primaryImage": "solid-bladder-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Genitourinary",
+  "treatmentImage": "solid-bladder-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

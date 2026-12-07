@@ -1,0 +1,124 @@
+{
+  "id": "solid-acc",
+  "title": "Adrenocortical carcinoma",
+  "cat": "Endocrine",
+  "cue": "5–Fat–Organs; ENSAT IV = Mets",
+  "body": "## 1. Staging system\nAJCC 8 / ENSAT\n## 2. T / defining features\n@T|Feature|Definition\nT1|≤5 cm, confined\nT2|>5 cm, confined\nT3|Local extra-adrenal invasion, not adjacent organs\nT4|Adjacent organ invasion or renal vein/IVC tumor thrombus\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|None\nN1|Regional nodes\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant metastasis\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|T1 N0\nII|T2 N0\nIII|T3/4 any N or T1–2 N1 M0\nIV|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-acc-treatment.svg\n@T|Situation|Definition\nSuspected ACC|Hormonal evaluation including exclusion of pheo\nLocalized|Oncologic adrenalectomy with intact capsule, open if invasion suspected\nHigh recurrence risk|Discuss mitotane\nAdvanced|Mitotane ± etoposide/doxorubicin/cisplatin (EDP-M)\n@end\n## 7. ABSITE pitfalls\nAvoid biopsy of resectable suspected ACC; never biopsy adrenal mass without excluding pheo. Current AJCC 8 and ENSAT share the major stage group pattern; older systems differed.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Adrenocortical carcinoma: T1 — t / defining features?",
+      "answer": "≤5 cm, confined"
+    },
+    {
+      "key": "q02",
+      "question": "Adrenocortical carcinoma: T2 — t / defining features?",
+      "answer": ">5 cm, confined"
+    },
+    {
+      "key": "q03",
+      "question": "Adrenocortical carcinoma: T3 — t / defining features?",
+      "answer": "Local extra-adrenal invasion, not adjacent organs"
+    },
+    {
+      "key": "q04",
+      "question": "Adrenocortical carcinoma: T4 — t / defining features?",
+      "answer": "Adjacent organ invasion or renal vein/IVC tumor thrombus"
+    },
+    {
+      "key": "q05",
+      "question": "Adrenocortical carcinoma: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q06",
+      "question": "Adrenocortical carcinoma: N1 — n / spread?",
+      "answer": "Regional nodes"
+    },
+    {
+      "key": "q07",
+      "question": "Adrenocortical carcinoma: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q08",
+      "question": "Adrenocortical carcinoma: M1 — m / dissemination?",
+      "answer": "Distant metastasis"
+    },
+    {
+      "key": "q09",
+      "question": "Adrenocortical carcinoma: I — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q10",
+      "question": "Adrenocortical carcinoma: II — stage grouping?",
+      "answer": "T2 N0"
+    },
+    {
+      "key": "q11",
+      "question": "Adrenocortical carcinoma: III — stage grouping?",
+      "answer": "T3/4 any N or T1–2 N1 M0"
+    },
+    {
+      "key": "q12",
+      "question": "Adrenocortical carcinoma: IV — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q13",
+      "question": "Adrenocortical carcinoma: Suspected ACC — treatment?",
+      "answer": "Hormonal evaluation including exclusion of pheo"
+    },
+    {
+      "key": "q14",
+      "question": "Adrenocortical carcinoma: Localized — treatment?",
+      "answer": "Oncologic adrenalectomy with intact capsule, open if invasion suspected"
+    },
+    {
+      "key": "q15",
+      "question": "Adrenocortical carcinoma: High recurrence risk — treatment?",
+      "answer": "Discuss mitotane"
+    },
+    {
+      "key": "q16",
+      "question": "Adrenocortical carcinoma: Advanced — treatment?",
+      "answer": "Mitotane ± etoposide/doxorubicin/cisplatin (EDP-M)"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/adrenocortical/hp/adrenocortical-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "≤5 cm, confined"
+    },
+    {
+      "cue": "T2",
+      "meaning": ">5 cm, confined"
+    },
+    {
+      "cue": "T3",
+      "meaning": "Local extra-adrenal invasion, not adjacent organs"
+    },
+    {
+      "cue": "T4",
+      "meaning": "Adjacent organ invasion or renal vein/IVC tumor thrombus"
+    }
+  ],
+  "primaryImage": "solid-acc-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Endocrine",
+  "treatmentImage": "solid-acc-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

@@ -1,0 +1,145 @@
+{
+  "id": "solid-nasopharynx",
+  "title": "Nasopharyngeal carcinoma",
+  "cat": "Oncology",
+  "cue": "Local → Para → Bone → Brain; N 6 + low neck + ENE",
+  "body": "## 1. Staging system\nAJCC version 9 (2025)\n## 2. T / defining features\n@T|Feature|Definition\nT1|Nasopharynx ± nasal/oropharyngeal extension without parapharyngeal invasion\nT2|Parapharyngeal or adjacent soft tissue involvement\nT3|Unequivocal skull base/bony structures or paranasal sinus invasion\nT4|Intracranial, cranial nerves, hypopharynx, orbit, parotid or extensive lateral soft tissue extension\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN1|Unilateral cervical and/or retropharyngeal nodes ≤6 cm above caudal cricoid, no advanced ENE\nN2|Bilateral cervical ≤6 cm above cricoid, no advanced ENE\nN3|>6 cm, below caudal cricoid or advanced ENE\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM1a|≤3 distant metastatic lesions\nM1b|>3 distant metastatic lesions\nM0|None\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nIA|T1–2 N0\nIB|T1–2 N1\nII|T1–2 N2 or T3 N0–2\nIII|T4 or N3 M0\nIVA|M1a\nIVB|M1b\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-nasopharynx-treatment.svg\n@T|Situation|Definition\nEarly|Definitive IMRT\nLocoregionally advanced|Cisplatin-based CRT ± induction gemcitabine/cisplatin\nPersistent local or neck disease|Selected salvage surgery\nMetastatic|Systemic therapy\n@end\n## 7. ABSITE pitfalls\nEBV-associated nonkeratinizing NPC commonly presents with cervical nodes. Version 9 reserves IV for metastasis, unlike v8. T0 EBV-associated unknown primary uses appropriate nodal stage framework.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Nasopharyngeal carcinoma: T1 — t / defining features?",
+      "answer": "Nasopharynx ± nasal/oropharyngeal extension without parapharyngeal invasion"
+    },
+    {
+      "key": "q02",
+      "question": "Nasopharyngeal carcinoma: T2 — t / defining features?",
+      "answer": "Parapharyngeal or adjacent soft tissue involvement"
+    },
+    {
+      "key": "q03",
+      "question": "Nasopharyngeal carcinoma: T3 — t / defining features?",
+      "answer": "Unequivocal skull base/bony structures or paranasal sinus invasion"
+    },
+    {
+      "key": "q04",
+      "question": "Nasopharyngeal carcinoma: T4 — t / defining features?",
+      "answer": "Intracranial, cranial nerves, hypopharynx, orbit, parotid or extensive lateral soft tissue extension"
+    },
+    {
+      "key": "q05",
+      "question": "Nasopharyngeal carcinoma: N1 — n / spread?",
+      "answer": "Unilateral cervical and/or retropharyngeal nodes ≤6 cm above caudal cricoid, no advanced ENE"
+    },
+    {
+      "key": "q06",
+      "question": "Nasopharyngeal carcinoma: N2 — n / spread?",
+      "answer": "Bilateral cervical ≤6 cm above cricoid, no advanced ENE"
+    },
+    {
+      "key": "q07",
+      "question": "Nasopharyngeal carcinoma: N3 — n / spread?",
+      "answer": ">6 cm, below caudal cricoid or advanced ENE"
+    },
+    {
+      "key": "q08",
+      "question": "Nasopharyngeal carcinoma: M1a — m / dissemination?",
+      "answer": "≤3 distant metastatic lesions"
+    },
+    {
+      "key": "q09",
+      "question": "Nasopharyngeal carcinoma: M1b — m / dissemination?",
+      "answer": ">3 distant metastatic lesions"
+    },
+    {
+      "key": "q10",
+      "question": "Nasopharyngeal carcinoma: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q11",
+      "question": "Nasopharyngeal carcinoma: IA — stage grouping?",
+      "answer": "T1–2 N0"
+    },
+    {
+      "key": "q12",
+      "question": "Nasopharyngeal carcinoma: IB — stage grouping?",
+      "answer": "T1–2 N1"
+    },
+    {
+      "key": "q13",
+      "question": "Nasopharyngeal carcinoma: II — stage grouping?",
+      "answer": "T1–2 N2 or T3 N0–2"
+    },
+    {
+      "key": "q14",
+      "question": "Nasopharyngeal carcinoma: III — stage grouping?",
+      "answer": "T4 or N3 M0"
+    },
+    {
+      "key": "q15",
+      "question": "Nasopharyngeal carcinoma: IVA — stage grouping?",
+      "answer": "M1a"
+    },
+    {
+      "key": "q16",
+      "question": "Nasopharyngeal carcinoma: IVB — stage grouping?",
+      "answer": "M1b"
+    },
+    {
+      "key": "q17",
+      "question": "Nasopharyngeal carcinoma: Early — treatment?",
+      "answer": "Definitive IMRT"
+    },
+    {
+      "key": "q18",
+      "question": "Nasopharyngeal carcinoma: Locoregionally advanced — treatment?",
+      "answer": "Cisplatin-based CRT ± induction gemcitabine/cisplatin"
+    },
+    {
+      "key": "q19",
+      "question": "Nasopharyngeal carcinoma: Persistent local or neck disease — treatment?",
+      "answer": "Selected salvage surgery"
+    },
+    {
+      "key": "q20",
+      "question": "Nasopharyngeal carcinoma: Metastatic — treatment?",
+      "answer": "Systemic therapy"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://jamanetwork.com/journals/jamaoncology/fullarticle/2824837",
+    "https://www.cancer.gov/types/head-and-neck/hp/adult/nasopharyngeal-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "Nasopharynx ± nasal/oropharyngeal extension without parapharyngeal invasion"
+    },
+    {
+      "cue": "T2",
+      "meaning": "Parapharyngeal or adjacent soft tissue involvement"
+    },
+    {
+      "cue": "T3",
+      "meaning": "Unequivocal skull base/bony structures or paranasal sinus invasion"
+    },
+    {
+      "cue": "T4",
+      "meaning": "Intracranial, cranial nerves, hypopharynx, orbit, parotid or extensive lateral soft tissue extension"
+    }
+  ],
+  "primaryImage": "solid-nasopharynx-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Head and neck",
+  "treatmentImage": "solid-nasopharynx-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

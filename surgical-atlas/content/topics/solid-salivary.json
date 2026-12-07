@@ -1,0 +1,144 @@
+{
+  "id": "solid-salivary",
+  "title": "Salivary gland carcinoma — parotid, submandibular, sublingual",
+  "cat": "Oncology",
+  "cue": "2–4–Outside–Structure; N 3 or ENE",
+  "body": "## 1. Staging system\nAJCC version 9 (2026), unified salivary scheme\n## 2. T / defining features\n@T|Feature|Definition\nT1|≤2 cm, no gross extraparenchymal extension\nT2|>2–4 cm, no gross extraparenchymal extension\nT3|>4 cm or gross extraparenchymal soft tissue extension (major glands)\nT4a|Immediately adjacent structural invasion (e.g. bone, named nerve, skin)\nT4b|Advanced critical structure invasion (e.g. skull base, carotid encasement)\n@end\n## 3. N / regional spread\n@T|Feature|Definition\npN0|None\npN1|1–3 positive nodes without ENE\npN2|>3 positive nodes or any ENE\ncN|Use version 9 clinical criteria separately\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\npI|T1 N0\npII|T2 N0\npIIIA|T1–2 N1 or T3–4 N0\npIIIB|T1–2 N2 or T3–4 N1–2\nIV|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-salivary-treatment.svg\n@T|Situation|Definition\nLocalized|Site-appropriate excision; parotid facial nerve preservation if uninvolved\nHigh risk|Neck staging/dissection and postoperative RT depending on histology/extent\nAdvanced|Biomarker and histology-directed systemic therapy\n@end\n## 7. ABSITE pitfalls\nFacial nerve paralysis suggests malignancy/invasion. Adenoid cystic carcinoma classically perineural spread; mucoepidermoid common. New pN rules differ from v8 cervical 3/6 cm staging. Minor salivary T1–3 uses size without major-gland gross extension rule.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: T1 — t / defining features?",
+      "answer": "≤2 cm, no gross extraparenchymal extension"
+    },
+    {
+      "key": "q02",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: T2 — t / defining features?",
+      "answer": ">2–4 cm, no gross extraparenchymal extension"
+    },
+    {
+      "key": "q03",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: T3 — t / defining features?",
+      "answer": ">4 cm or gross extraparenchymal soft tissue extension (major glands)"
+    },
+    {
+      "key": "q04",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: T4a — t / defining features?",
+      "answer": "Immediately adjacent structural invasion (e.g. bone, named nerve, skin)"
+    },
+    {
+      "key": "q05",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: T4b — t / defining features?",
+      "answer": "Advanced critical structure invasion (e.g. skull base, carotid encasement)"
+    },
+    {
+      "key": "q06",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: pN0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q07",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: pN1 — n / spread?",
+      "answer": "1–3 positive nodes without ENE"
+    },
+    {
+      "key": "q08",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: pN2 — n / spread?",
+      "answer": ">3 positive nodes or any ENE"
+    },
+    {
+      "key": "q09",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: cN — n / spread?",
+      "answer": "Use version 9 clinical criteria separately"
+    },
+    {
+      "key": "q10",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q11",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: M1 — m / dissemination?",
+      "answer": "Distant"
+    },
+    {
+      "key": "q12",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: pI — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q13",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: pII — stage grouping?",
+      "answer": "T2 N0"
+    },
+    {
+      "key": "q14",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: pIIIA — stage grouping?",
+      "answer": "T1–2 N1 or T3–4 N0"
+    },
+    {
+      "key": "q15",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: pIIIB — stage grouping?",
+      "answer": "T1–2 N2 or T3–4 N1–2"
+    },
+    {
+      "key": "q16",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: IV — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q17",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: Localized — treatment?",
+      "answer": "Site-appropriate excision; parotid facial nerve preservation if uninvolved"
+    },
+    {
+      "key": "q18",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: High risk — treatment?",
+      "answer": "Neck staging/dissection and postoperative RT depending on histology/extent"
+    },
+    {
+      "key": "q19",
+      "question": "Salivary gland carcinoma — parotid, submandibular, sublingual: Advanced — treatment?",
+      "answer": "Biomarker and histology-directed systemic therapy"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13499081/",
+    "https://www.cancer.gov/types/head-and-neck/hp/adult/salivary-gland-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "≤2 cm, no gross extraparenchymal extension"
+    },
+    {
+      "cue": "T2",
+      "meaning": ">2–4 cm, no gross extraparenchymal extension"
+    },
+    {
+      "cue": "T3",
+      "meaning": ">4 cm or gross extraparenchymal soft tissue extension (major glands)"
+    },
+    {
+      "cue": "T4a",
+      "meaning": "Immediately adjacent structural invasion (e.g. bone, named nerve, skin)"
+    },
+    {
+      "cue": "T4b",
+      "meaning": "Advanced critical structure invasion (e.g. skull base, carotid encasement)"
+    }
+  ],
+  "primaryImage": "solid-salivary-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Head and neck",
+  "treatmentImage": "solid-salivary-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

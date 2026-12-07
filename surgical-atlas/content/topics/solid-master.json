@@ -1,0 +1,203 @@
+{
+  "id": "solid-master",
+  "title": "Master solid organ cancer staging and treatment",
+  "cat": "Oncology",
+  "cue": "Size • Depth • Spread • Biology",
+  "body": "## Master memory map\n@T|Anchor|Definition\n2–4 cm|Thyroid • oropharynx • salivary • hypopharynx. Skin SCC uses 2/4 with invasion overrides; oral cavity adds DOI.\n2–5 cm|Breast • Merkel • anal SCC (GI module). Testis 2/5 describes clinical node masses, not primary T.\n3–5–7 cm|Lung. T1–2 subtiers use 1, 2, 3, 4, 5 cm; invasion can override size.\n4–7–10 cm|Kidney. 4/7 split T1, 10 splits T2; venous invasion is T3.\n5–10–15 cm|Extremity/trunk and retroperitoneal sarcoma. Grade changes stage; GIST instead uses 2–5–10.\n0.8–1–2–4 mm|Melanoma. Thickness, not diameter. Ulceration is a modifier.\nM2 again|Bladder • invasive appendix. Muscularis propria = T2. LAMN skips T1/T2.\nBiology first|HCC • testis • thyroid • breast • ovarian • blood. BCLC, TNMS, age, biomarkers, FIGO and histology-specific staging.\n@end\n## Master N families\n@SOLIDIMAGE|solid-master-n.svg\n@T|Anchor|Definition\nBinary N|HCC, iCCA, RCC, ACC, PPGL, pNET. N0 none / N1 positive; stage effect differs.\nCount N|Breast 3–9–10; pancreatic 3; salivary 3 + ENE. Breast axillary pN counts have location exceptions. GI uses its own 2–6 / 3 / 2 ladder.\nGeography N|Lung hilum → mediastinum → opposite/supraclavicular; thyroid central → lateral. N2a/b lung counts mediastinal stations, not individual nodes.\nSize + ENE N|HPV-independent mucosal head and neck; penile and testis have separate schemes. Do not interchange clinical and pathologic N. Testis clinical nodes 2–5 cm.\nSpecial N|Melanoma satellites/in-transit; midgut NET mesenteric 2 cm / 12 nodes. Non-nodal deposits can be regional disease.\n@end\n## Master M families\n@SOLIDIMAGE|solid-master-m.svg\n@T|Anchor|Definition\nM0 / M1|Most solid tumors. M1 generally stage IV, but some locally advanced M0 tumors also stage IV.\nLung M1a/b/c1/c2|Thorax / one extrathoracic lesion / multiple one organ system / multiple systems. M1a/b = IVA; M1c1/c2 = IVB.\nMelanoma M1a/b/c/d|Skin-soft tissue-nodes / lung / other non-CNS viscera / CNS. LDH adds a suffix.\nOvarian IVA/B|Positive pleural cytology / parenchymal or other distant disease. Liver or spleen surface implants remain III.\nAppendix M1a/b/c|Acellular peritoneal mucin / cellular peritoneal metastasis / nonperitoneal. Grade modifies stage grouping.\nTestis S|AFP / hCG / LDH. Postorchiectomy marker level modifies stage and prognosis.\nNo TNM|Lymphoma, leukemia, myeloma, pituitary, desmoid. Use disease-specific classification; stage IV lymphoma may be curable.\n@end\n## Treatment rule\nHistology → clinical stage/resectability → biomarkers/fitness → surgery or nonsurgical therapy → adjuvant/surveillance. Never use T alone.\n## Organ chapters — sequential learning path\n## Hepatobiliary\n@SOLIDLINK|solid-hcc\n@SOLIDLINK|solid-icc\n@SOLIDLINK|solid-pancreas\n@SOLIDLINK|solid-pnet\n## Thoracic\n@SOLIDLINK|solid-nsclc\n@SOLIDLINK|solid-sclc\n@SOLIDLINK|solid-thymus\n## Endocrine\n@SOLIDLINK|solid-dtc\n@SOLIDLINK|solid-mtc\n@SOLIDLINK|solid-atc\n@SOLIDLINK|solid-para\n@SOLIDLINK|solid-acc\n@SOLIDLINK|solid-pheo\n@SOLIDLINK|solid-pituitary\n## Breast (surgical bonus)\n@SOLIDLINK|solid-breast\n## Genitourinary\n@SOLIDLINK|solid-rcc\n@SOLIDLINK|solid-bladder\n@SOLIDLINK|solid-penile\n@SOLIDLINK|solid-testis\n## Gynecologic\n@SOLIDLINK|solid-ovary\n@SOLIDLINK|solid-vulva\n## Head and neck\n@SOLIDLINK|solid-oral\n@SOLIDLINK|solid-oropharynx-hpv\n@SOLIDLINK|solid-oropharynx-negative\n@SOLIDLINK|solid-hypopharynx\n@SOLIDLINK|solid-nasopharynx\n@SOLIDLINK|solid-larynx\n@SOLIDLINK|solid-salivary\n## Sarcoma and abdominal tumors\n@SOLIDLINK|solid-sts\n@SOLIDLINK|solid-rms\n@SOLIDLINK|solid-retro\n@SOLIDLINK|solid-gist\n@SOLIDLINK|solid-midgut-net\n@SOLIDLINK|solid-desmoid\n@SOLIDLINK|solid-appendix-adeno\n@SOLIDLINK|solid-appendix-net\n## Skin and cutaneous oncology\n@SOLIDLINK|solid-melanoma\n@SOLIDLINK|solid-cscc\n@SOLIDLINK|solid-bcc\n@SOLIDLINK|solid-merkel\n@SOLIDLINK|solid-dfsp\n## Hematologic and splenic\n@SOLIDLINK|solid-lymphoma\n@SOLIDLINK|solid-spleen\n@SOLIDLINK|solid-cll\n@SOLIDLINK|solid-acute-leukemia\n@SOLIDLINK|solid-myeloma",
+  "qa": [
+    {
+      "key": "m1",
+      "question": "2–4 cm — which cancers share this anchor?",
+      "answer": "Thyroid • oropharynx • salivary • hypopharynx. Skin SCC uses 2/4 with invasion overrides; oral cavity adds DOI."
+    },
+    {
+      "key": "m2",
+      "question": "2–5 cm — which cancers share this anchor?",
+      "answer": "Breast • Merkel • anal SCC (GI module). Testis 2/5 describes clinical node masses, not primary T."
+    },
+    {
+      "key": "m3",
+      "question": "3–5–7 cm — which cancers share this anchor?",
+      "answer": "Lung. T1–2 subtiers use 1, 2, 3, 4, 5 cm; invasion can override size."
+    },
+    {
+      "key": "m4",
+      "question": "4–7–10 cm — which cancers share this anchor?",
+      "answer": "Kidney. 4/7 split T1, 10 splits T2; venous invasion is T3."
+    },
+    {
+      "key": "m5",
+      "question": "5–10–15 cm — which cancers share this anchor?",
+      "answer": "Extremity/trunk and retroperitoneal sarcoma. Grade changes stage; GIST instead uses 2–5–10."
+    },
+    {
+      "key": "m6",
+      "question": "0.8–1–2–4 mm — which cancers share this anchor?",
+      "answer": "Melanoma. Thickness, not diameter. Ulceration is a modifier."
+    },
+    {
+      "key": "m7",
+      "question": "M2 again — which cancers share this anchor?",
+      "answer": "Bladder • invasive appendix. Muscularis propria = T2. LAMN skips T1/T2."
+    },
+    {
+      "key": "m8",
+      "question": "Biology first — which cancers share this anchor?",
+      "answer": "HCC • testis • thyroid • breast • ovarian • blood. BCLC, TNMS, age, biomarkers, FIGO and histology-specific staging."
+    },
+    {
+      "key": "n1",
+      "question": "Binary N — which pattern applies?",
+      "answer": "HCC, iCCA, RCC, ACC, PPGL, pNET. N0 none / N1 positive; stage effect differs."
+    },
+    {
+      "key": "n2",
+      "question": "Count N — which pattern applies?",
+      "answer": "Breast 3–9–10; pancreatic 3; salivary 3 + ENE. Breast axillary pN counts have location exceptions. GI uses its own 2–6 / 3 / 2 ladder."
+    },
+    {
+      "key": "n3",
+      "question": "Geography N — which pattern applies?",
+      "answer": "Lung hilum → mediastinum → opposite/supraclavicular; thyroid central → lateral. N2a/b lung counts mediastinal stations, not individual nodes."
+    },
+    {
+      "key": "n4",
+      "question": "Size + ENE N — which pattern applies?",
+      "answer": "HPV-independent mucosal head and neck; penile and testis have separate schemes. Do not interchange clinical and pathologic N. Testis clinical nodes 2–5 cm."
+    },
+    {
+      "key": "n5",
+      "question": "Special N — which pattern applies?",
+      "answer": "Melanoma satellites/in-transit; midgut NET mesenteric 2 cm / 12 nodes. Non-nodal deposits can be regional disease."
+    },
+    {
+      "key": "met1",
+      "question": "M0 / M1 — what is the memory pattern?",
+      "answer": "Most solid tumors. M1 generally stage IV, but some locally advanced M0 tumors also stage IV."
+    },
+    {
+      "key": "met2",
+      "question": "Lung M1a/b/c1/c2 — what is the memory pattern?",
+      "answer": "Thorax / one extrathoracic lesion / multiple one organ system / multiple systems. M1a/b = IVA; M1c1/c2 = IVB."
+    },
+    {
+      "key": "met3",
+      "question": "Melanoma M1a/b/c/d — what is the memory pattern?",
+      "answer": "Skin-soft tissue-nodes / lung / other non-CNS viscera / CNS. LDH adds a suffix."
+    },
+    {
+      "key": "met4",
+      "question": "Ovarian IVA/B — what is the memory pattern?",
+      "answer": "Positive pleural cytology / parenchymal or other distant disease. Liver or spleen surface implants remain III."
+    },
+    {
+      "key": "met5",
+      "question": "Appendix M1a/b/c — what is the memory pattern?",
+      "answer": "Acellular peritoneal mucin / cellular peritoneal metastasis / nonperitoneal. Grade modifies stage grouping."
+    },
+    {
+      "key": "met6",
+      "question": "Testis S — what is the memory pattern?",
+      "answer": "AFP / hCG / LDH. Postorchiectomy marker level modifies stage and prognosis."
+    },
+    {
+      "key": "met7",
+      "question": "No TNM — what is the memory pattern?",
+      "answer": "Lymphoma, leukemia, myeloma, pituitary, desmoid. Use disease-specific classification; stage IV lymphoma may be curable."
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-hcc",
+    "solid-icc",
+    "solid-pancreas",
+    "solid-pnet",
+    "solid-nsclc",
+    "solid-sclc",
+    "solid-thymus",
+    "solid-dtc",
+    "solid-mtc",
+    "solid-atc",
+    "solid-para",
+    "solid-acc",
+    "solid-pheo",
+    "solid-pituitary",
+    "solid-breast",
+    "solid-rcc",
+    "solid-bladder",
+    "solid-penile",
+    "solid-testis",
+    "solid-ovary",
+    "solid-vulva",
+    "solid-oral",
+    "solid-oropharynx-hpv",
+    "solid-oropharynx-negative",
+    "solid-hypopharynx",
+    "solid-nasopharynx",
+    "solid-larynx",
+    "solid-salivary",
+    "solid-sts",
+    "solid-rms",
+    "solid-retro",
+    "solid-gist",
+    "solid-midgut-net",
+    "solid-desmoid",
+    "solid-appendix-adeno",
+    "solid-appendix-net",
+    "solid-melanoma",
+    "solid-cscc",
+    "solid-bcc",
+    "solid-merkel",
+    "solid-dfsp",
+    "solid-lymphoma",
+    "solid-spleen",
+    "solid-cll",
+    "solid-acute-leukemia",
+    "solid-myeloma"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.facs.org/quality-programs/cancer-programs/american-joint-committee-on-cancer/version-9/"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "2–4 cm",
+      "meaning": "Thyroid • oropharynx • salivary • hypopharynx"
+    },
+    {
+      "cue": "2–5 cm",
+      "meaning": "Breast • Merkel • anal SCC (GI module)"
+    },
+    {
+      "cue": "3–5–7 cm",
+      "meaning": "Lung"
+    },
+    {
+      "cue": "4–7–10 cm",
+      "meaning": "Kidney"
+    },
+    {
+      "cue": "5–10–15 cm",
+      "meaning": "Extremity/trunk and retroperitoneal sarcoma"
+    },
+    {
+      "cue": "0.8–1–2–4 mm",
+      "meaning": "Melanoma"
+    },
+    {
+      "cue": "M2 again",
+      "meaning": "Bladder • invasive appendix"
+    },
+    {
+      "cue": "Biology first",
+      "meaning": "HCC • testis • thyroid • breast • ovarian • blood"
+    }
+  ],
+  "primaryImage": "solid-master.svg",
+  "primaryImageCaption": "Master number-family map",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

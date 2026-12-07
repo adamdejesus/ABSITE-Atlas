@@ -1,0 +1,162 @@
+{
+  "id": "solid-dtc",
+  "title": "Differentiated thyroid (papillary / follicular)",
+  "cat": "Endocrine",
+  "cue": "2–4–Strap–Structures; 55 decides",
+  "body": "## 1. Staging system\nAJCC 8\n## 2. T / defining features\n@T|Feature|Definition\nT1a/b|≤1 / >1–2 cm confined\nT2|>2–4 cm confined\nT3a|>4 cm confined\nT3b|Gross extension to strap muscles only\nT4a|Gross invasion of subcutaneous soft tissue, larynx, trachea, esophagus or RLN\nT4b|Prevertebral fascia or carotid/mediastinal vessel encasement\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|No regional nodes\nN1a|Central VI/VII\nN1b|Lateral I–V or retropharyngeal\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|No distant disease\nM1|Distant disease\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nAge <55|I any T/N M0; II any T/N M1\nAge ≥55 I|T1–2 N0\nII|T1–2 N1 or T3 any N\nIII|T4a\nIVA|T4b\nIVB|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-dtc-treatment.svg\n@T|Situation|Definition\nSelected low-risk microcarcinoma|Active surveillance or lobectomy\nLow-risk intrathyroidal|Extent of surgery by risk, size and preference\nHigher risk or gross extension|Total thyroidectomy ± therapeutic compartment dissection\nAfter surgery|Risk-adapted radioactive iodine and TSH targets\nAdvanced|RAI if avid; targeted/systemic treatment if refractory\n@end\n## 7. ABSITE pitfalls\nMicroscopic extrathyroidal extension no longer T3. Age affects mortality stage, not T. Nodal metastasis in young patients is not automatically stage III. Papillary spreads lymphatically; follicular hematogenously. Review ATA risk separately.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Differentiated thyroid (papillary / follicular): T1a/b — t / defining features?",
+      "answer": "≤1 / >1–2 cm confined"
+    },
+    {
+      "key": "q02",
+      "question": "Differentiated thyroid (papillary / follicular): T2 — t / defining features?",
+      "answer": ">2–4 cm confined"
+    },
+    {
+      "key": "q03",
+      "question": "Differentiated thyroid (papillary / follicular): T3a — t / defining features?",
+      "answer": ">4 cm confined"
+    },
+    {
+      "key": "q04",
+      "question": "Differentiated thyroid (papillary / follicular): T3b — t / defining features?",
+      "answer": "Gross extension to strap muscles only"
+    },
+    {
+      "key": "q05",
+      "question": "Differentiated thyroid (papillary / follicular): T4a — t / defining features?",
+      "answer": "Gross invasion of subcutaneous soft tissue, larynx, trachea, esophagus or RLN"
+    },
+    {
+      "key": "q06",
+      "question": "Differentiated thyroid (papillary / follicular): T4b — t / defining features?",
+      "answer": "Prevertebral fascia or carotid/mediastinal vessel encasement"
+    },
+    {
+      "key": "q07",
+      "question": "Differentiated thyroid (papillary / follicular): N0 — n / spread?",
+      "answer": "No regional nodes"
+    },
+    {
+      "key": "q08",
+      "question": "Differentiated thyroid (papillary / follicular): N1a — n / spread?",
+      "answer": "Central VI/VII"
+    },
+    {
+      "key": "q09",
+      "question": "Differentiated thyroid (papillary / follicular): N1b — n / spread?",
+      "answer": "Lateral I–V or retropharyngeal"
+    },
+    {
+      "key": "q10",
+      "question": "Differentiated thyroid (papillary / follicular): M0 — m / dissemination?",
+      "answer": "No distant disease"
+    },
+    {
+      "key": "q11",
+      "question": "Differentiated thyroid (papillary / follicular): M1 — m / dissemination?",
+      "answer": "Distant disease"
+    },
+    {
+      "key": "q12",
+      "question": "Differentiated thyroid (papillary / follicular): Age <55 — stage grouping?",
+      "answer": "I any T/N M0; II any T/N M1"
+    },
+    {
+      "key": "q13",
+      "question": "Differentiated thyroid (papillary / follicular): Age ≥55 I — stage grouping?",
+      "answer": "T1–2 N0"
+    },
+    {
+      "key": "q14",
+      "question": "Differentiated thyroid (papillary / follicular): II — stage grouping?",
+      "answer": "T1–2 N1 or T3 any N"
+    },
+    {
+      "key": "q15",
+      "question": "Differentiated thyroid (papillary / follicular): III — stage grouping?",
+      "answer": "T4a"
+    },
+    {
+      "key": "q16",
+      "question": "Differentiated thyroid (papillary / follicular): IVA — stage grouping?",
+      "answer": "T4b"
+    },
+    {
+      "key": "q17",
+      "question": "Differentiated thyroid (papillary / follicular): IVB — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q18",
+      "question": "Differentiated thyroid (papillary / follicular): Selected low-risk microcarcinoma — treatment?",
+      "answer": "Active surveillance or lobectomy"
+    },
+    {
+      "key": "q19",
+      "question": "Differentiated thyroid (papillary / follicular): Low-risk intrathyroidal — treatment?",
+      "answer": "Extent of surgery by risk, size and preference"
+    },
+    {
+      "key": "q20",
+      "question": "Differentiated thyroid (papillary / follicular): Higher risk or gross extension — treatment?",
+      "answer": "Total thyroidectomy ± therapeutic compartment dissection"
+    },
+    {
+      "key": "q21",
+      "question": "Differentiated thyroid (papillary / follicular): After surgery — treatment?",
+      "answer": "Risk-adapted radioactive iodine and TSH targets"
+    },
+    {
+      "key": "q22",
+      "question": "Differentiated thyroid (papillary / follicular): Advanced — treatment?",
+      "answer": "RAI if avid; targeted/systemic treatment if refractory"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1a/b",
+      "meaning": "≤1 / >1–2 cm confined"
+    },
+    {
+      "cue": "T2",
+      "meaning": ">2–4 cm confined"
+    },
+    {
+      "cue": "T3a",
+      "meaning": ">4 cm confined"
+    },
+    {
+      "cue": "T3b",
+      "meaning": "Gross extension to strap muscles only"
+    },
+    {
+      "cue": "T4a",
+      "meaning": "Gross invasion of subcutaneous soft tissue, larynx, trachea, esophagus or RLN"
+    },
+    {
+      "cue": "T4b",
+      "meaning": "Prevertebral fascia or carotid/mediastinal vessel encasement"
+    }
+  ],
+  "primaryImage": "solid-dtc-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Endocrine",
+  "treatmentImage": "solid-dtc-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

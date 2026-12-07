@@ -1,0 +1,120 @@
+{
+  "id": "solid-gist",
+  "title": "Gastrointestinal stromal tumor",
+  "cat": "Oncology",
+  "cue": "2–5–10 + Mitotic rate + Site + Rupture",
+  "body": "## 1. Staging system\nAJCC 8 site-specific TNM\n## 2. T / defining features\n@T|Feature|Definition\nT1|≤2 cm\nT2|>2–5 cm\nT3|>5–10 cm\nT4|>10 cm\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|None\nN1|Regional nodes (rare in typical adult GIST)\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant disease\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI–III|Site, T and mitotic rate determine group\nIV|N1 or M1\nKey difference|Gastric GIST generally lower recurrence risk than small bowel at comparable size/mitoses\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-gist-treatment.svg\n@T|Situation|Definition\nSmall selected gastric lesions|Surveillance or resection by risk\nLocalized|Complete resection without rupture; no routine lymphadenectomy\nBorderline/high risk|Mutation-sensitive imatinib neoadjuvant/adjuvant when appropriate\nAdvanced|Genotype-directed TKI sequence\n@end\n## 7. ABSITE pitfalls\nKIT/DOG1; assess mitoses per 5 mm², site, size, rupture. PDGFRA D842V resistant to imatinib; avapritinib may be used in advanced setting. Do not use GI adenocarcinoma depth stages. Formal stage matrix is site specific.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Gastrointestinal stromal tumor: T1 — t / defining features?",
+      "answer": "≤2 cm"
+    },
+    {
+      "key": "q02",
+      "question": "Gastrointestinal stromal tumor: T2 — t / defining features?",
+      "answer": ">2–5 cm"
+    },
+    {
+      "key": "q03",
+      "question": "Gastrointestinal stromal tumor: T3 — t / defining features?",
+      "answer": ">5–10 cm"
+    },
+    {
+      "key": "q04",
+      "question": "Gastrointestinal stromal tumor: T4 — t / defining features?",
+      "answer": ">10 cm"
+    },
+    {
+      "key": "q05",
+      "question": "Gastrointestinal stromal tumor: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q06",
+      "question": "Gastrointestinal stromal tumor: N1 — n / spread?",
+      "answer": "Regional nodes (rare in typical adult GIST)"
+    },
+    {
+      "key": "q07",
+      "question": "Gastrointestinal stromal tumor: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q08",
+      "question": "Gastrointestinal stromal tumor: M1 — m / dissemination?",
+      "answer": "Distant disease"
+    },
+    {
+      "key": "q09",
+      "question": "Gastrointestinal stromal tumor: I–III — stage grouping?",
+      "answer": "Site, T and mitotic rate determine group"
+    },
+    {
+      "key": "q10",
+      "question": "Gastrointestinal stromal tumor: IV — stage grouping?",
+      "answer": "N1 or M1"
+    },
+    {
+      "key": "q11",
+      "question": "Gastrointestinal stromal tumor: Key difference — stage grouping?",
+      "answer": "Gastric GIST generally lower recurrence risk than small bowel at comparable size/mitoses"
+    },
+    {
+      "key": "q12",
+      "question": "Gastrointestinal stromal tumor: Small selected gastric lesions — treatment?",
+      "answer": "Surveillance or resection by risk"
+    },
+    {
+      "key": "q13",
+      "question": "Gastrointestinal stromal tumor: Localized — treatment?",
+      "answer": "Complete resection without rupture; no routine lymphadenectomy"
+    },
+    {
+      "key": "q14",
+      "question": "Gastrointestinal stromal tumor: Borderline/high risk — treatment?",
+      "answer": "Mutation-sensitive imatinib neoadjuvant/adjuvant when appropriate"
+    },
+    {
+      "key": "q15",
+      "question": "Gastrointestinal stromal tumor: Advanced — treatment?",
+      "answer": "Genotype-directed TKI sequence"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/gist-treatment-pdq",
+    "https://www.cancer.org/cancer/types/gastrointestinal-stromal-tumor/detection-diagnosis-staging/staging.html"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "≤2 cm"
+    },
+    {
+      "cue": "T2",
+      "meaning": ">2–5 cm"
+    },
+    {
+      "cue": "T3",
+      "meaning": ">5–10 cm"
+    },
+    {
+      "cue": "T4",
+      "meaning": ">10 cm"
+    }
+  ],
+  "primaryImage": "solid-gist-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Sarcoma and abdominal tumors",
+  "treatmentImage": "solid-gist-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

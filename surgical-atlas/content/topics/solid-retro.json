@@ -1,0 +1,134 @@
+{
+  "id": "solid-retro",
+  "title": "Retroperitoneal soft-tissue sarcoma",
+  "cat": "Oncology",
+  "cue": "Same 5–10–15, different N stage",
+  "body": "## 1. Staging system\nAJCC 8 TNMG\n## 2. T / defining features\n@T|Feature|Definition\nT1|≤5 cm\nT2|>5–10 cm\nT3|>10–15 cm\nT4|>15 cm\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|None\nN1|Regional metastasis\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nIA|T1 low grade\nIB|T2–4 low grade\nII|T1 G2–3\nIIIA|T2 G2–3\nIIIB|T3–4 G2–3 or N1 M0\nIV|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-retro-treatment.svg\n@T|Situation|Definition\nWorkup|CT and image-guided core biopsy with multidisciplinary sarcoma planning\nLocalized|En bloc gross complete resection, organs as needed\nRT/systemic|Selected histology/risk, not routine for all\nMetastatic|Histology-directed systemic or selected local options\n@end\n## 7. ABSITE pitfalls\nRetroperitoneal N1 M0 is IIIB, unlike extremity/trunk N1 stage IV. Liposarcoma often recurs locally; leiomyosarcoma more often distant. Avoid piecemeal removal.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Retroperitoneal soft-tissue sarcoma: T1 — t / defining features?",
+      "answer": "≤5 cm"
+    },
+    {
+      "key": "q02",
+      "question": "Retroperitoneal soft-tissue sarcoma: T2 — t / defining features?",
+      "answer": ">5–10 cm"
+    },
+    {
+      "key": "q03",
+      "question": "Retroperitoneal soft-tissue sarcoma: T3 — t / defining features?",
+      "answer": ">10–15 cm"
+    },
+    {
+      "key": "q04",
+      "question": "Retroperitoneal soft-tissue sarcoma: T4 — t / defining features?",
+      "answer": ">15 cm"
+    },
+    {
+      "key": "q05",
+      "question": "Retroperitoneal soft-tissue sarcoma: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q06",
+      "question": "Retroperitoneal soft-tissue sarcoma: N1 — n / spread?",
+      "answer": "Regional metastasis"
+    },
+    {
+      "key": "q07",
+      "question": "Retroperitoneal soft-tissue sarcoma: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q08",
+      "question": "Retroperitoneal soft-tissue sarcoma: M1 — m / dissemination?",
+      "answer": "Distant"
+    },
+    {
+      "key": "q09",
+      "question": "Retroperitoneal soft-tissue sarcoma: IA — stage grouping?",
+      "answer": "T1 low grade"
+    },
+    {
+      "key": "q10",
+      "question": "Retroperitoneal soft-tissue sarcoma: IB — stage grouping?",
+      "answer": "T2–4 low grade"
+    },
+    {
+      "key": "q11",
+      "question": "Retroperitoneal soft-tissue sarcoma: II — stage grouping?",
+      "answer": "T1 G2–3"
+    },
+    {
+      "key": "q12",
+      "question": "Retroperitoneal soft-tissue sarcoma: IIIA — stage grouping?",
+      "answer": "T2 G2–3"
+    },
+    {
+      "key": "q13",
+      "question": "Retroperitoneal soft-tissue sarcoma: IIIB — stage grouping?",
+      "answer": "T3–4 G2–3 or N1 M0"
+    },
+    {
+      "key": "q14",
+      "question": "Retroperitoneal soft-tissue sarcoma: IV — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q15",
+      "question": "Retroperitoneal soft-tissue sarcoma: Workup — treatment?",
+      "answer": "CT and image-guided core biopsy with multidisciplinary sarcoma planning"
+    },
+    {
+      "key": "q16",
+      "question": "Retroperitoneal soft-tissue sarcoma: Localized — treatment?",
+      "answer": "En bloc gross complete resection, organs as needed"
+    },
+    {
+      "key": "q17",
+      "question": "Retroperitoneal soft-tissue sarcoma: RT/systemic — treatment?",
+      "answer": "Selected histology/risk, not routine for all"
+    },
+    {
+      "key": "q18",
+      "question": "Retroperitoneal soft-tissue sarcoma: Metastatic — treatment?",
+      "answer": "Histology-directed systemic or selected local options"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/adult-soft-tissue-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "≤5 cm"
+    },
+    {
+      "cue": "T2",
+      "meaning": ">5–10 cm"
+    },
+    {
+      "cue": "T3",
+      "meaning": ">10–15 cm"
+    },
+    {
+      "cue": "T4",
+      "meaning": ">15 cm"
+    }
+  ],
+  "primaryImage": "solid-retro-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Sarcoma and abdominal tumors",
+  "treatmentImage": "solid-retro-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

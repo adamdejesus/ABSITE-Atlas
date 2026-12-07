@@ -1,0 +1,144 @@
+{
+  "id": "solid-oropharynx-hpv",
+  "title": "HPV-associated oropharyngeal SCC",
+  "cat": "Oncology",
+  "cue": "2–4; ENE moves N up; IV = Mets",
+  "body": "## 1. Staging system\nAJCC version 9 (2026)\n## 2. T / defining features\n@T|Feature|Definition\nT0|Unknown primary with qualifying HPV-associated cervical nodes\nT1|≤2 cm\nT2|>2–4 cm\nT3|>4 cm or lingual epiglottic surface extension\nT4|Locally invasive qualifying structures\n@end\n## 3. N / regional spread\n@T|Feature|Definition\ncN1|Ipsilateral nodes ≤6 cm without unequivocal clinical/imaging ENE\ncN2|Contralateral/bilateral ≤6 cm without ENE or ipsilateral ≤6 cm with ENE\ncN3|>6 cm or bilateral/contralateral with ENE\npN|Uses number and pathologic ENE; not interchangeable with cN\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant spread\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\ncI|T0–2 N0–1\ncII|T0–2 N2 or T3 N0–2\ncIII|T4 or N3 M0\nIV|M1\nPathologic|Separate version 9 matrix, not c-stage\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-oropharynx-hpv-treatment.svg\n@T|Situation|Definition\nSelected early|Transoral resection + neck dissection or definitive RT\nLocoregionally advanced|Definitive CRT or surgery followed by risk-adapted adjuvant therapy\nRecurrent/metastatic|Immunotherapy-based systemic treatment when appropriate\n@end\n## 7. ABSITE pitfalls\nHPV-associated staging is separate from HPV-independent SCC; version 9 adds ENE to N. Do not infer HPV association solely from an unrelated cutaneous or oral primary. Treatment de-escalation not automatic.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "HPV-associated oropharyngeal SCC: T0 — t / defining features?",
+      "answer": "Unknown primary with qualifying HPV-associated cervical nodes"
+    },
+    {
+      "key": "q02",
+      "question": "HPV-associated oropharyngeal SCC: T1 — t / defining features?",
+      "answer": "≤2 cm"
+    },
+    {
+      "key": "q03",
+      "question": "HPV-associated oropharyngeal SCC: T2 — t / defining features?",
+      "answer": ">2–4 cm"
+    },
+    {
+      "key": "q04",
+      "question": "HPV-associated oropharyngeal SCC: T3 — t / defining features?",
+      "answer": ">4 cm or lingual epiglottic surface extension"
+    },
+    {
+      "key": "q05",
+      "question": "HPV-associated oropharyngeal SCC: T4 — t / defining features?",
+      "answer": "Locally invasive qualifying structures"
+    },
+    {
+      "key": "q06",
+      "question": "HPV-associated oropharyngeal SCC: cN1 — n / spread?",
+      "answer": "Ipsilateral nodes ≤6 cm without unequivocal clinical/imaging ENE"
+    },
+    {
+      "key": "q07",
+      "question": "HPV-associated oropharyngeal SCC: cN2 — n / spread?",
+      "answer": "Contralateral/bilateral ≤6 cm without ENE or ipsilateral ≤6 cm with ENE"
+    },
+    {
+      "key": "q08",
+      "question": "HPV-associated oropharyngeal SCC: cN3 — n / spread?",
+      "answer": ">6 cm or bilateral/contralateral with ENE"
+    },
+    {
+      "key": "q09",
+      "question": "HPV-associated oropharyngeal SCC: pN — n / spread?",
+      "answer": "Uses number and pathologic ENE; not interchangeable with cN"
+    },
+    {
+      "key": "q10",
+      "question": "HPV-associated oropharyngeal SCC: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q11",
+      "question": "HPV-associated oropharyngeal SCC: M1 — m / dissemination?",
+      "answer": "Distant spread"
+    },
+    {
+      "key": "q12",
+      "question": "HPV-associated oropharyngeal SCC: cI — stage grouping?",
+      "answer": "T0–2 N0–1"
+    },
+    {
+      "key": "q13",
+      "question": "HPV-associated oropharyngeal SCC: cII — stage grouping?",
+      "answer": "T0–2 N2 or T3 N0–2"
+    },
+    {
+      "key": "q14",
+      "question": "HPV-associated oropharyngeal SCC: cIII — stage grouping?",
+      "answer": "T4 or N3 M0"
+    },
+    {
+      "key": "q15",
+      "question": "HPV-associated oropharyngeal SCC: IV — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q16",
+      "question": "HPV-associated oropharyngeal SCC: Pathologic — stage grouping?",
+      "answer": "Separate version 9 matrix, not c-stage"
+    },
+    {
+      "key": "q17",
+      "question": "HPV-associated oropharyngeal SCC: Selected early — treatment?",
+      "answer": "Transoral resection + neck dissection or definitive RT"
+    },
+    {
+      "key": "q18",
+      "question": "HPV-associated oropharyngeal SCC: Locoregionally advanced — treatment?",
+      "answer": "Definitive CRT or surgery followed by risk-adapted adjuvant therapy"
+    },
+    {
+      "key": "q19",
+      "question": "HPV-associated oropharyngeal SCC: Recurrent/metastatic — treatment?",
+      "answer": "Immunotherapy-based systemic treatment when appropriate"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13620332/",
+    "https://www.cancer.gov/types/head-and-neck/hp/adult/oropharyngeal-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T0",
+      "meaning": "Unknown primary with qualifying HPV-associated cervical nodes"
+    },
+    {
+      "cue": "T1",
+      "meaning": "≤2 cm"
+    },
+    {
+      "cue": "T2",
+      "meaning": ">2–4 cm"
+    },
+    {
+      "cue": "T3",
+      "meaning": ">4 cm or lingual epiglottic surface extension"
+    },
+    {
+      "cue": "T4",
+      "meaning": "Locally invasive qualifying structures"
+    }
+  ],
+  "primaryImage": "solid-oropharynx-hpv-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Head and neck",
+  "treatmentImage": "solid-oropharynx-hpv-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

@@ -1,0 +1,118 @@
+{
+  "id": "solid-cll",
+  "title": "Chronic lymphocytic leukemia",
+  "cat": "Hematology",
+  "cue": "L–N–O–A–P (Rai 0–4)",
+  "body": "## 1. Staging system\nRai / Binet, no TNM\n## 2. T / defining features\n@T|Feature|Definition\n0|Lymphocytosis only\nI|Lymphadenopathy\nII|Splenomegaly/hepatomegaly ± nodes\nIII|Anemia (Hb <11 g/dL)\nIV|Thrombocytopenia (<100,000/µL)\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN|Clinical nodal areas, not TNM\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM|Not applicable\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nRai low|0\nIntermediate|I–II\nHigh|III–IV\nBinet A/B/C|<3 / ≥3 lymphoid areas without cytopenias / anemia or thrombocytopenia by Binet cutoffs\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-cll-treatment.svg\n@T|Situation|Definition\nAsymptomatic|Observe even with high lymphocyte count alone\nActive symptomatic disease|Targeted therapy e.g. BTK inhibitor or venetoclax-based approach\nComplications|Manage infection, autoimmune cytopenia, transformation\n@end\n## 7. ABSITE pitfalls\nRai stage alone does not mandate treatment; TP53/del17p and IGHV inform therapy. Rapid bulky node growth suggests Richter transformation → biopsy.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Chronic lymphocytic leukemia: 0 — t / defining features?",
+      "answer": "Lymphocytosis only"
+    },
+    {
+      "key": "q02",
+      "question": "Chronic lymphocytic leukemia: I — t / defining features?",
+      "answer": "Lymphadenopathy"
+    },
+    {
+      "key": "q03",
+      "question": "Chronic lymphocytic leukemia: II — t / defining features?",
+      "answer": "Splenomegaly/hepatomegaly ± nodes"
+    },
+    {
+      "key": "q04",
+      "question": "Chronic lymphocytic leukemia: III — t / defining features?",
+      "answer": "Anemia (Hb <11 g/dL)"
+    },
+    {
+      "key": "q05",
+      "question": "Chronic lymphocytic leukemia: IV — t / defining features?",
+      "answer": "Thrombocytopenia (<100,000/µL)"
+    },
+    {
+      "key": "q06",
+      "question": "Chronic lymphocytic leukemia: N — n / spread?",
+      "answer": "Clinical nodal areas, not TNM"
+    },
+    {
+      "key": "q07",
+      "question": "Chronic lymphocytic leukemia: M — m / dissemination?",
+      "answer": "Not applicable"
+    },
+    {
+      "key": "q08",
+      "question": "Chronic lymphocytic leukemia: Rai low — stage grouping?",
+      "answer": "0"
+    },
+    {
+      "key": "q09",
+      "question": "Chronic lymphocytic leukemia: Intermediate — stage grouping?",
+      "answer": "I–II"
+    },
+    {
+      "key": "q10",
+      "question": "Chronic lymphocytic leukemia: High — stage grouping?",
+      "answer": "III–IV"
+    },
+    {
+      "key": "q11",
+      "question": "Chronic lymphocytic leukemia: Binet A/B/C — stage grouping?",
+      "answer": "<3 / ≥3 lymphoid areas without cytopenias / anemia or thrombocytopenia by Binet cutoffs"
+    },
+    {
+      "key": "q12",
+      "question": "Chronic lymphocytic leukemia: Asymptomatic — treatment?",
+      "answer": "Observe even with high lymphocyte count alone"
+    },
+    {
+      "key": "q13",
+      "question": "Chronic lymphocytic leukemia: Active symptomatic disease — treatment?",
+      "answer": "Targeted therapy e.g. BTK inhibitor or venetoclax-based approach"
+    },
+    {
+      "key": "q14",
+      "question": "Chronic lymphocytic leukemia: Complications — treatment?",
+      "answer": "Manage infection, autoimmune cytopenia, transformation"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/leukemia/hp/cll-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "0",
+      "meaning": "Lymphocytosis only"
+    },
+    {
+      "cue": "I",
+      "meaning": "Lymphadenopathy"
+    },
+    {
+      "cue": "II",
+      "meaning": "Splenomegaly/hepatomegaly ± nodes"
+    },
+    {
+      "cue": "III",
+      "meaning": "Anemia (Hb <11 g/dL)"
+    },
+    {
+      "cue": "IV",
+      "meaning": "Thrombocytopenia (<100,000/µL)"
+    }
+  ],
+  "primaryImage": "solid-cll-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Hematologic and splenic",
+  "treatmentImage": "solid-cll-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

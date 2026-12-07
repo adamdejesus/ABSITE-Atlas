@@ -1,0 +1,114 @@
+{
+  "id": "solid-myeloma",
+  "title": "Multiple myeloma",
+  "cat": "Hematology",
+  "cue": "SLiM–CRAB; 3.5 / 5.5 beta-2",
+  "body": "## 1. Staging system\nISS / R-ISS, R2-ISS refinements; no TNM\n## 2. T / defining features\n@T|Feature|Definition\nS|Marrow clonal plasma cells ≥60%\nLi|Involved/uninvolved free light chain ratio ≥100 (involved ≥100 mg/L)\nM|>1 MRI focal lesion ≥5 mm\nCRAB|Hypercalcemia, renal injury, anemia, bone lesions attributable to plasma cell disorder\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN|Not applicable\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM|Not applicable\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nISS I|Beta-2 microglobulin <3.5 mg/L AND albumin ≥3.5 g/dL\nISS II|Neither I nor III\nISS III|Beta-2 microglobulin ≥5.5 mg/L\nR-ISS|Combines ISS + LDH + high-risk cytogenetics; R2-ISS further refines\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-myeloma-treatment.svg\n@T|Situation|Definition\nSmoldering|Risk-adapted observation or specialist selected therapy\nActive|Modern multiagent induction ± autologous transplant and maintenance\nBone complications|Bone-directed therapy, stabilization/RT as indicated\nSolitary plasmacytoma|RT typically\n@end\n## 7. ABSITE pitfalls\nCRAB = end-organ damage; SLiM biomarkers also establish myeloma-defining events with qualifying clonal plasma cell disorder. Spinal cord compression/pathologic fracture require urgent assessment.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Multiple myeloma: S — t / defining features?",
+      "answer": "Marrow clonal plasma cells ≥60%"
+    },
+    {
+      "key": "q02",
+      "question": "Multiple myeloma: Li — t / defining features?",
+      "answer": "Involved/uninvolved free light chain ratio ≥100 (involved ≥100 mg/L)"
+    },
+    {
+      "key": "q03",
+      "question": "Multiple myeloma: M — t / defining features?",
+      "answer": ">1 MRI focal lesion ≥5 mm"
+    },
+    {
+      "key": "q04",
+      "question": "Multiple myeloma: CRAB — t / defining features?",
+      "answer": "Hypercalcemia, renal injury, anemia, bone lesions attributable to plasma cell disorder"
+    },
+    {
+      "key": "q05",
+      "question": "Multiple myeloma: N — n / spread?",
+      "answer": "Not applicable"
+    },
+    {
+      "key": "q06",
+      "question": "Multiple myeloma: M — m / dissemination?",
+      "answer": "Not applicable"
+    },
+    {
+      "key": "q07",
+      "question": "Multiple myeloma: ISS I — stage grouping?",
+      "answer": "Beta-2 microglobulin <3.5 mg/L AND albumin ≥3.5 g/dL"
+    },
+    {
+      "key": "q08",
+      "question": "Multiple myeloma: ISS II — stage grouping?",
+      "answer": "Neither I nor III"
+    },
+    {
+      "key": "q09",
+      "question": "Multiple myeloma: ISS III — stage grouping?",
+      "answer": "Beta-2 microglobulin ≥5.5 mg/L"
+    },
+    {
+      "key": "q10",
+      "question": "Multiple myeloma: R-ISS — stage grouping?",
+      "answer": "Combines ISS + LDH + high-risk cytogenetics; R2-ISS further refines"
+    },
+    {
+      "key": "q11",
+      "question": "Multiple myeloma: Smoldering — treatment?",
+      "answer": "Risk-adapted observation or specialist selected therapy"
+    },
+    {
+      "key": "q12",
+      "question": "Multiple myeloma: Active — treatment?",
+      "answer": "Modern multiagent induction ± autologous transplant and maintenance"
+    },
+    {
+      "key": "q13",
+      "question": "Multiple myeloma: Bone complications — treatment?",
+      "answer": "Bone-directed therapy, stabilization/RT as indicated"
+    },
+    {
+      "key": "q14",
+      "question": "Multiple myeloma: Solitary plasmacytoma — treatment?",
+      "answer": "RT typically"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/myeloma/hp/myeloma-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "S",
+      "meaning": "Marrow clonal plasma cells ≥60%"
+    },
+    {
+      "cue": "Li",
+      "meaning": "Involved/uninvolved free light chain ratio ≥100 (involved ≥100 mg/L)"
+    },
+    {
+      "cue": "M",
+      "meaning": ">1 MRI focal lesion ≥5 mm"
+    },
+    {
+      "cue": "CRAB",
+      "meaning": "Hypercalcemia, renal injury, anemia, bone lesions attributable to plasma cell disorder"
+    }
+  ],
+  "primaryImage": "solid-myeloma-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Hematologic and splenic",
+  "treatmentImage": "solid-myeloma-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

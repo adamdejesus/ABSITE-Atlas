@@ -1,0 +1,133 @@
+{
+  "id": "solid-cscc",
+  "title": "Cutaneous squamous cell carcinoma",
+  "cat": "Oncology",
+  "cue": "2–4 cm; Deep 6 mm / nerve / bone",
+  "body": "## 1. Staging system\nAJCC 8 head/neck cSCC + BWH risk\n## 2. T / defining features\n@T|Feature|Definition\nT1|≤2 cm\nT2|>2 to ≤4 cm\nT3|>4 cm OR minor bone erosion OR specified PNI OR deep invasion (>6 mm or beyond subcutaneous fat)\nT4a|Gross cortical bone/marrow invasion\nT4b|Skull base/foramen invasion\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN|Head/neck cutaneous SCC uses size/laterality/ENE-based regional staging\nN0|None\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|T1 N0\nII|T2 N0\nIII|T3 N0 or T1–3 N1\nIV|Advanced T4/N2–3 or M1 (subgroups vary)\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-cscc-treatment.svg\n@T|Situation|Definition\nLow risk|Standard excision or selected local methods\nHigh risk|Mohs or complete margin-assessed excision\nRegional spread|Nodal treatment ± RT\nUnresectable/advanced|PD-1 inhibitor when eligible\n@end\n## 7. ABSITE pitfalls\nBWH risk factors: ≥2 cm, poor differentiation, PNI ≥0.1 mm, beyond fat; T2b = 2–3 factors. AJCC head/neck scheme not for all skin locations. Check site-specific staging.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Cutaneous squamous cell carcinoma: T1 — t / defining features?",
+      "answer": "≤2 cm"
+    },
+    {
+      "key": "q02",
+      "question": "Cutaneous squamous cell carcinoma: T2 — t / defining features?",
+      "answer": ">2 to ≤4 cm"
+    },
+    {
+      "key": "q03",
+      "question": "Cutaneous squamous cell carcinoma: T3 — t / defining features?",
+      "answer": ">4 cm OR minor bone erosion OR specified PNI OR deep invasion (>6 mm or beyond subcutaneous fat)"
+    },
+    {
+      "key": "q04",
+      "question": "Cutaneous squamous cell carcinoma: T4a — t / defining features?",
+      "answer": "Gross cortical bone/marrow invasion"
+    },
+    {
+      "key": "q05",
+      "question": "Cutaneous squamous cell carcinoma: T4b — t / defining features?",
+      "answer": "Skull base/foramen invasion"
+    },
+    {
+      "key": "q06",
+      "question": "Cutaneous squamous cell carcinoma: N — n / spread?",
+      "answer": "Head/neck cutaneous SCC uses size/laterality/ENE-based regional staging"
+    },
+    {
+      "key": "q07",
+      "question": "Cutaneous squamous cell carcinoma: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q08",
+      "question": "Cutaneous squamous cell carcinoma: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q09",
+      "question": "Cutaneous squamous cell carcinoma: M1 — m / dissemination?",
+      "answer": "Distant"
+    },
+    {
+      "key": "q10",
+      "question": "Cutaneous squamous cell carcinoma: I — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q11",
+      "question": "Cutaneous squamous cell carcinoma: II — stage grouping?",
+      "answer": "T2 N0"
+    },
+    {
+      "key": "q12",
+      "question": "Cutaneous squamous cell carcinoma: III — stage grouping?",
+      "answer": "T3 N0 or T1–3 N1"
+    },
+    {
+      "key": "q13",
+      "question": "Cutaneous squamous cell carcinoma: IV — stage grouping?",
+      "answer": "Advanced T4/N2–3 or M1 (subgroups vary)"
+    },
+    {
+      "key": "q14",
+      "question": "Cutaneous squamous cell carcinoma: Low risk — treatment?",
+      "answer": "Standard excision or selected local methods"
+    },
+    {
+      "key": "q15",
+      "question": "Cutaneous squamous cell carcinoma: High risk — treatment?",
+      "answer": "Mohs or complete margin-assessed excision"
+    },
+    {
+      "key": "q16",
+      "question": "Cutaneous squamous cell carcinoma: Regional spread — treatment?",
+      "answer": "Nodal treatment ± RT"
+    },
+    {
+      "key": "q17",
+      "question": "Cutaneous squamous cell carcinoma: Unresectable/advanced — treatment?",
+      "answer": "PD-1 inhibitor when eligible"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/skin/hp/skin-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "≤2 cm"
+    },
+    {
+      "cue": "T2",
+      "meaning": ">2 to ≤4 cm"
+    },
+    {
+      "cue": "T3",
+      "meaning": ">4 cm OR minor bone erosion OR specified PNI OR deep invasion (>6 mm or beyond subcutaneous fat)"
+    },
+    {
+      "cue": "T4a",
+      "meaning": "Gross cortical bone/marrow invasion"
+    },
+    {
+      "cue": "T4b",
+      "meaning": "Skull base/foramen invasion"
+    }
+  ],
+  "primaryImage": "solid-cscc-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Skin and cutaneous oncology",
+  "treatmentImage": "solid-cscc-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

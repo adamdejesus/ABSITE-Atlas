@@ -1,0 +1,91 @@
+{
+  "id": "solid-spleen",
+  "title": "Splenic tumors — lymphoma vs angiosarcoma",
+  "cat": "Hematology",
+  "cue": "Spleen: Type before stage; rupture changes urgency",
+  "body": "## 1. Staging system\nHistology-specific; no universal splenic TNM\n## 2. T / defining features\n@T|Feature|Definition\nLymphoma|Use Lugano and histologic subtype\nAngiosarcoma|Rare primary vascular sarcoma; record organ extent and distant spread\nMetastasis|Stage by original primary cancer\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN|Histology-specific; splenic lymphoma may have marrow involvement\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM|Histology-specific; angiosarcoma frequently spreads hematogenously\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nNo generic stage|Splenic lymphoid involvement not automatically Lugano IV; primary splenic angiosarcoma lacks a validated dedicated staging group\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-spleen-treatment.svg\n@T|Situation|Definition\nSplenic marginal zone lymphoma|Observation selected asymptomatic patients; rituximab often first line if treatment indicated\nsymptomatic splenomegaly|Selected splenectomy\nResectable suspected angiosarcoma|Specialist oncologic splenectomy\nRupture/hemorrhage|Urgent stabilization and surgical/IR management as appropriate\n@end\n## 7. ABSITE pitfalls\nAvoid unnecessary biopsy of highly vascular suspected angiosarcoma; bleeding risk. Tissue strategy individualized. Vaccinate before elective splenectomy when feasible (SHIN).\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Splenic tumors — lymphoma vs angiosarcoma: Lymphoma — t / defining features?",
+      "answer": "Use Lugano and histologic subtype"
+    },
+    {
+      "key": "q02",
+      "question": "Splenic tumors — lymphoma vs angiosarcoma: Angiosarcoma — t / defining features?",
+      "answer": "Rare primary vascular sarcoma; record organ extent and distant spread"
+    },
+    {
+      "key": "q03",
+      "question": "Splenic tumors — lymphoma vs angiosarcoma: Metastasis — t / defining features?",
+      "answer": "Stage by original primary cancer"
+    },
+    {
+      "key": "q04",
+      "question": "Splenic tumors — lymphoma vs angiosarcoma: N — n / spread?",
+      "answer": "Histology-specific; splenic lymphoma may have marrow involvement"
+    },
+    {
+      "key": "q05",
+      "question": "Splenic tumors — lymphoma vs angiosarcoma: M — m / dissemination?",
+      "answer": "Histology-specific; angiosarcoma frequently spreads hematogenously"
+    },
+    {
+      "key": "q06",
+      "question": "Splenic tumors — lymphoma vs angiosarcoma: No generic stage — stage grouping?",
+      "answer": "Splenic lymphoid involvement not automatically Lugano IV; primary splenic angiosarcoma lacks a validated dedicated staging group"
+    },
+    {
+      "key": "q07",
+      "question": "Splenic tumors — lymphoma vs angiosarcoma: Splenic marginal zone lymphoma — treatment?",
+      "answer": "Observation selected asymptomatic patients; rituximab often first line if treatment indicated"
+    },
+    {
+      "key": "q08",
+      "question": "Splenic tumors — lymphoma vs angiosarcoma: symptomatic splenomegaly — treatment?",
+      "answer": "Selected splenectomy"
+    },
+    {
+      "key": "q09",
+      "question": "Splenic tumors — lymphoma vs angiosarcoma: Resectable suspected angiosarcoma — treatment?",
+      "answer": "Specialist oncologic splenectomy"
+    },
+    {
+      "key": "q10",
+      "question": "Splenic tumors — lymphoma vs angiosarcoma: Rupture/hemorrhage — treatment?",
+      "answer": "Urgent stabilization and surgical/IR management as appropriate"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq",
+    "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/adult-soft-tissue-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "Lymphoma",
+      "meaning": "Use Lugano and histologic subtype"
+    },
+    {
+      "cue": "Angiosarcoma",
+      "meaning": "Rare primary vascular sarcoma; record organ extent and distant spread"
+    },
+    {
+      "cue": "Metastasis",
+      "meaning": "Stage by original primary cancer"
+    }
+  ],
+  "primaryImage": "solid-spleen-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Hematologic and splenic",
+  "treatmentImage": "solid-spleen-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

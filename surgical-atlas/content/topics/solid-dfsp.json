@@ -1,0 +1,76 @@
+{
+  "id": "solid-dfsp",
+  "title": "Dermatofibrosarcoma protuberans",
+  "cat": "Oncology",
+  "cue": "Skin tentacles; margins not mets",
+  "body": "## 1. Staging system\nLocalized soft-tissue tumor; site-specific sarcoma TNM if indicated\n## 2. T / defining features\n@T|Feature|Definition\nLocal|Slow infiltrative dermal tumor\nHigh risk|Fibrosarcomatous transformation or recurrent/deep disease\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN|Rare lymphatic spread\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM|Distant disease rare, increased with fibrosarcomatous transformation\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nNo routine separate I–IV|Assess local extent and histologic transformation; apply site-specific sarcoma staging for advanced malignant disease\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-dfsp-treatment.svg\n@T|Situation|Definition\nLocalized|Mohs/complete margin assessment or wide excision\nUnresectable or margin problem|Selected RT or imatinib for susceptible PDGFB fusion\nAdvanced|Sarcoma team\n@end\n## 7. ABSITE pitfalls\nCD34 usually positive; COL1A1–PDGFB fusion. Finger-like extensions cause local recurrence. Preserve function while securing clear margins.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Dermatofibrosarcoma protuberans: Local — t / defining features?",
+      "answer": "Slow infiltrative dermal tumor"
+    },
+    {
+      "key": "q02",
+      "question": "Dermatofibrosarcoma protuberans: High risk — t / defining features?",
+      "answer": "Fibrosarcomatous transformation or recurrent/deep disease"
+    },
+    {
+      "key": "q03",
+      "question": "Dermatofibrosarcoma protuberans: N — n / spread?",
+      "answer": "Rare lymphatic spread"
+    },
+    {
+      "key": "q04",
+      "question": "Dermatofibrosarcoma protuberans: M — m / dissemination?",
+      "answer": "Distant disease rare, increased with fibrosarcomatous transformation"
+    },
+    {
+      "key": "q05",
+      "question": "Dermatofibrosarcoma protuberans: No routine separate I–IV — stage grouping?",
+      "answer": "Assess local extent and histologic transformation; apply site-specific sarcoma staging for advanced malignant disease"
+    },
+    {
+      "key": "q06",
+      "question": "Dermatofibrosarcoma protuberans: Localized — treatment?",
+      "answer": "Mohs/complete margin assessment or wide excision"
+    },
+    {
+      "key": "q07",
+      "question": "Dermatofibrosarcoma protuberans: Unresectable or margin problem — treatment?",
+      "answer": "Selected RT or imatinib for susceptible PDGFB fusion"
+    },
+    {
+      "key": "q08",
+      "question": "Dermatofibrosarcoma protuberans: Advanced — treatment?",
+      "answer": "Sarcoma team"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/adult-soft-tissue-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "Local",
+      "meaning": "Slow infiltrative dermal tumor"
+    },
+    {
+      "cue": "High risk",
+      "meaning": "Fibrosarcomatous transformation or recurrent/deep disease"
+    }
+  ],
+  "primaryImage": "solid-dfsp-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Skin and cutaneous oncology",
+  "treatmentImage": "solid-dfsp-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

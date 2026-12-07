@@ -1,0 +1,148 @@
+{
+  "id": "solid-vulva",
+  "title": "Vulvar squamous cell carcinoma",
+  "cat": "Oncology",
+  "cue": "2 cm / 1 mm; Groin 5 mm",
+  "body": "## 1. Staging system\nFIGO 2021; AJCC differs\n## 2. T / defining features\n@T|Feature|Definition\nIA|≤2 cm AND stromal invasion ≤1 mm\nIB|>2 cm OR invasion >1 mm, confined\nII|Lower third urethra/vagina/anus, nodes negative\nIIIA|Upper adjacent mucosa or small nodal metastases\nIIIB|Regional nodal deposits >5 mm\nIIIC|Extranodal extension\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN|FIGO regional inguinofemoral deposits ≤5 mm vs >5 mm vs ENE\nN0|None\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nIVA|Fixed to bone or fixed/ulcerated nodes\nIVB|Distant metastases (incl pelvic nodes)\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|Confined\nII|Lower adjacent structures N0\nIII|Upper adjacent mucosa or nonfixed positive regional nodes\nIV|Bone/fixed nodes or distant spread\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-vulva-treatment.svg\n@T|Situation|Definition\nIA|Radical local excision without groin staging\nEarly invasive >1 mm|Local excision + sentinel node if eligible (unifocal <4 cm clinically negative groin)\nNode-positive|Groin treatment ± RT depending deposit\nAdvanced|CRT or selected surgery\nMetastatic|Systemic/palliative\n@end\n## 7. ABSITE pitfalls\nFIGO 2021 is not identical to old AJCC T/N cutoffs. Midline lesions may need bilateral groin staging. Sentinel metastasis ≤2 mm may be treated with groin RT in selected cases; >2 mm generally dissection.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Vulvar squamous cell carcinoma: IA — t / defining features?",
+      "answer": "≤2 cm AND stromal invasion ≤1 mm"
+    },
+    {
+      "key": "q02",
+      "question": "Vulvar squamous cell carcinoma: IB — t / defining features?",
+      "answer": ">2 cm OR invasion >1 mm, confined"
+    },
+    {
+      "key": "q03",
+      "question": "Vulvar squamous cell carcinoma: II — t / defining features?",
+      "answer": "Lower third urethra/vagina/anus, nodes negative"
+    },
+    {
+      "key": "q04",
+      "question": "Vulvar squamous cell carcinoma: IIIA — t / defining features?",
+      "answer": "Upper adjacent mucosa or small nodal metastases"
+    },
+    {
+      "key": "q05",
+      "question": "Vulvar squamous cell carcinoma: IIIB — t / defining features?",
+      "answer": "Regional nodal deposits >5 mm"
+    },
+    {
+      "key": "q06",
+      "question": "Vulvar squamous cell carcinoma: IIIC — t / defining features?",
+      "answer": "Extranodal extension"
+    },
+    {
+      "key": "q07",
+      "question": "Vulvar squamous cell carcinoma: N — n / spread?",
+      "answer": "FIGO regional inguinofemoral deposits ≤5 mm vs >5 mm vs ENE"
+    },
+    {
+      "key": "q08",
+      "question": "Vulvar squamous cell carcinoma: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q09",
+      "question": "Vulvar squamous cell carcinoma: IVA — m / dissemination?",
+      "answer": "Fixed to bone or fixed/ulcerated nodes"
+    },
+    {
+      "key": "q10",
+      "question": "Vulvar squamous cell carcinoma: IVB — m / dissemination?",
+      "answer": "Distant metastases (incl pelvic nodes)"
+    },
+    {
+      "key": "q11",
+      "question": "Vulvar squamous cell carcinoma: I — stage grouping?",
+      "answer": "Confined"
+    },
+    {
+      "key": "q12",
+      "question": "Vulvar squamous cell carcinoma: II — stage grouping?",
+      "answer": "Lower adjacent structures N0"
+    },
+    {
+      "key": "q13",
+      "question": "Vulvar squamous cell carcinoma: III — stage grouping?",
+      "answer": "Upper adjacent mucosa or nonfixed positive regional nodes"
+    },
+    {
+      "key": "q14",
+      "question": "Vulvar squamous cell carcinoma: IV — stage grouping?",
+      "answer": "Bone/fixed nodes or distant spread"
+    },
+    {
+      "key": "q15",
+      "question": "Vulvar squamous cell carcinoma: IA — treatment?",
+      "answer": "Radical local excision without groin staging"
+    },
+    {
+      "key": "q16",
+      "question": "Vulvar squamous cell carcinoma: Early invasive >1 mm — treatment?",
+      "answer": "Local excision + sentinel node if eligible (unifocal <4 cm clinically negative groin)"
+    },
+    {
+      "key": "q17",
+      "question": "Vulvar squamous cell carcinoma: Node-positive — treatment?",
+      "answer": "Groin treatment ± RT depending deposit"
+    },
+    {
+      "key": "q18",
+      "question": "Vulvar squamous cell carcinoma: Advanced — treatment?",
+      "answer": "CRT or selected surgery"
+    },
+    {
+      "key": "q19",
+      "question": "Vulvar squamous cell carcinoma: Metastatic — treatment?",
+      "answer": "Systemic/palliative"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/vulvar/hp/vulvar-treatment-pdq",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9102312/"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "IA",
+      "meaning": "≤2 cm AND stromal invasion ≤1 mm"
+    },
+    {
+      "cue": "IB",
+      "meaning": ">2 cm OR invasion >1 mm, confined"
+    },
+    {
+      "cue": "II",
+      "meaning": "Lower third urethra/vagina/anus, nodes negative"
+    },
+    {
+      "cue": "IIIA",
+      "meaning": "Upper adjacent mucosa or small nodal metastases"
+    },
+    {
+      "cue": "IIIB",
+      "meaning": "Regional nodal deposits >5 mm"
+    },
+    {
+      "cue": "IIIC",
+      "meaning": "Extranodal extension"
+    }
+  ],
+  "primaryImage": "solid-vulva-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Gynecologic",
+  "treatmentImage": "solid-vulva-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

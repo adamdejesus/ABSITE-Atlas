@@ -1,0 +1,101 @@
+{
+  "id": "solid-atc",
+  "title": "Anaplastic thyroid carcinoma",
+  "cat": "Endocrine",
+  "cue": "Always IV: A Alone, B Beyond, C Circulation",
+  "body": "## 1. Staging system\nAJCC 8\n## 2. T / defining features\n@T|Feature|Definition\nT1–3|Size/strap descriptors as differentiated thyroid\nT4a/b|Gross invasion as differentiated thyroid\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|None\nN1|Regional nodes\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|No distant disease\nM1|Distant disease\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nIVA|T1–3a N0 M0\nIVB|T1–3a N1 or T3b–4 any N M0\nIVC|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-atc-treatment.svg\n@T|Situation|Definition\nImmediately|Airway and multidisciplinary assessment, expedited biopsy and molecular testing\nResectable|Consider complete resection + multimodality treatment\nBRAF V600E|Targeted BRAF/MEK therapy when appropriate, may enable resection\nUnresectable/advanced|Targeted or systemic therapy, RT and symptom-directed care\n@end\n## 7. ABSITE pitfalls\nAll ATC is stage IV, not necessarily metastatic. Avoid routine prophylactic tracheostomy if airway stable; plan individually.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Anaplastic thyroid carcinoma: T1–3 — t / defining features?",
+      "answer": "Size/strap descriptors as differentiated thyroid"
+    },
+    {
+      "key": "q02",
+      "question": "Anaplastic thyroid carcinoma: T4a/b — t / defining features?",
+      "answer": "Gross invasion as differentiated thyroid"
+    },
+    {
+      "key": "q03",
+      "question": "Anaplastic thyroid carcinoma: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q04",
+      "question": "Anaplastic thyroid carcinoma: N1 — n / spread?",
+      "answer": "Regional nodes"
+    },
+    {
+      "key": "q05",
+      "question": "Anaplastic thyroid carcinoma: M0 — m / dissemination?",
+      "answer": "No distant disease"
+    },
+    {
+      "key": "q06",
+      "question": "Anaplastic thyroid carcinoma: M1 — m / dissemination?",
+      "answer": "Distant disease"
+    },
+    {
+      "key": "q07",
+      "question": "Anaplastic thyroid carcinoma: IVA — stage grouping?",
+      "answer": "T1–3a N0 M0"
+    },
+    {
+      "key": "q08",
+      "question": "Anaplastic thyroid carcinoma: IVB — stage grouping?",
+      "answer": "T1–3a N1 or T3b–4 any N M0"
+    },
+    {
+      "key": "q09",
+      "question": "Anaplastic thyroid carcinoma: IVC — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q10",
+      "question": "Anaplastic thyroid carcinoma: Immediately — treatment?",
+      "answer": "Airway and multidisciplinary assessment, expedited biopsy and molecular testing"
+    },
+    {
+      "key": "q11",
+      "question": "Anaplastic thyroid carcinoma: Resectable — treatment?",
+      "answer": "Consider complete resection + multimodality treatment"
+    },
+    {
+      "key": "q12",
+      "question": "Anaplastic thyroid carcinoma: BRAF V600E — treatment?",
+      "answer": "Targeted BRAF/MEK therapy when appropriate, may enable resection"
+    },
+    {
+      "key": "q13",
+      "question": "Anaplastic thyroid carcinoma: Unresectable/advanced — treatment?",
+      "answer": "Targeted or systemic therapy, RT and symptom-directed care"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1–3",
+      "meaning": "Size/strap descriptors as differentiated thyroid"
+    },
+    {
+      "cue": "T4a/b",
+      "meaning": "Gross invasion as differentiated thyroid"
+    }
+  ],
+  "primaryImage": "solid-atc-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Endocrine",
+  "treatmentImage": "solid-atc-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

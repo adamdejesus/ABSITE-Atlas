@@ -1,0 +1,152 @@
+{
+  "id": "solid-breast",
+  "title": "Breast carcinoma",
+  "cat": "Oncology",
+  "cue": "2–5–Skin/Chest; 3–9–10 nodes",
+  "body": "## 1. Staging system\nAJCC 8 anatomic + prognostic\n## 2. T / defining features\n@T|Feature|Definition\nTis|DCIS\nT1mi|≤1 mm\nT1a/b/c|>1–5 / >5–10 / >10–20 mm\nT2|>2–5 cm\nT3|>5 cm\nT4a/b/c/d|Chest wall / qualifying skin / both / inflammatory carcinoma\n@end\n## 3. N / regional spread\n@T|Feature|Definition\npN1|1–3 axillary nodes (or specified internal mammary SLN)\npN2|4–9 axillary or specified internal mammary disease\npN3|≥10 axillary, infraclavicular, supraclavicular or specified internal mammary + axillary disease\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant metastasis\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|T1 N0 (IB includes micrometastases)\nII|Selected T0–2 N1 or T2–3 N0\nIII|T4, N2/N3 or selected T3 N1\nIV|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-breast-treatment.svg\n@T|Situation|Definition\nEarly|Breast conservation + RT or mastectomy; stage axilla appropriately\nHER2+/TN high-risk|Often neoadjuvant systemic therapy\nER+|Endocrine therapy; chemotherapy according to risk\nLocally advanced|Neoadjuvant systemic then surgery/RT if feasible\nM1|Systemic, local treatment for selected indications\n@end\n## 7. ABSITE pitfalls\nAnatomic stage differs from prognostic stage (ER/PR/HER2/grade). Pectoralis muscle alone is not T4 chest wall. SLNB omission is possible in selected low-risk patients; avoid blanket axillary dissection rules.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Breast carcinoma: Tis — t / defining features?",
+      "answer": "DCIS"
+    },
+    {
+      "key": "q02",
+      "question": "Breast carcinoma: T1mi — t / defining features?",
+      "answer": "≤1 mm"
+    },
+    {
+      "key": "q03",
+      "question": "Breast carcinoma: T1a/b/c — t / defining features?",
+      "answer": ">1–5 / >5–10 / >10–20 mm"
+    },
+    {
+      "key": "q04",
+      "question": "Breast carcinoma: T2 — t / defining features?",
+      "answer": ">2–5 cm"
+    },
+    {
+      "key": "q05",
+      "question": "Breast carcinoma: T3 — t / defining features?",
+      "answer": ">5 cm"
+    },
+    {
+      "key": "q06",
+      "question": "Breast carcinoma: T4a/b/c/d — t / defining features?",
+      "answer": "Chest wall / qualifying skin / both / inflammatory carcinoma"
+    },
+    {
+      "key": "q07",
+      "question": "Breast carcinoma: pN1 — n / spread?",
+      "answer": "1–3 axillary nodes (or specified internal mammary SLN)"
+    },
+    {
+      "key": "q08",
+      "question": "Breast carcinoma: pN2 — n / spread?",
+      "answer": "4–9 axillary or specified internal mammary disease"
+    },
+    {
+      "key": "q09",
+      "question": "Breast carcinoma: pN3 — n / spread?",
+      "answer": "≥10 axillary, infraclavicular, supraclavicular or specified internal mammary + axillary disease"
+    },
+    {
+      "key": "q10",
+      "question": "Breast carcinoma: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q11",
+      "question": "Breast carcinoma: M1 — m / dissemination?",
+      "answer": "Distant metastasis"
+    },
+    {
+      "key": "q12",
+      "question": "Breast carcinoma: I — stage grouping?",
+      "answer": "T1 N0 (IB includes micrometastases)"
+    },
+    {
+      "key": "q13",
+      "question": "Breast carcinoma: II — stage grouping?",
+      "answer": "Selected T0–2 N1 or T2–3 N0"
+    },
+    {
+      "key": "q14",
+      "question": "Breast carcinoma: III — stage grouping?",
+      "answer": "T4, N2/N3 or selected T3 N1"
+    },
+    {
+      "key": "q15",
+      "question": "Breast carcinoma: IV — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q16",
+      "question": "Breast carcinoma: Early — treatment?",
+      "answer": "Breast conservation + RT or mastectomy; stage axilla appropriately"
+    },
+    {
+      "key": "q17",
+      "question": "Breast carcinoma: HER2+/TN high-risk — treatment?",
+      "answer": "Often neoadjuvant systemic therapy"
+    },
+    {
+      "key": "q18",
+      "question": "Breast carcinoma: ER+ — treatment?",
+      "answer": "Endocrine therapy; chemotherapy according to risk"
+    },
+    {
+      "key": "q19",
+      "question": "Breast carcinoma: Locally advanced — treatment?",
+      "answer": "Neoadjuvant systemic then surgery/RT if feasible"
+    },
+    {
+      "key": "q20",
+      "question": "Breast carcinoma: M1 — treatment?",
+      "answer": "Systemic, local treatment for selected indications"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/breast/hp/breast-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "Tis",
+      "meaning": "DCIS"
+    },
+    {
+      "cue": "T1mi",
+      "meaning": "≤1 mm"
+    },
+    {
+      "cue": "T1a/b/c",
+      "meaning": ">1–5 / >5–10 / >10–20 mm"
+    },
+    {
+      "cue": "T2",
+      "meaning": ">2–5 cm"
+    },
+    {
+      "cue": "T3",
+      "meaning": ">5 cm"
+    },
+    {
+      "cue": "T4a/b/c/d",
+      "meaning": "Chest wall / qualifying skin / both / inflammatory carcinoma"
+    }
+  ],
+  "primaryImage": "solid-breast-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Breast (surgical bonus)",
+  "treatmentImage": "solid-breast-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

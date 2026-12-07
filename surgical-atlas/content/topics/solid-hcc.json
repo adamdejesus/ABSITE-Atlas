@@ -1,0 +1,148 @@
+{
+  "id": "solid-hcc",
+  "title": "Hepatocellular carcinoma",
+  "cat": "GI / HPB",
+  "cue": "2–5–V: Two, Five, Vessel",
+  "body": "## 1. Staging system\nAJCC 8 + BCLC\n## 2. T / defining features\n@T|Feature|Definition\nT1a|Solitary ≤2 cm (vascular invasion may be present)\nT1b|Solitary >2 cm without vascular invasion\nT2|Solitary >2 cm with vascular invasion OR multiple, none >5 cm\nT3|Multiple, at least one >5 cm\nT4|Major portal/hepatic vein branch, direct adjacent organ except GB, or visceral peritoneal perforation\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|No regional nodes\nN1|Regional nodal metastasis\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|No distant metastasis\nM1|Distant metastasis\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nIA|T1a N0\nIB|T1b N0\nII|T2 N0\nIIIA|T3 N0\nIIIB|T4 N0\nIVA|Any T N1\nIVB|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-hcc-treatment.svg\n@T|Situation|Definition\n0/A|Resection if adequate reserve; ablation for selected small tumors; transplant if appropriate\nB|Multifocal intermediate disease → selected transarterial therapy\nC|Macrovascular invasion or extrahepatic spread → systemic therapy\nD|Poor performance or end-stage liver dysfunction without transplant option → supportive care\n@end\n## 7. ABSITE pitfalls\nMilan = one ≤5 cm OR up to 3, each ≤3 cm, no macrovascular invasion or extrahepatic spread. BCLC incorporates liver reserve and performance; AJCC alone cannot choose therapy. Portal hypertension affects resectability. Atezolizumab/bevacizumab or durvalumab/tremelimumab are examples of advanced systemic options; assess bleeding risk and contraindications.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Hepatocellular carcinoma: T1a — t / defining features?",
+      "answer": "Solitary ≤2 cm (vascular invasion may be present)"
+    },
+    {
+      "key": "q02",
+      "question": "Hepatocellular carcinoma: T1b — t / defining features?",
+      "answer": "Solitary >2 cm without vascular invasion"
+    },
+    {
+      "key": "q03",
+      "question": "Hepatocellular carcinoma: T2 — t / defining features?",
+      "answer": "Solitary >2 cm with vascular invasion OR multiple, none >5 cm"
+    },
+    {
+      "key": "q04",
+      "question": "Hepatocellular carcinoma: T3 — t / defining features?",
+      "answer": "Multiple, at least one >5 cm"
+    },
+    {
+      "key": "q05",
+      "question": "Hepatocellular carcinoma: T4 — t / defining features?",
+      "answer": "Major portal/hepatic vein branch, direct adjacent organ except GB, or visceral peritoneal perforation"
+    },
+    {
+      "key": "q06",
+      "question": "Hepatocellular carcinoma: N0 — n / spread?",
+      "answer": "No regional nodes"
+    },
+    {
+      "key": "q07",
+      "question": "Hepatocellular carcinoma: N1 — n / spread?",
+      "answer": "Regional nodal metastasis"
+    },
+    {
+      "key": "q08",
+      "question": "Hepatocellular carcinoma: M0 — m / dissemination?",
+      "answer": "No distant metastasis"
+    },
+    {
+      "key": "q09",
+      "question": "Hepatocellular carcinoma: M1 — m / dissemination?",
+      "answer": "Distant metastasis"
+    },
+    {
+      "key": "q10",
+      "question": "Hepatocellular carcinoma: IA — stage grouping?",
+      "answer": "T1a N0"
+    },
+    {
+      "key": "q11",
+      "question": "Hepatocellular carcinoma: IB — stage grouping?",
+      "answer": "T1b N0"
+    },
+    {
+      "key": "q12",
+      "question": "Hepatocellular carcinoma: II — stage grouping?",
+      "answer": "T2 N0"
+    },
+    {
+      "key": "q13",
+      "question": "Hepatocellular carcinoma: IIIA — stage grouping?",
+      "answer": "T3 N0"
+    },
+    {
+      "key": "q14",
+      "question": "Hepatocellular carcinoma: IIIB — stage grouping?",
+      "answer": "T4 N0"
+    },
+    {
+      "key": "q15",
+      "question": "Hepatocellular carcinoma: IVA — stage grouping?",
+      "answer": "Any T N1"
+    },
+    {
+      "key": "q16",
+      "question": "Hepatocellular carcinoma: IVB — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q17",
+      "question": "Hepatocellular carcinoma: 0/A — treatment?",
+      "answer": "Resection if adequate reserve; ablation for selected small tumors; transplant if appropriate"
+    },
+    {
+      "key": "q18",
+      "question": "Hepatocellular carcinoma: B — treatment?",
+      "answer": "Multifocal intermediate disease → selected transarterial therapy"
+    },
+    {
+      "key": "q19",
+      "question": "Hepatocellular carcinoma: C — treatment?",
+      "answer": "Macrovascular invasion or extrahepatic spread → systemic therapy"
+    },
+    {
+      "key": "q20",
+      "question": "Hepatocellular carcinoma: D — treatment?",
+      "answer": "Poor performance or end-stage liver dysfunction without transplant option → supportive care"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/liver/hp/adult-liver-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1a",
+      "meaning": "Solitary ≤2 cm (vascular invasion may be present)"
+    },
+    {
+      "cue": "T1b",
+      "meaning": "Solitary >2 cm without vascular invasion"
+    },
+    {
+      "cue": "T2",
+      "meaning": "Solitary >2 cm with vascular invasion OR multiple, none >5 cm"
+    },
+    {
+      "cue": "T3",
+      "meaning": "Multiple, at least one >5 cm"
+    },
+    {
+      "cue": "T4",
+      "meaning": "Major portal/hepatic vein branch, direct adjacent organ except GB, or visceral peritoneal perforation"
+    }
+  ],
+  "primaryImage": "solid-hcc-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Hepatobiliary",
+  "treatmentImage": "solid-hcc-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

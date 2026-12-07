@@ -1,0 +1,3 @@
+# Solid organ oncology module
+
+Owner approved publication of the review edition on 2026-12-07. 47 pages, 834 active recall questions, 95 original SVG illustrations. Existing topic IDs and question keys are unchanged. The master chapter and navigation follow `content/solid_oncology_order.json`; `chat_sequence.json` is the production ordering. Individual card records are editable under `content/topics/solid-*.json`; diagrams under `site/media/solid-*.svg`. Medical content remains an educational synthesis, not an independently peer-reviewed staging manual or treatment protocol. SVG originals are used rather than raster PNGs for scalable, editable artwork.

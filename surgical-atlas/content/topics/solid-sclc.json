@@ -1,0 +1,100 @@
+{
+  "id": "solid-sclc",
+  "title": "Small-cell lung cancer",
+  "cat": "Oncology",
+  "cue": "One radiation field or Extensive",
+  "body": "## 1. Staging system\nAJCC lung v9 + limited/extensive\n## 2. T / defining features\n@T|Feature|Definition\nT|Use NSCLC anatomic T descriptors\nLimited|Thoracic disease that can fit a tolerable definitive radiation field\nExtensive|Beyond a tolerable field, typically metastatic\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN|Use lung N0–N3; Limited may include ipsilateral mediastinal nodes\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|No distant disease\nM1|Metastatic, extensive stage\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI–III|TNM varies; limited/extensive classification directs initial therapy\nIV|Extensive stage in most cases\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-sclc-treatment.svg\n@T|Situation|Definition\nRare cT1–2 N0|Surgery after invasive mediastinal staging, then platinum/etoposide\nLimited|Concurrent platinum/etoposide + thoracic RT; consolidation durvalumab when eligible\nExtensive|Platinum/etoposide + PD-L1 inhibitor then maintenance\nBrain|Discuss MRI surveillance versus prophylactic cranial irradiation\n@end\n## 7. ABSITE pitfalls\nDo not perform surgery for routine node-positive SCLC. Connect to 3 A’s (ACTH, ADH, antibodies to voltage-gated calcium channels).\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Small-cell lung cancer: T — t / defining features?",
+      "answer": "Use NSCLC anatomic T descriptors"
+    },
+    {
+      "key": "q02",
+      "question": "Small-cell lung cancer: Limited — t / defining features?",
+      "answer": "Thoracic disease that can fit a tolerable definitive radiation field"
+    },
+    {
+      "key": "q03",
+      "question": "Small-cell lung cancer: Extensive — t / defining features?",
+      "answer": "Beyond a tolerable field, typically metastatic"
+    },
+    {
+      "key": "q04",
+      "question": "Small-cell lung cancer: N — n / spread?",
+      "answer": "Use lung N0–N3; Limited may include ipsilateral mediastinal nodes"
+    },
+    {
+      "key": "q05",
+      "question": "Small-cell lung cancer: M0 — m / dissemination?",
+      "answer": "No distant disease"
+    },
+    {
+      "key": "q06",
+      "question": "Small-cell lung cancer: M1 — m / dissemination?",
+      "answer": "Metastatic, extensive stage"
+    },
+    {
+      "key": "q07",
+      "question": "Small-cell lung cancer: I–III — stage grouping?",
+      "answer": "TNM varies; limited/extensive classification directs initial therapy"
+    },
+    {
+      "key": "q08",
+      "question": "Small-cell lung cancer: IV — stage grouping?",
+      "answer": "Extensive stage in most cases"
+    },
+    {
+      "key": "q09",
+      "question": "Small-cell lung cancer: Rare cT1–2 N0 — treatment?",
+      "answer": "Surgery after invasive mediastinal staging, then platinum/etoposide"
+    },
+    {
+      "key": "q10",
+      "question": "Small-cell lung cancer: Limited — treatment?",
+      "answer": "Concurrent platinum/etoposide + thoracic RT; consolidation durvalumab when eligible"
+    },
+    {
+      "key": "q11",
+      "question": "Small-cell lung cancer: Extensive — treatment?",
+      "answer": "Platinum/etoposide + PD-L1 inhibitor then maintenance"
+    },
+    {
+      "key": "q12",
+      "question": "Small-cell lung cancer: Brain — treatment?",
+      "answer": "Discuss MRI surveillance versus prophylactic cranial irradiation"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/lung/hp/small-cell-lung-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T",
+      "meaning": "Use NSCLC anatomic T descriptors"
+    },
+    {
+      "cue": "Limited",
+      "meaning": "Thoracic disease that can fit a tolerable definitive radiation field"
+    },
+    {
+      "cue": "Extensive",
+      "meaning": "Beyond a tolerable field, typically metastatic"
+    }
+  ],
+  "primaryImage": "solid-sclc-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Thoracic",
+  "treatmentImage": "solid-sclc-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

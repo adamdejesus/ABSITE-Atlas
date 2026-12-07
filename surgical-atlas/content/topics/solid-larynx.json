@@ -1,0 +1,152 @@
+{
+  "id": "solid-larynx",
+  "title": "Glottic laryngeal SCC",
+  "cat": "Oncology",
+  "cue": "Cord → Extension → Fixed → Through",
+  "body": "## 1. Staging system\nAJCC 8 (glottic)\n## 2. T / defining features\n@T|Feature|Definition\nTis|In situ\nT1a/b|One/both vocal cords, normal mobility\nT2|Supraglottic/subglottic extension or impaired mobility\nT3|Vocal cord fixation or paraglottic space/inner thyroid cartilage cortex\nT4a|Outer thyroid cartilage cortex or beyond larynx\nT4b|Prevertebral space, carotid encasement or mediastinal structures\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN|Classic cervical size/laterality/ENE\nN0|None\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|T1 N0\nII|T2 N0\nIII|T3 N0 or T1–3 N1\nIVA|T4a N0–1 or T1–4a N2\nIVB|T4b or N3\nIVC|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-larynx-treatment.svg\n@T|Situation|Definition\nEarly|Transoral laser or RT\nT3|Selected organ-preservation CRT or laryngectomy\nT4a|Often total laryngectomy with adjuvant RT/CRT\nAdvanced unresectable|Systemic/CRT as appropriate\n@end\n## 7. ABSITE pitfalls\nThis card is glottic, not all laryngeal subsites. Early glottic tumors have relatively low nodal risk. Post-laryngectomy airway is through stoma only.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Glottic laryngeal SCC: Tis — t / defining features?",
+      "answer": "In situ"
+    },
+    {
+      "key": "q02",
+      "question": "Glottic laryngeal SCC: T1a/b — t / defining features?",
+      "answer": "One/both vocal cords, normal mobility"
+    },
+    {
+      "key": "q03",
+      "question": "Glottic laryngeal SCC: T2 — t / defining features?",
+      "answer": "Supraglottic/subglottic extension or impaired mobility"
+    },
+    {
+      "key": "q04",
+      "question": "Glottic laryngeal SCC: T3 — t / defining features?",
+      "answer": "Vocal cord fixation or paraglottic space/inner thyroid cartilage cortex"
+    },
+    {
+      "key": "q05",
+      "question": "Glottic laryngeal SCC: T4a — t / defining features?",
+      "answer": "Outer thyroid cartilage cortex or beyond larynx"
+    },
+    {
+      "key": "q06",
+      "question": "Glottic laryngeal SCC: T4b — t / defining features?",
+      "answer": "Prevertebral space, carotid encasement or mediastinal structures"
+    },
+    {
+      "key": "q07",
+      "question": "Glottic laryngeal SCC: N — n / spread?",
+      "answer": "Classic cervical size/laterality/ENE"
+    },
+    {
+      "key": "q08",
+      "question": "Glottic laryngeal SCC: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q09",
+      "question": "Glottic laryngeal SCC: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q10",
+      "question": "Glottic laryngeal SCC: M1 — m / dissemination?",
+      "answer": "Distant"
+    },
+    {
+      "key": "q11",
+      "question": "Glottic laryngeal SCC: I — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q12",
+      "question": "Glottic laryngeal SCC: II — stage grouping?",
+      "answer": "T2 N0"
+    },
+    {
+      "key": "q13",
+      "question": "Glottic laryngeal SCC: III — stage grouping?",
+      "answer": "T3 N0 or T1–3 N1"
+    },
+    {
+      "key": "q14",
+      "question": "Glottic laryngeal SCC: IVA — stage grouping?",
+      "answer": "T4a N0–1 or T1–4a N2"
+    },
+    {
+      "key": "q15",
+      "question": "Glottic laryngeal SCC: IVB — stage grouping?",
+      "answer": "T4b or N3"
+    },
+    {
+      "key": "q16",
+      "question": "Glottic laryngeal SCC: IVC — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q17",
+      "question": "Glottic laryngeal SCC: Early — treatment?",
+      "answer": "Transoral laser or RT"
+    },
+    {
+      "key": "q18",
+      "question": "Glottic laryngeal SCC: T3 — treatment?",
+      "answer": "Selected organ-preservation CRT or laryngectomy"
+    },
+    {
+      "key": "q19",
+      "question": "Glottic laryngeal SCC: T4a — treatment?",
+      "answer": "Often total laryngectomy with adjuvant RT/CRT"
+    },
+    {
+      "key": "q20",
+      "question": "Glottic laryngeal SCC: Advanced unresectable — treatment?",
+      "answer": "Systemic/CRT as appropriate"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/head-and-neck/hp/adult/laryngeal-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "Tis",
+      "meaning": "In situ"
+    },
+    {
+      "cue": "T1a/b",
+      "meaning": "One/both vocal cords, normal mobility"
+    },
+    {
+      "cue": "T2",
+      "meaning": "Supraglottic/subglottic extension or impaired mobility"
+    },
+    {
+      "cue": "T3",
+      "meaning": "Vocal cord fixation or paraglottic space/inner thyroid cartilage cortex"
+    },
+    {
+      "cue": "T4a",
+      "meaning": "Outer thyroid cartilage cortex or beyond larynx"
+    },
+    {
+      "cue": "T4b",
+      "meaning": "Prevertebral space, carotid encasement or mediastinal structures"
+    }
+  ],
+  "primaryImage": "solid-larynx-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Head and neck",
+  "treatmentImage": "solid-larynx-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

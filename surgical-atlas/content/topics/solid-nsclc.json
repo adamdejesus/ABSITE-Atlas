@@ -1,0 +1,184 @@
+{
+  "id": "solid-nsclc",
+  "title": "Non-small-cell lung cancer",
+  "cat": "Oncology",
+  "cue": "3–5–7; N walks out; M counts organs",
+  "body": "## 1. Staging system\nAJCC version 9 (2025)\n## 2. T / defining features\n@T|Feature|Definition\nT1a/b/c|≤1 / >1–2 / >2–3 cm\nT2a/b|>3–4 / >4–5 cm, or qualifying main bronchus, visceral pleura, atelectasis features (at least T2a)\nT3|>5–7 cm, chest wall/phrenic/parietal pericardium, or same-lobe separate nodule\nT4|>7 cm, diaphragm/mediastinal critical structures, or separate nodule in another ipsilateral lobe\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|None\nN1|Ipsilateral hilar/peribronchial/intrapulmonary\nN2a|Single ipsilateral mediastinal/subcarinal station\nN2b|Multiple ipsilateral mediastinal stations\nN3|Contralateral mediastinal/hilar or scalene/supraclavicular\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM1a|Contralateral lung nodule, pleural/pericardial nodules or malignant effusion\nM1b|One extrathoracic metastasis\nM1c1|Multiple extrathoracic metastases in one organ system\nM1c2|Multiple organ systems\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nIA1|T1mi/T1a N0\nIA2|T1b N0\nIA3|T1c N0\nIB|T2a N0\nIIA|T1 N1 or T2b N0\nIIB|T1 N2a, T2 N1 or T3 N0\nIIIA|T1 N2b, T2 N2a, T3 N1/N2a or T4 N0/N1\nIIIB|T1–2 N3, T2–3 N2b or T4 N2a/b\nIIIC|T3–4 N3\nIVA|M1a/b\nIVB|M1c1/c2\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-nsclc-treatment.svg\n@T|Situation|Definition\nEarly operable|Anatomic resection with nodal assessment; selected small peripheral tumors → segmentectomy; medically inoperable → SBRT\nResectable higher risk|Perioperative or adjuvant systemic therapy according to stage and biomarkers\nUnresectable III|Concurrent chemoradiation then biomarker-appropriate consolidation\nIV|Biomarker-directed systemic therapy ± local palliation\n@end\n## 7. ABSITE pitfalls\nSize alone never overrides an invasion criterion. Version 9 has revised stage groups (e.g., T1 N1 = IIA; T1 N2a = IIB). Exact stage requires full table. EGFR/ALK, PD-L1 and other drivers affect treatment. Distinguish malignant effusion from benign effusion.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Non-small-cell lung cancer: T1a/b/c — t / defining features?",
+      "answer": "≤1 / >1–2 / >2–3 cm"
+    },
+    {
+      "key": "q02",
+      "question": "Non-small-cell lung cancer: T2a/b — t / defining features?",
+      "answer": ">3–4 / >4–5 cm, or qualifying main bronchus, visceral pleura, atelectasis features (at least T2a)"
+    },
+    {
+      "key": "q03",
+      "question": "Non-small-cell lung cancer: T3 — t / defining features?",
+      "answer": ">5–7 cm, chest wall/phrenic/parietal pericardium, or same-lobe separate nodule"
+    },
+    {
+      "key": "q04",
+      "question": "Non-small-cell lung cancer: T4 — t / defining features?",
+      "answer": ">7 cm, diaphragm/mediastinal critical structures, or separate nodule in another ipsilateral lobe"
+    },
+    {
+      "key": "q05",
+      "question": "Non-small-cell lung cancer: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q06",
+      "question": "Non-small-cell lung cancer: N1 — n / spread?",
+      "answer": "Ipsilateral hilar/peribronchial/intrapulmonary"
+    },
+    {
+      "key": "q07",
+      "question": "Non-small-cell lung cancer: N2a — n / spread?",
+      "answer": "Single ipsilateral mediastinal/subcarinal station"
+    },
+    {
+      "key": "q08",
+      "question": "Non-small-cell lung cancer: N2b — n / spread?",
+      "answer": "Multiple ipsilateral mediastinal stations"
+    },
+    {
+      "key": "q09",
+      "question": "Non-small-cell lung cancer: N3 — n / spread?",
+      "answer": "Contralateral mediastinal/hilar or scalene/supraclavicular"
+    },
+    {
+      "key": "q10",
+      "question": "Non-small-cell lung cancer: M1a — m / dissemination?",
+      "answer": "Contralateral lung nodule, pleural/pericardial nodules or malignant effusion"
+    },
+    {
+      "key": "q11",
+      "question": "Non-small-cell lung cancer: M1b — m / dissemination?",
+      "answer": "One extrathoracic metastasis"
+    },
+    {
+      "key": "q12",
+      "question": "Non-small-cell lung cancer: M1c1 — m / dissemination?",
+      "answer": "Multiple extrathoracic metastases in one organ system"
+    },
+    {
+      "key": "q13",
+      "question": "Non-small-cell lung cancer: M1c2 — m / dissemination?",
+      "answer": "Multiple organ systems"
+    },
+    {
+      "key": "q14",
+      "question": "Non-small-cell lung cancer: IA1 — stage grouping?",
+      "answer": "T1mi/T1a N0"
+    },
+    {
+      "key": "q15",
+      "question": "Non-small-cell lung cancer: IA2 — stage grouping?",
+      "answer": "T1b N0"
+    },
+    {
+      "key": "q16",
+      "question": "Non-small-cell lung cancer: IA3 — stage grouping?",
+      "answer": "T1c N0"
+    },
+    {
+      "key": "q17",
+      "question": "Non-small-cell lung cancer: IB — stage grouping?",
+      "answer": "T2a N0"
+    },
+    {
+      "key": "q18",
+      "question": "Non-small-cell lung cancer: IIA — stage grouping?",
+      "answer": "T1 N1 or T2b N0"
+    },
+    {
+      "key": "q19",
+      "question": "Non-small-cell lung cancer: IIB — stage grouping?",
+      "answer": "T1 N2a, T2 N1 or T3 N0"
+    },
+    {
+      "key": "q20",
+      "question": "Non-small-cell lung cancer: IIIA — stage grouping?",
+      "answer": "T1 N2b, T2 N2a, T3 N1/N2a or T4 N0/N1"
+    },
+    {
+      "key": "q21",
+      "question": "Non-small-cell lung cancer: IIIB — stage grouping?",
+      "answer": "T1–2 N3, T2–3 N2b or T4 N2a/b"
+    },
+    {
+      "key": "q22",
+      "question": "Non-small-cell lung cancer: IIIC — stage grouping?",
+      "answer": "T3–4 N3"
+    },
+    {
+      "key": "q23",
+      "question": "Non-small-cell lung cancer: IVA — stage grouping?",
+      "answer": "M1a/b"
+    },
+    {
+      "key": "q24",
+      "question": "Non-small-cell lung cancer: IVB — stage grouping?",
+      "answer": "M1c1/c2"
+    },
+    {
+      "key": "q25",
+      "question": "Non-small-cell lung cancer: Early operable — treatment?",
+      "answer": "Anatomic resection with nodal assessment; selected small peripheral tumors → segmentectomy; medically inoperable → SBRT"
+    },
+    {
+      "key": "q26",
+      "question": "Non-small-cell lung cancer: Resectable higher risk — treatment?",
+      "answer": "Perioperative or adjuvant systemic therapy according to stage and biomarkers"
+    },
+    {
+      "key": "q27",
+      "question": "Non-small-cell lung cancer: Unresectable III — treatment?",
+      "answer": "Concurrent chemoradiation then biomarker-appropriate consolidation"
+    },
+    {
+      "key": "q28",
+      "question": "Non-small-cell lung cancer: IV — treatment?",
+      "answer": "Biomarker-directed systemic therapy ± local palliation"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1a/b/c",
+      "meaning": "≤1 / >1–2 / >2–3 cm"
+    },
+    {
+      "cue": "T2a/b",
+      "meaning": ">3–4 / >4–5 cm, or qualifying main bronchus, visceral pleura, atelectasis features (at least T2a)"
+    },
+    {
+      "cue": "T3",
+      "meaning": ">5–7 cm, chest wall/phrenic/parietal pericardium, or same-lobe separate nodule"
+    },
+    {
+      "cue": "T4",
+      "meaning": ">7 cm, diaphragm/mediastinal critical structures, or separate nodule in another ipsilateral lobe"
+    }
+  ],
+  "primaryImage": "solid-nsclc-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Thoracic",
+  "treatmentImage": "solid-nsclc-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

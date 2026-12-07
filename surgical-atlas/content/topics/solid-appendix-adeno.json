@@ -1,0 +1,163 @@
+{
+  "id": "solid-appendix-adeno",
+  "title": "Appendiceal adenocarcinoma / LAMN",
+  "cat": "Oncology",
+  "cue": "M2 for invasive; LAMN skips 1/2; A Acellular, B Belly, C Circulation",
+  "body": "## 1. Staging system\nAJCC version 9 (2023)\n## 2. T / defining features\n@T|Feature|Definition\nTis|In situ or LAMN confined by muscularis propria\nT1|Submucosa (invasive adenoca)\nT2|Muscularis propria (invasive adenoca)\nT3|Subserosa or mesoappendix incl qualifying mucin\nT4a|Serosal involvement incl mucin/epithelium\nT4b|Adjacent organs\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN1|1–3 regional nodes or N1c deposits without positive nodes\nN2|≥4 nodes\nN0|None\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM1a|Intraperitoneal acellular mucin only\nM1b|Peritoneal metastasis containing tumor cells\nM1c|Nonperitoneal metastasis\nM0|None\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\n0–III|Invasive M0 uses T/N plus histologic grade where applicable\nIVA|M1a or low-grade M1b\nIVB|Higher-grade M1b\nIVC|M1c\nLAMN|T1/T2 not used\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-appendix-adeno-treatment.svg\n@T|Situation|Definition\nConfined LAMN intact negative margin|Appendectomy\nNonmetastatic invasive adenocarcinoma|Usually right colectomy + nodes\nPeritoneal spread|Specialist evaluation for cytoreduction ± HIPEC\nSystemic|Selected high-grade/unresectable disease\n@end\n## 7. ABSITE pitfalls\nDo not rupture mucocele. Goblet cell adenocarcinoma follows adenocarcinoma, not well-differentiated NET. Grade matters for appendiceal stage grouping; consult version 9 table for exact I–III subdivisions.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Appendiceal adenocarcinoma / LAMN: Tis — t / defining features?",
+      "answer": "In situ or LAMN confined by muscularis propria"
+    },
+    {
+      "key": "q02",
+      "question": "Appendiceal adenocarcinoma / LAMN: T1 — t / defining features?",
+      "answer": "Submucosa (invasive adenoca)"
+    },
+    {
+      "key": "q03",
+      "question": "Appendiceal adenocarcinoma / LAMN: T2 — t / defining features?",
+      "answer": "Muscularis propria (invasive adenoca)"
+    },
+    {
+      "key": "q04",
+      "question": "Appendiceal adenocarcinoma / LAMN: T3 — t / defining features?",
+      "answer": "Subserosa or mesoappendix incl qualifying mucin"
+    },
+    {
+      "key": "q05",
+      "question": "Appendiceal adenocarcinoma / LAMN: T4a — t / defining features?",
+      "answer": "Serosal involvement incl mucin/epithelium"
+    },
+    {
+      "key": "q06",
+      "question": "Appendiceal adenocarcinoma / LAMN: T4b — t / defining features?",
+      "answer": "Adjacent organs"
+    },
+    {
+      "key": "q07",
+      "question": "Appendiceal adenocarcinoma / LAMN: N1 — n / spread?",
+      "answer": "1–3 regional nodes or N1c deposits without positive nodes"
+    },
+    {
+      "key": "q08",
+      "question": "Appendiceal adenocarcinoma / LAMN: N2 — n / spread?",
+      "answer": "≥4 nodes"
+    },
+    {
+      "key": "q09",
+      "question": "Appendiceal adenocarcinoma / LAMN: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q10",
+      "question": "Appendiceal adenocarcinoma / LAMN: M1a — m / dissemination?",
+      "answer": "Intraperitoneal acellular mucin only"
+    },
+    {
+      "key": "q11",
+      "question": "Appendiceal adenocarcinoma / LAMN: M1b — m / dissemination?",
+      "answer": "Peritoneal metastasis containing tumor cells"
+    },
+    {
+      "key": "q12",
+      "question": "Appendiceal adenocarcinoma / LAMN: M1c — m / dissemination?",
+      "answer": "Nonperitoneal metastasis"
+    },
+    {
+      "key": "q13",
+      "question": "Appendiceal adenocarcinoma / LAMN: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q14",
+      "question": "Appendiceal adenocarcinoma / LAMN: 0–III — stage grouping?",
+      "answer": "Invasive M0 uses T/N plus histologic grade where applicable"
+    },
+    {
+      "key": "q15",
+      "question": "Appendiceal adenocarcinoma / LAMN: IVA — stage grouping?",
+      "answer": "M1a or low-grade M1b"
+    },
+    {
+      "key": "q16",
+      "question": "Appendiceal adenocarcinoma / LAMN: IVB — stage grouping?",
+      "answer": "Higher-grade M1b"
+    },
+    {
+      "key": "q17",
+      "question": "Appendiceal adenocarcinoma / LAMN: IVC — stage grouping?",
+      "answer": "M1c"
+    },
+    {
+      "key": "q18",
+      "question": "Appendiceal adenocarcinoma / LAMN: LAMN — stage grouping?",
+      "answer": "T1/T2 not used"
+    },
+    {
+      "key": "q19",
+      "question": "Appendiceal adenocarcinoma / LAMN: Confined LAMN intact negative margin — treatment?",
+      "answer": "Appendectomy"
+    },
+    {
+      "key": "q20",
+      "question": "Appendiceal adenocarcinoma / LAMN: Nonmetastatic invasive adenocarcinoma — treatment?",
+      "answer": "Usually right colectomy + nodes"
+    },
+    {
+      "key": "q21",
+      "question": "Appendiceal adenocarcinoma / LAMN: Peritoneal spread — treatment?",
+      "answer": "Specialist evaluation for cytoreduction ± HIPEC"
+    },
+    {
+      "key": "q22",
+      "question": "Appendiceal adenocarcinoma / LAMN: Systemic — treatment?",
+      "answer": "Selected high-grade/unresectable disease"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21806",
+    "https://pubmed.ncbi.nlm.nih.gov/40262165/"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "Tis",
+      "meaning": "In situ or LAMN confined by muscularis propria"
+    },
+    {
+      "cue": "T1",
+      "meaning": "Submucosa (invasive adenoca)"
+    },
+    {
+      "cue": "T2",
+      "meaning": "Muscularis propria (invasive adenoca)"
+    },
+    {
+      "cue": "T3",
+      "meaning": "Subserosa or mesoappendix incl qualifying mucin"
+    },
+    {
+      "cue": "T4a",
+      "meaning": "Serosal involvement incl mucin/epithelium"
+    },
+    {
+      "cue": "T4b",
+      "meaning": "Adjacent organs"
+    }
+  ],
+  "primaryImage": "solid-appendix-adeno-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Sarcoma and abdominal tumors",
+  "treatmentImage": "solid-appendix-adeno-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

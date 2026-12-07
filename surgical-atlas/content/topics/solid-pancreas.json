@@ -1,0 +1,139 @@
+{
+  "id": "solid-pancreas",
+  "title": "Pancreatic ductal adenocarcinoma",
+  "cat": "GI / HPB",
+  "cue": "2–4–Artery; N 3; Resectability first",
+  "body": "## 1. Staging system\nAJCC 8 exocrine pancreas\n## 2. T / defining features\n@T|Feature|Definition\nT1a/b/c|≤0.5 / >0.5 to <1 / 1–2 cm\nT2|>2–4 cm\nT3|>4 cm\nT4|Celiac axis, SMA or common hepatic artery involvement regardless of size\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|None\nN1|1–3 regional nodes\nN2|≥4 nodes\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant metastasis\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nIA|T1 N0\nIB|T2 N0\nIIA|T3 N0\nIIB|T1–3 N1\nIII|T4 or N2 M0\nIV|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-pancreas-treatment.svg\n@T|Situation|Definition\nResectable|Upfront surgery or selected neoadjuvant strategy; postoperative systemic chemotherapy when eligible\nBorderline|Neoadjuvant systemic therapy then reassess\nLocally advanced|Induction systemic therapy ± selected local therapy/conversion surgery\nMetastatic|Systemic therapy, symptom control\n@end\n## 7. ABSITE pitfalls\nWhipple for head/uncinate; distal pancreatectomy typically with splenectomy for body/tail cancer. Venous involvement does not by itself mean T4 or unresectable. Resectability uses vessel contact and reconstructability, not TNM alone. Modified FOLFIRINOX is a common adjuvant regimen for fit patients.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Pancreatic ductal adenocarcinoma: T1a/b/c — t / defining features?",
+      "answer": "≤0.5 / >0.5 to <1 / 1–2 cm"
+    },
+    {
+      "key": "q02",
+      "question": "Pancreatic ductal adenocarcinoma: T2 — t / defining features?",
+      "answer": ">2–4 cm"
+    },
+    {
+      "key": "q03",
+      "question": "Pancreatic ductal adenocarcinoma: T3 — t / defining features?",
+      "answer": ">4 cm"
+    },
+    {
+      "key": "q04",
+      "question": "Pancreatic ductal adenocarcinoma: T4 — t / defining features?",
+      "answer": "Celiac axis, SMA or common hepatic artery involvement regardless of size"
+    },
+    {
+      "key": "q05",
+      "question": "Pancreatic ductal adenocarcinoma: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q06",
+      "question": "Pancreatic ductal adenocarcinoma: N1 — n / spread?",
+      "answer": "1–3 regional nodes"
+    },
+    {
+      "key": "q07",
+      "question": "Pancreatic ductal adenocarcinoma: N2 — n / spread?",
+      "answer": "≥4 nodes"
+    },
+    {
+      "key": "q08",
+      "question": "Pancreatic ductal adenocarcinoma: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q09",
+      "question": "Pancreatic ductal adenocarcinoma: M1 — m / dissemination?",
+      "answer": "Distant metastasis"
+    },
+    {
+      "key": "q10",
+      "question": "Pancreatic ductal adenocarcinoma: IA — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q11",
+      "question": "Pancreatic ductal adenocarcinoma: IB — stage grouping?",
+      "answer": "T2 N0"
+    },
+    {
+      "key": "q12",
+      "question": "Pancreatic ductal adenocarcinoma: IIA — stage grouping?",
+      "answer": "T3 N0"
+    },
+    {
+      "key": "q13",
+      "question": "Pancreatic ductal adenocarcinoma: IIB — stage grouping?",
+      "answer": "T1–3 N1"
+    },
+    {
+      "key": "q14",
+      "question": "Pancreatic ductal adenocarcinoma: III — stage grouping?",
+      "answer": "T4 or N2 M0"
+    },
+    {
+      "key": "q15",
+      "question": "Pancreatic ductal adenocarcinoma: IV — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q16",
+      "question": "Pancreatic ductal adenocarcinoma: Resectable — treatment?",
+      "answer": "Upfront surgery or selected neoadjuvant strategy; postoperative systemic chemotherapy when eligible"
+    },
+    {
+      "key": "q17",
+      "question": "Pancreatic ductal adenocarcinoma: Borderline — treatment?",
+      "answer": "Neoadjuvant systemic therapy then reassess"
+    },
+    {
+      "key": "q18",
+      "question": "Pancreatic ductal adenocarcinoma: Locally advanced — treatment?",
+      "answer": "Induction systemic therapy ± selected local therapy/conversion surgery"
+    },
+    {
+      "key": "q19",
+      "question": "Pancreatic ductal adenocarcinoma: Metastatic — treatment?",
+      "answer": "Systemic therapy, symptom control"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/pancreatic/hp/pancreatic-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1a/b/c",
+      "meaning": "≤0.5 / >0.5 to <1 / 1–2 cm"
+    },
+    {
+      "cue": "T2",
+      "meaning": ">2–4 cm"
+    },
+    {
+      "cue": "T3",
+      "meaning": ">4 cm"
+    },
+    {
+      "cue": "T4",
+      "meaning": "Celiac axis, SMA or common hepatic artery involvement regardless of size"
+    }
+  ],
+  "primaryImage": "solid-pancreas-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Hepatobiliary",
+  "treatmentImage": "solid-pancreas-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

@@ -1,0 +1,140 @@
+{
+  "id": "solid-ovary",
+  "title": "Epithelial ovarian / tubal / primary peritoneal",
+  "cat": "Oncology",
+  "cue": "Ovary → Pelvis → Peritoneum → Parenchyma",
+  "body": "## 1. Staging system\nFIGO 2014 / AJCC 8\n## 2. T / defining features\n@T|Feature|Definition\nT1/FIGO I|Ovary/tube confined; IA one, IB both, IC spill/surface/positive washings\nT2/II|Pelvic extension\nT3/III|Extrapelvic peritoneal spread (micro, ≤2 cm, >2 cm)\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN1|Retroperitoneal nodes; isolated nodes = IIIA1(i) ≤10 mm, (ii) >10 mm\nN0|None\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM1a|Positive pleural fluid cytology\nM1b|Parenchymal or other extra-abdominal distant disease\nM0|None\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|Ovary/tube\nII|Pelvis\nIIIA1|Nodes only\nIIIA2|Microscopic extrapelvic peritoneum\nIIIB|Visible implants ≤2 cm\nIIIC|>2 cm incl liver/spleen capsule\nIVA|Positive pleural cytology\nIVB|Distant organ parenchyma/extra-abdominal nodes\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-ovary-treatment.svg\n@T|Situation|Definition\nEarly|Comprehensive surgical staging; selected fertility preservation; risk-adapted platinum chemo\nAdvanced resectable|Primary cytoreduction aiming no gross residual + carboplatin/paclitaxel\nPoor initial resectability/fitness|Neoadjuvant platinum/taxane then interval cytoreduction\nMaintenance|BRCA/HRD and response guide options\n@end\n## 7. ABSITE pitfalls\nLiver/spleen capsule implants = III; parenchymal metastases = IVB. IC1 surgical spill, IC2 preoperative rupture/surface tumor, IC3 malignant washings. Avoid rupture of suspected confined malignancy.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: T1/FIGO I — t / defining features?",
+      "answer": "Ovary/tube confined; IA one, IB both, IC spill/surface/positive washings"
+    },
+    {
+      "key": "q02",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: T2/II — t / defining features?",
+      "answer": "Pelvic extension"
+    },
+    {
+      "key": "q03",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: T3/III — t / defining features?",
+      "answer": "Extrapelvic peritoneal spread (micro, ≤2 cm, >2 cm)"
+    },
+    {
+      "key": "q04",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: N1 — n / spread?",
+      "answer": "Retroperitoneal nodes; isolated nodes = IIIA1(i) ≤10 mm, (ii) >10 mm"
+    },
+    {
+      "key": "q05",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q06",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: M1a — m / dissemination?",
+      "answer": "Positive pleural fluid cytology"
+    },
+    {
+      "key": "q07",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: M1b — m / dissemination?",
+      "answer": "Parenchymal or other extra-abdominal distant disease"
+    },
+    {
+      "key": "q08",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q09",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: I — stage grouping?",
+      "answer": "Ovary/tube"
+    },
+    {
+      "key": "q10",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: II — stage grouping?",
+      "answer": "Pelvis"
+    },
+    {
+      "key": "q11",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: IIIA1 — stage grouping?",
+      "answer": "Nodes only"
+    },
+    {
+      "key": "q12",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: IIIA2 — stage grouping?",
+      "answer": "Microscopic extrapelvic peritoneum"
+    },
+    {
+      "key": "q13",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: IIIB — stage grouping?",
+      "answer": "Visible implants ≤2 cm"
+    },
+    {
+      "key": "q14",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: IIIC — stage grouping?",
+      "answer": ">2 cm incl liver/spleen capsule"
+    },
+    {
+      "key": "q15",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: IVA — stage grouping?",
+      "answer": "Positive pleural cytology"
+    },
+    {
+      "key": "q16",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: IVB — stage grouping?",
+      "answer": "Distant organ parenchyma/extra-abdominal nodes"
+    },
+    {
+      "key": "q17",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: Early — treatment?",
+      "answer": "Comprehensive surgical staging; selected fertility preservation; risk-adapted platinum chemo"
+    },
+    {
+      "key": "q18",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: Advanced resectable — treatment?",
+      "answer": "Primary cytoreduction aiming no gross residual + carboplatin/paclitaxel"
+    },
+    {
+      "key": "q19",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: Poor initial resectability/fitness — treatment?",
+      "answer": "Neoadjuvant platinum/taxane then interval cytoreduction"
+    },
+    {
+      "key": "q20",
+      "question": "Epithelial ovarian / tubal / primary peritoneal: Maintenance — treatment?",
+      "answer": "BRCA/HRD and response guide options"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/ovarian/hp/ovarian-epithelial-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1/FIGO I",
+      "meaning": "Ovary/tube confined; IA one, IB both, IC spill/surface/positive washings"
+    },
+    {
+      "cue": "T2/II",
+      "meaning": "Pelvic extension"
+    },
+    {
+      "cue": "T3/III",
+      "meaning": "Extrapelvic peritoneal spread (micro, ≤2 cm, >2 cm)"
+    }
+  ],
+  "primaryImage": "solid-ovary-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Gynecologic",
+  "treatmentImage": "solid-ovary-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

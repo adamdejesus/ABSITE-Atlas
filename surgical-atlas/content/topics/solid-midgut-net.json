@@ -1,0 +1,140 @@
+{
+  "id": "solid-midgut-net",
+  "title": "Jejunal/ileal NET and mesenteric mass",
+  "cat": "Oncology",
+  "cue": "M2 or >1; Mesentery 2 / 12",
+  "body": "## 1. Staging system\nAJCC version 9 (2024), parent groups\n## 2. T / defining features\n@T|Feature|Definition\nT1|Lamina propria/submucosa and ≤1 cm\nT2|Muscularis propria or >1 cm\nT3|Subserosa without serosal penetration\nT4|Serosa or other organs/adjacent structures\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|None\nN1|Regional metastases not meeting N2\nN2|Mesenteric masses >2 cm and/or ≥12 nodal deposits, often involving mesenteric vessels\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1a|Liver only\nM1b|Extrahepatic only\nM1c|Both\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|T1 N0\nII|T2–3 N0\nIII|T4 N0 or N1/2 M0\nIV|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-midgut-net-treatment.svg\n@T|Situation|Definition\nLocalized|Segmental bowel resection with mesenteric nodal basin when safely feasible\nRoot involvement|Specialist review of SMA/SMV and preservation of bowel perfusion\nMetastatic|Somatostatin analogs, PRRT and other systemic/liver-directed treatments as appropriate\nObstruction/ischemia|Consider surgery even in selected metastatic patients\n@end\n## 7. ABSITE pitfalls\nMesenteric desmoplasia can cause ischemia/obstruction; palpate entire small bowel for multifocal primaries. N2 mesenteric mass is not automatically M1. No universal primary mesenteric TNM.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Jejunal/ileal NET and mesenteric mass: T1 — t / defining features?",
+      "answer": "Lamina propria/submucosa and ≤1 cm"
+    },
+    {
+      "key": "q02",
+      "question": "Jejunal/ileal NET and mesenteric mass: T2 — t / defining features?",
+      "answer": "Muscularis propria or >1 cm"
+    },
+    {
+      "key": "q03",
+      "question": "Jejunal/ileal NET and mesenteric mass: T3 — t / defining features?",
+      "answer": "Subserosa without serosal penetration"
+    },
+    {
+      "key": "q04",
+      "question": "Jejunal/ileal NET and mesenteric mass: T4 — t / defining features?",
+      "answer": "Serosa or other organs/adjacent structures"
+    },
+    {
+      "key": "q05",
+      "question": "Jejunal/ileal NET and mesenteric mass: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q06",
+      "question": "Jejunal/ileal NET and mesenteric mass: N1 — n / spread?",
+      "answer": "Regional metastases not meeting N2"
+    },
+    {
+      "key": "q07",
+      "question": "Jejunal/ileal NET and mesenteric mass: N2 — n / spread?",
+      "answer": "Mesenteric masses >2 cm and/or ≥12 nodal deposits, often involving mesenteric vessels"
+    },
+    {
+      "key": "q08",
+      "question": "Jejunal/ileal NET and mesenteric mass: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q09",
+      "question": "Jejunal/ileal NET and mesenteric mass: M1a — m / dissemination?",
+      "answer": "Liver only"
+    },
+    {
+      "key": "q10",
+      "question": "Jejunal/ileal NET and mesenteric mass: M1b — m / dissemination?",
+      "answer": "Extrahepatic only"
+    },
+    {
+      "key": "q11",
+      "question": "Jejunal/ileal NET and mesenteric mass: M1c — m / dissemination?",
+      "answer": "Both"
+    },
+    {
+      "key": "q12",
+      "question": "Jejunal/ileal NET and mesenteric mass: I — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q13",
+      "question": "Jejunal/ileal NET and mesenteric mass: II — stage grouping?",
+      "answer": "T2–3 N0"
+    },
+    {
+      "key": "q14",
+      "question": "Jejunal/ileal NET and mesenteric mass: III — stage grouping?",
+      "answer": "T4 N0 or N1/2 M0"
+    },
+    {
+      "key": "q15",
+      "question": "Jejunal/ileal NET and mesenteric mass: IV — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q16",
+      "question": "Jejunal/ileal NET and mesenteric mass: Localized — treatment?",
+      "answer": "Segmental bowel resection with mesenteric nodal basin when safely feasible"
+    },
+    {
+      "key": "q17",
+      "question": "Jejunal/ileal NET and mesenteric mass: Root involvement — treatment?",
+      "answer": "Specialist review of SMA/SMV and preservation of bowel perfusion"
+    },
+    {
+      "key": "q18",
+      "question": "Jejunal/ileal NET and mesenteric mass: Metastatic — treatment?",
+      "answer": "Somatostatin analogs, PRRT and other systemic/liver-directed treatments as appropriate"
+    },
+    {
+      "key": "q19",
+      "question": "Jejunal/ileal NET and mesenteric mass: Obstruction/ischemia — treatment?",
+      "answer": "Consider surgery even in selected metastatic patients"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/gi-neuroendocrine-tumors/hp/gi-neuroendocrine-treatment-pdq",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11938941/"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "Lamina propria/submucosa and ≤1 cm"
+    },
+    {
+      "cue": "T2",
+      "meaning": "Muscularis propria or >1 cm"
+    },
+    {
+      "cue": "T3",
+      "meaning": "Subserosa without serosal penetration"
+    },
+    {
+      "cue": "T4",
+      "meaning": "Serosa or other organs/adjacent structures"
+    }
+  ],
+  "primaryImage": "solid-midgut-net-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Sarcoma and abdominal tumors",
+  "treatmentImage": "solid-midgut-net-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

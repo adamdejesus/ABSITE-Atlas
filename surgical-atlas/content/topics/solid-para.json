@@ -1,0 +1,110 @@
+{
+  "id": "solid-para",
+  "title": "Parathyroid carcinoma",
+  "cat": "Endocrine",
+  "cue": "Soft → Thyroid → Neighbors → Vessel/spine",
+  "body": "## 1. Staging system\nAJCC 8 TNM; no validated prognostic groups\n## 2. T / defining features\n@T|Feature|Definition\nT1|Localized with limited soft tissue extension\nT2|Direct thyroid invasion\nT3|RLN, esophagus, trachea, skeletal muscle, adjacent nodes or thymus\nT4|Major vessel or spine\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|None\nN1a|Levels VI/VII\nN1b|Levels I–V or retropharyngeal\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant metastasis\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nNo I–IV grouping|Record TNM; clinically localized / locally invasive / recurrent / metastatic\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-para-treatment.svg\n@T|Situation|Definition\nSuspected primary|En bloc removal without capsular violation, including involved ipsilateral thyroid/tissues\nRecurrent|Resect if feasible\nUnresectable|Control calcium (cinacalcet, antiresorptives as indicated), individualized local/systemic options\n@end\n## 7. ABSITE pitfalls\nMarked hypercalcemia/PTH elevation, firm adherent mass and CDC73 association. Avoid FNA of suspected parathyroid carcinoma. Do not confuse direct nodal invasion (T3) with nodal metastasis.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Parathyroid carcinoma: T1 — t / defining features?",
+      "answer": "Localized with limited soft tissue extension"
+    },
+    {
+      "key": "q02",
+      "question": "Parathyroid carcinoma: T2 — t / defining features?",
+      "answer": "Direct thyroid invasion"
+    },
+    {
+      "key": "q03",
+      "question": "Parathyroid carcinoma: T3 — t / defining features?",
+      "answer": "RLN, esophagus, trachea, skeletal muscle, adjacent nodes or thymus"
+    },
+    {
+      "key": "q04",
+      "question": "Parathyroid carcinoma: T4 — t / defining features?",
+      "answer": "Major vessel or spine"
+    },
+    {
+      "key": "q05",
+      "question": "Parathyroid carcinoma: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q06",
+      "question": "Parathyroid carcinoma: N1a — n / spread?",
+      "answer": "Levels VI/VII"
+    },
+    {
+      "key": "q07",
+      "question": "Parathyroid carcinoma: N1b — n / spread?",
+      "answer": "Levels I–V or retropharyngeal"
+    },
+    {
+      "key": "q08",
+      "question": "Parathyroid carcinoma: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q09",
+      "question": "Parathyroid carcinoma: M1 — m / dissemination?",
+      "answer": "Distant metastasis"
+    },
+    {
+      "key": "q10",
+      "question": "Parathyroid carcinoma: No I–IV grouping — stage grouping?",
+      "answer": "Record TNM; clinically localized / locally invasive / recurrent / metastatic"
+    },
+    {
+      "key": "q11",
+      "question": "Parathyroid carcinoma: Suspected primary — treatment?",
+      "answer": "En bloc removal without capsular violation, including involved ipsilateral thyroid/tissues"
+    },
+    {
+      "key": "q12",
+      "question": "Parathyroid carcinoma: Recurrent — treatment?",
+      "answer": "Resect if feasible"
+    },
+    {
+      "key": "q13",
+      "question": "Parathyroid carcinoma: Unresectable — treatment?",
+      "answer": "Control calcium (cinacalcet, antiresorptives as indicated), individualized local/systemic options"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://academic.oup.com/view-large/432432039",
+    "https://www.cancer.gov/types/parathyroid/hp/parathyroid-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "Localized with limited soft tissue extension"
+    },
+    {
+      "cue": "T2",
+      "meaning": "Direct thyroid invasion"
+    },
+    {
+      "cue": "T3",
+      "meaning": "RLN, esophagus, trachea, skeletal muscle, adjacent nodes or thymus"
+    },
+    {
+      "cue": "T4",
+      "meaning": "Major vessel or spine"
+    }
+  ],
+  "primaryImage": "solid-para-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Endocrine",
+  "treatmentImage": "solid-para-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

@@ -1,0 +1,138 @@
+{
+  "id": "solid-icc",
+  "title": "Intrahepatic cholangiocarcinoma",
+  "cat": "GI / HPB",
+  "cue": "5 then V/M then P then E",
+  "body": "## 1. Staging system\nAJCC 8\n## 2. T / defining features\n@T|Feature|Definition\nT1a|Single ≤5 cm without vascular invasion\nT1b|Single >5 cm without vascular invasion\nT2|Single with vascular invasion or multiple tumors\nT3|Perforates visceral peritoneum\nT4|Direct extrahepatic structure invasion\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|No regional nodes\nN1|Regional nodes\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|No distant spread\nM1|Distant spread\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nIA|T1a N0\nIB|T1b N0\nII|T2 N0\nIIIA|T3 N0\nIIIB|T4 N0 or any T N1\nIV|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-icc-treatment.svg\n@T|Situation|Definition\nResectable|Hepatectomy with negative margins and regional nodes\nAfter resection|Consider adjuvant capecitabine\nUnresectable/metastatic|Gemcitabine/cisplatin + immunotherapy when eligible; profile actionable alterations\n@end\n## 7. ABSITE pitfalls\nDo not use HCC transplant criteria for iCCA. Perihilar and distal cholangiocarcinoma have different staging. FGFR2 fusions and IDH1 variants may guide therapy. Target ≥6 examined nodes for iCCA staging.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Intrahepatic cholangiocarcinoma: T1a — t / defining features?",
+      "answer": "Single ≤5 cm without vascular invasion"
+    },
+    {
+      "key": "q02",
+      "question": "Intrahepatic cholangiocarcinoma: T1b — t / defining features?",
+      "answer": "Single >5 cm without vascular invasion"
+    },
+    {
+      "key": "q03",
+      "question": "Intrahepatic cholangiocarcinoma: T2 — t / defining features?",
+      "answer": "Single with vascular invasion or multiple tumors"
+    },
+    {
+      "key": "q04",
+      "question": "Intrahepatic cholangiocarcinoma: T3 — t / defining features?",
+      "answer": "Perforates visceral peritoneum"
+    },
+    {
+      "key": "q05",
+      "question": "Intrahepatic cholangiocarcinoma: T4 — t / defining features?",
+      "answer": "Direct extrahepatic structure invasion"
+    },
+    {
+      "key": "q06",
+      "question": "Intrahepatic cholangiocarcinoma: N0 — n / spread?",
+      "answer": "No regional nodes"
+    },
+    {
+      "key": "q07",
+      "question": "Intrahepatic cholangiocarcinoma: N1 — n / spread?",
+      "answer": "Regional nodes"
+    },
+    {
+      "key": "q08",
+      "question": "Intrahepatic cholangiocarcinoma: M0 — m / dissemination?",
+      "answer": "No distant spread"
+    },
+    {
+      "key": "q09",
+      "question": "Intrahepatic cholangiocarcinoma: M1 — m / dissemination?",
+      "answer": "Distant spread"
+    },
+    {
+      "key": "q10",
+      "question": "Intrahepatic cholangiocarcinoma: IA — stage grouping?",
+      "answer": "T1a N0"
+    },
+    {
+      "key": "q11",
+      "question": "Intrahepatic cholangiocarcinoma: IB — stage grouping?",
+      "answer": "T1b N0"
+    },
+    {
+      "key": "q12",
+      "question": "Intrahepatic cholangiocarcinoma: II — stage grouping?",
+      "answer": "T2 N0"
+    },
+    {
+      "key": "q13",
+      "question": "Intrahepatic cholangiocarcinoma: IIIA — stage grouping?",
+      "answer": "T3 N0"
+    },
+    {
+      "key": "q14",
+      "question": "Intrahepatic cholangiocarcinoma: IIIB — stage grouping?",
+      "answer": "T4 N0 or any T N1"
+    },
+    {
+      "key": "q15",
+      "question": "Intrahepatic cholangiocarcinoma: IV — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q16",
+      "question": "Intrahepatic cholangiocarcinoma: Resectable — treatment?",
+      "answer": "Hepatectomy with negative margins and regional nodes"
+    },
+    {
+      "key": "q17",
+      "question": "Intrahepatic cholangiocarcinoma: After resection — treatment?",
+      "answer": "Consider adjuvant capecitabine"
+    },
+    {
+      "key": "q18",
+      "question": "Intrahepatic cholangiocarcinoma: Unresectable/metastatic — treatment?",
+      "answer": "Gemcitabine/cisplatin + immunotherapy when eligible; profile actionable alterations"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/liver/hp/bile-duct-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1a",
+      "meaning": "Single ≤5 cm without vascular invasion"
+    },
+    {
+      "cue": "T1b",
+      "meaning": "Single >5 cm without vascular invasion"
+    },
+    {
+      "cue": "T2",
+      "meaning": "Single with vascular invasion or multiple tumors"
+    },
+    {
+      "cue": "T3",
+      "meaning": "Perforates visceral peritoneum"
+    },
+    {
+      "cue": "T4",
+      "meaning": "Direct extrahepatic structure invasion"
+    }
+  ],
+  "primaryImage": "solid-icc-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Hepatobiliary",
+  "treatmentImage": "solid-icc-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

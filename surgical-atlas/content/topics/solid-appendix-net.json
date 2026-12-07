@@ -1,0 +1,126 @@
+{
+  "id": "solid-appendix-net",
+  "title": "Appendiceal well-differentiated NET",
+  "cat": "Oncology",
+  "cue": "Stage ruler 2–4; operation ruler 1–2",
+  "body": "## 1. Staging system\nAJCC version 9 / ASCRS 2025\n## 2. T / defining features\n@T|Feature|Definition\nT1|≤2 cm\nT2|>2–4 cm\nT3|>4 cm or subserosal/mesoappendiceal invasion\nT4|Peritoneal perforation or direct adjacent organ invasion\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|None\nN1|Regional metastasis\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant disease (site-specific subcategories in formal protocol)\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|T1 N0\nII|T2/3 N0 (v9 also T2 NX M0)\nIII|T4 N0 or N1 M0\nIV|M1 (parent groups; verify NX details in v9 protocol)\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-appendix-net-treatment.svg\n@T|Situation|Definition\n<1 cm|Appendectomy usually sufficient\n1–2 cm|Individualize based on margin, base, grade, LVI and mesoappendix involvement\n>2 cm|Generally discuss right hemicolectomy\nMetastatic|NET specialist management\n@end\n## 7. ABSITE pitfalls\nT threshold 2/4 is not the same as operative 1/2; evidence for completion colectomy in 1–2 cm is limited. Do not confuse ENETS with AJCC or goblet cell with NET.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Appendiceal well-differentiated NET: T1 — t / defining features?",
+      "answer": "≤2 cm"
+    },
+    {
+      "key": "q02",
+      "question": "Appendiceal well-differentiated NET: T2 — t / defining features?",
+      "answer": ">2–4 cm"
+    },
+    {
+      "key": "q03",
+      "question": "Appendiceal well-differentiated NET: T3 — t / defining features?",
+      "answer": ">4 cm or subserosal/mesoappendiceal invasion"
+    },
+    {
+      "key": "q04",
+      "question": "Appendiceal well-differentiated NET: T4 — t / defining features?",
+      "answer": "Peritoneal perforation or direct adjacent organ invasion"
+    },
+    {
+      "key": "q05",
+      "question": "Appendiceal well-differentiated NET: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q06",
+      "question": "Appendiceal well-differentiated NET: N1 — n / spread?",
+      "answer": "Regional metastasis"
+    },
+    {
+      "key": "q07",
+      "question": "Appendiceal well-differentiated NET: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q08",
+      "question": "Appendiceal well-differentiated NET: M1 — m / dissemination?",
+      "answer": "Distant disease (site-specific subcategories in formal protocol)"
+    },
+    {
+      "key": "q09",
+      "question": "Appendiceal well-differentiated NET: I — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q10",
+      "question": "Appendiceal well-differentiated NET: II — stage grouping?",
+      "answer": "T2/3 N0 (v9 also T2 NX M0)"
+    },
+    {
+      "key": "q11",
+      "question": "Appendiceal well-differentiated NET: III — stage grouping?",
+      "answer": "T4 N0 or N1 M0"
+    },
+    {
+      "key": "q12",
+      "question": "Appendiceal well-differentiated NET: IV — stage grouping?",
+      "answer": "M1 (parent groups; verify NX details in v9 protocol)"
+    },
+    {
+      "key": "q13",
+      "question": "Appendiceal well-differentiated NET: <1 cm — treatment?",
+      "answer": "Appendectomy usually sufficient"
+    },
+    {
+      "key": "q14",
+      "question": "Appendiceal well-differentiated NET: 1–2 cm — treatment?",
+      "answer": "Individualize based on margin, base, grade, LVI and mesoappendix involvement"
+    },
+    {
+      "key": "q15",
+      "question": "Appendiceal well-differentiated NET: >2 cm — treatment?",
+      "answer": "Generally discuss right hemicolectomy"
+    },
+    {
+      "key": "q16",
+      "question": "Appendiceal well-differentiated NET: Metastatic — treatment?",
+      "answer": "NET specialist management"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://acsjournals.onlinelibrary.wiley.com/doi/10.3322/caac.21840",
+    "https://www.cancer.gov/types/gi-neuroendocrine-tumors/hp/gi-neuroendocrine-treatment-pdq",
+    "https://pubmed.ncbi.nlm.nih.gov/40262165/"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "≤2 cm"
+    },
+    {
+      "cue": "T2",
+      "meaning": ">2–4 cm"
+    },
+    {
+      "cue": "T3",
+      "meaning": ">4 cm or subserosal/mesoappendiceal invasion"
+    },
+    {
+      "cue": "T4",
+      "meaning": "Peritoneal perforation or direct adjacent organ invasion"
+    }
+  ],
+  "primaryImage": "solid-appendix-net-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Sarcoma and abdominal tumors",
+  "treatmentImage": "solid-appendix-net-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

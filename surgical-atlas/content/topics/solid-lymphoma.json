@@ -1,0 +1,120 @@
+{
+  "id": "solid-lymphoma",
+  "title": "Lymphoma master — Hodgkin and non-Hodgkin",
+  "cat": "Hematology",
+  "cue": "1 One; 2 Same Side; 3 Both Sides; 4 Diffuse",
+  "body": "## 1. Staging system\nLugano (Ann Arbor derived), not TNM\n## 2. T / defining features\n@T|Feature|Definition\nI|One nodal region or single extranodal site (IE)\nII|≥2 nodal regions same side of diaphragm ± contiguous E\nIII|Nodal regions both sides of diaphragm, may include spleen\nIV|Diffuse/noncontiguous extranodal involvement e.g. marrow/liver\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN|No separate TNM N\nSpleen|Considered lymphoid tissue in Lugano\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM|No TNM M; IV does not necessarily mean incurable\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nA/B|Hodgkin suffix: B fever >38°C, drenching night sweats, >10% unintentional weight loss in 6 months\nBulk|Histology-specific adverse feature\nPET|Deauville response scale 1–5\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-lymphoma-treatment.svg\n@T|Situation|Definition\nDiagnosis|Excisional node biopsy when feasible\nHodgkin|Stage/risk/PET-adapted systemic therapy ± involved-site RT\nAggressive B-cell|Curative intent immunochemotherapy (e.g. R-CHOP or pola-R-CHP in eligible DLBCL)\nIndolent|Observation if asymptomatic or histology-directed therapy\nSurgery|Biopsy/complications, not routine radical lymphadenectomy\n@end\n## 7. ABSITE pitfalls\nStage IV lymphoma may be curable. PET response differs from anatomical stage. R-CHOP = rituximab, cyclophosphamide, doxorubicin, vincristine, prednisone; ABVD = doxorubicin, bleomycin, vinblastine, dacarbazine (classic Hodgkin regimen; contemporary alternatives exist).\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Lymphoma master — Hodgkin and non-Hodgkin: I — t / defining features?",
+      "answer": "One nodal region or single extranodal site (IE)"
+    },
+    {
+      "key": "q02",
+      "question": "Lymphoma master — Hodgkin and non-Hodgkin: II — t / defining features?",
+      "answer": "≥2 nodal regions same side of diaphragm ± contiguous E"
+    },
+    {
+      "key": "q03",
+      "question": "Lymphoma master — Hodgkin and non-Hodgkin: III — t / defining features?",
+      "answer": "Nodal regions both sides of diaphragm, may include spleen"
+    },
+    {
+      "key": "q04",
+      "question": "Lymphoma master — Hodgkin and non-Hodgkin: IV — t / defining features?",
+      "answer": "Diffuse/noncontiguous extranodal involvement e.g. marrow/liver"
+    },
+    {
+      "key": "q05",
+      "question": "Lymphoma master — Hodgkin and non-Hodgkin: N — n / spread?",
+      "answer": "No separate TNM N"
+    },
+    {
+      "key": "q06",
+      "question": "Lymphoma master — Hodgkin and non-Hodgkin: Spleen — n / spread?",
+      "answer": "Considered lymphoid tissue in Lugano"
+    },
+    {
+      "key": "q07",
+      "question": "Lymphoma master — Hodgkin and non-Hodgkin: M — m / dissemination?",
+      "answer": "No TNM M; IV does not necessarily mean incurable"
+    },
+    {
+      "key": "q08",
+      "question": "Lymphoma master — Hodgkin and non-Hodgkin: A/B — stage grouping?",
+      "answer": "Hodgkin suffix: B fever >38°C, drenching night sweats, >10% unintentional weight loss in 6 months"
+    },
+    {
+      "key": "q09",
+      "question": "Lymphoma master — Hodgkin and non-Hodgkin: Bulk — stage grouping?",
+      "answer": "Histology-specific adverse feature"
+    },
+    {
+      "key": "q10",
+      "question": "Lymphoma master — Hodgkin and non-Hodgkin: PET — stage grouping?",
+      "answer": "Deauville response scale 1–5"
+    },
+    {
+      "key": "q11",
+      "question": "Lymphoma master — Hodgkin and non-Hodgkin: Diagnosis — treatment?",
+      "answer": "Excisional node biopsy when feasible"
+    },
+    {
+      "key": "q12",
+      "question": "Lymphoma master — Hodgkin and non-Hodgkin: Hodgkin — treatment?",
+      "answer": "Stage/risk/PET-adapted systemic therapy ± involved-site RT"
+    },
+    {
+      "key": "q13",
+      "question": "Lymphoma master — Hodgkin and non-Hodgkin: Aggressive B-cell — treatment?",
+      "answer": "Curative intent immunochemotherapy (e.g. R-CHOP or pola-R-CHP in eligible DLBCL)"
+    },
+    {
+      "key": "q14",
+      "question": "Lymphoma master — Hodgkin and non-Hodgkin: Indolent — treatment?",
+      "answer": "Observation if asymptomatic or histology-directed therapy"
+    },
+    {
+      "key": "q15",
+      "question": "Lymphoma master — Hodgkin and non-Hodgkin: Surgery — treatment?",
+      "answer": "Biopsy/complications, not routine radical lymphadenectomy"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq",
+    "https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "I",
+      "meaning": "One nodal region or single extranodal site (IE)"
+    },
+    {
+      "cue": "II",
+      "meaning": "≥2 nodal regions same side of diaphragm ± contiguous E"
+    },
+    {
+      "cue": "III",
+      "meaning": "Nodal regions both sides of diaphragm, may include spleen"
+    },
+    {
+      "cue": "IV",
+      "meaning": "Diffuse/noncontiguous extranodal involvement e.g. marrow/liver"
+    }
+  ],
+  "primaryImage": "solid-lymphoma-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Hematologic and splenic",
+  "treatmentImage": "solid-lymphoma-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

@@ -1,0 +1,85 @@
+{
+  "id": "solid-desmoid",
+  "title": "Desmoid-type fibromatosis / mesenteric desmoid",
+  "cat": "Oncology",
+  "cue": "WATCH before WIDE",
+  "body": "## 1. Staging system\nNo malignant TNM\n## 2. T / defining features\n@T|Feature|Definition\nLocal|Infiltrative fibroblastic tumor\nSite|Abdominal wall, intra-abdominal/mesenteric or extra-abdominal\nRisk|Growth, symptoms, anatomy and morbidity\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN|No metastatic nodal staging\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM|Does not metastasize\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nNo I–IV|Locally aggressive behavior; use imaging trajectory and symptoms\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-desmoid-treatment.svg\n@T|Situation|Definition\nInitial|Active surveillance for most stable/asymptomatic tumors\nProgressive/symptomatic|Multidisciplinary systemic therapy (e.g. nirogacestat when appropriate) or selected local therapy\nComplication|Intervene for obstruction/ischemia/perforation or organ-threatening growth\n@end\n## 7. ABSITE pitfalls\nFAP/APC association, sporadic CTNNB1. Mesenteric masses also include lymphoma, NET nodal deposits, GIST and sarcoma; diagnose histology before selecting a staging system. Surgery can cause major mesenteric morbidity.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Desmoid-type fibromatosis / mesenteric desmoid: Local — t / defining features?",
+      "answer": "Infiltrative fibroblastic tumor"
+    },
+    {
+      "key": "q02",
+      "question": "Desmoid-type fibromatosis / mesenteric desmoid: Site — t / defining features?",
+      "answer": "Abdominal wall, intra-abdominal/mesenteric or extra-abdominal"
+    },
+    {
+      "key": "q03",
+      "question": "Desmoid-type fibromatosis / mesenteric desmoid: Risk — t / defining features?",
+      "answer": "Growth, symptoms, anatomy and morbidity"
+    },
+    {
+      "key": "q04",
+      "question": "Desmoid-type fibromatosis / mesenteric desmoid: N — n / spread?",
+      "answer": "No metastatic nodal staging"
+    },
+    {
+      "key": "q05",
+      "question": "Desmoid-type fibromatosis / mesenteric desmoid: M — m / dissemination?",
+      "answer": "Does not metastasize"
+    },
+    {
+      "key": "q06",
+      "question": "Desmoid-type fibromatosis / mesenteric desmoid: No I–IV — stage grouping?",
+      "answer": "Locally aggressive behavior; use imaging trajectory and symptoms"
+    },
+    {
+      "key": "q07",
+      "question": "Desmoid-type fibromatosis / mesenteric desmoid: Initial — treatment?",
+      "answer": "Active surveillance for most stable/asymptomatic tumors"
+    },
+    {
+      "key": "q08",
+      "question": "Desmoid-type fibromatosis / mesenteric desmoid: Progressive/symptomatic — treatment?",
+      "answer": "Multidisciplinary systemic therapy (e.g. nirogacestat when appropriate) or selected local therapy"
+    },
+    {
+      "key": "q09",
+      "question": "Desmoid-type fibromatosis / mesenteric desmoid: Complication — treatment?",
+      "answer": "Intervene for obstruction/ischemia/perforation or organ-threatening growth"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://dtrf.org/about-desmoid-tumors/treatment-monitoring/"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "Local",
+      "meaning": "Infiltrative fibroblastic tumor"
+    },
+    {
+      "cue": "Site",
+      "meaning": "Abdominal wall, intra-abdominal/mesenteric or extra-abdominal"
+    },
+    {
+      "cue": "Risk",
+      "meaning": "Growth, symptoms, anatomy and morbidity"
+    }
+  ],
+  "primaryImage": "solid-desmoid-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Sarcoma and abdominal tumors",
+  "treatmentImage": "solid-desmoid-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

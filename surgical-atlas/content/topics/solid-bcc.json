@@ -1,0 +1,81 @@
+{
+  "id": "solid-bcc",
+  "title": "Basal cell carcinoma",
+  "cat": "Oncology",
+  "cue": "Border + Bad site + Behavior",
+  "body": "## 1. Staging system\nRisk-based; AJCC site-specific when needed\n## 2. T / defining features\n@T|Feature|Definition\nLow risk|Well-defined primary, low-risk location/histology\nHigh risk|Aggressive histology, recurrent, ill-defined, critical site, perineural invasion or large lesion\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN|Rare nodal spread; use applicable site-specific schema if advanced\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM|Rare distant spread; not routine staging\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nNo routine universal TNM|For head/neck advanced BCC consult current site-specific cutaneous carcinoma schema\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-bcc-treatment.svg\n@T|Situation|Definition\nLow risk|Standard excision or selected superficial therapies\nHigh risk/critical site|Mohs or other complete margin assessment\nLocally advanced|RT or hedgehog inhibitor when appropriate\nProgressive after HHI|Selected PD-1 therapy\n@end\n## 7. ABSITE pitfalls\nBCC rarely metastasizes, but local destruction matters. Do not simply assign melanoma or cSCC stages. Eyelid has separate staging.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Basal cell carcinoma: Low risk — t / defining features?",
+      "answer": "Well-defined primary, low-risk location/histology"
+    },
+    {
+      "key": "q02",
+      "question": "Basal cell carcinoma: High risk — t / defining features?",
+      "answer": "Aggressive histology, recurrent, ill-defined, critical site, perineural invasion or large lesion"
+    },
+    {
+      "key": "q03",
+      "question": "Basal cell carcinoma: N — n / spread?",
+      "answer": "Rare nodal spread; use applicable site-specific schema if advanced"
+    },
+    {
+      "key": "q04",
+      "question": "Basal cell carcinoma: M — m / dissemination?",
+      "answer": "Rare distant spread; not routine staging"
+    },
+    {
+      "key": "q05",
+      "question": "Basal cell carcinoma: No routine universal TNM — stage grouping?",
+      "answer": "For head/neck advanced BCC consult current site-specific cutaneous carcinoma schema"
+    },
+    {
+      "key": "q06",
+      "question": "Basal cell carcinoma: Low risk — treatment?",
+      "answer": "Standard excision or selected superficial therapies"
+    },
+    {
+      "key": "q07",
+      "question": "Basal cell carcinoma: High risk/critical site — treatment?",
+      "answer": "Mohs or other complete margin assessment"
+    },
+    {
+      "key": "q08",
+      "question": "Basal cell carcinoma: Locally advanced — treatment?",
+      "answer": "RT or hedgehog inhibitor when appropriate"
+    },
+    {
+      "key": "q09",
+      "question": "Basal cell carcinoma: Progressive after HHI — treatment?",
+      "answer": "Selected PD-1 therapy"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/skin/hp/skin-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "Low risk",
+      "meaning": "Well-defined primary, low-risk location/histology"
+    },
+    {
+      "cue": "High risk",
+      "meaning": "Aggressive histology, recurrent, ill-defined, critical site, perineural invasion or large lesion"
+    }
+  ],
+  "primaryImage": "solid-bcc-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Skin and cutaneous oncology",
+  "treatmentImage": "solid-bcc-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

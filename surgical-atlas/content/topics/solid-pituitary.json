@@ -1,0 +1,100 @@
+{
+  "id": "solid-pituitary",
+  "title": "Pituitary neuroendocrine tumors (PitNET)",
+  "cat": "Endocrine",
+  "cue": "1 cm; HORMONE–VISION–INVASION",
+  "body": "## 1. Staging system\nNo AJCC TNM\n## 2. T / defining features\n@T|Feature|Definition\nMicro|<10 mm\nMacro|≥10 mm\nKnosp|0–4 parasellar/cavernous sinus invasion grading (4 = carotid encasement)\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN|Not applicable\nM|Metastatic PitNET defined by noncontiguous craniospinal/systemic metastases\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM|No standard TNM M category\nMetastatic|Noncontiguous spread, rare\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nNo stage I–IV|Use functional status, size, optic compression, invasion, pathology and growth\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-pituitary-treatment.svg\n@T|Situation|Definition\nProlactinoma|Dopamine agonist first in most cases\nACTH/GH or compressive nonfunctional|Transsphenoidal surgery generally first\nIncidental stable|Surveillance when appropriate\nResidual/progressive|Repeat surgery, medical therapy, RT; aggressive cases may require temozolomide\n@end\n## 7. ABSITE pitfalls\nVisual fields, hormone replacement and endocrine workup are key. Apoplexy with visual loss/instability is urgent; glucocorticoids as indicated. No fake TNM.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Pituitary neuroendocrine tumors (PitNET): Micro — t / defining features?",
+      "answer": "<10 mm"
+    },
+    {
+      "key": "q02",
+      "question": "Pituitary neuroendocrine tumors (PitNET): Macro — t / defining features?",
+      "answer": "≥10 mm"
+    },
+    {
+      "key": "q03",
+      "question": "Pituitary neuroendocrine tumors (PitNET): Knosp — t / defining features?",
+      "answer": "0–4 parasellar/cavernous sinus invasion grading (4 = carotid encasement)"
+    },
+    {
+      "key": "q04",
+      "question": "Pituitary neuroendocrine tumors (PitNET): N — n / spread?",
+      "answer": "Not applicable"
+    },
+    {
+      "key": "q05",
+      "question": "Pituitary neuroendocrine tumors (PitNET): M — n / spread?",
+      "answer": "Metastatic PitNET defined by noncontiguous craniospinal/systemic metastases"
+    },
+    {
+      "key": "q06",
+      "question": "Pituitary neuroendocrine tumors (PitNET): M — m / dissemination?",
+      "answer": "No standard TNM M category"
+    },
+    {
+      "key": "q07",
+      "question": "Pituitary neuroendocrine tumors (PitNET): Metastatic — m / dissemination?",
+      "answer": "Noncontiguous spread, rare"
+    },
+    {
+      "key": "q08",
+      "question": "Pituitary neuroendocrine tumors (PitNET): No stage I–IV — stage grouping?",
+      "answer": "Use functional status, size, optic compression, invasion, pathology and growth"
+    },
+    {
+      "key": "q09",
+      "question": "Pituitary neuroendocrine tumors (PitNET): Prolactinoma — treatment?",
+      "answer": "Dopamine agonist first in most cases"
+    },
+    {
+      "key": "q10",
+      "question": "Pituitary neuroendocrine tumors (PitNET): ACTH/GH or compressive nonfunctional — treatment?",
+      "answer": "Transsphenoidal surgery generally first"
+    },
+    {
+      "key": "q11",
+      "question": "Pituitary neuroendocrine tumors (PitNET): Incidental stable — treatment?",
+      "answer": "Surveillance when appropriate"
+    },
+    {
+      "key": "q12",
+      "question": "Pituitary neuroendocrine tumors (PitNET): Residual/progressive — treatment?",
+      "answer": "Repeat surgery, medical therapy, RT; aggressive cases may require temozolomide"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/pituitary/hp/pituitary-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "Micro",
+      "meaning": "<10 mm"
+    },
+    {
+      "cue": "Macro",
+      "meaning": "≥10 mm"
+    },
+    {
+      "cue": "Knosp",
+      "meaning": "0–4 parasellar/cavernous sinus invasion grading (4 = carotid encasement)"
+    }
+  ],
+  "primaryImage": "solid-pituitary-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Endocrine",
+  "treatmentImage": "solid-pituitary-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

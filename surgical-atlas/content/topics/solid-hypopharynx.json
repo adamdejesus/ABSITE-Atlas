@@ -1,0 +1,143 @@
+{
+  "id": "solid-hypopharynx",
+  "title": "Hypopharyngeal SCC",
+  "cat": "Oncology",
+  "cue": "2–4 + subsite + fixation",
+  "body": "## 1. Staging system\nAJCC 8\n## 2. T / defining features\n@T|Feature|Definition\nT1|One hypopharyngeal subsite and/or ≤2 cm\nT2|>2–4 cm or more than one subsite/adjacent site, no hemilarynx fixation\nT3|>4 cm or hemilarynx fixation or extension to esophageal mucosa\nT4a|Thyroid/cricoid cartilage, hyoid, thyroid gland, esophageal muscle or central compartment soft tissue\nT4b|Prevertebral fascia, carotid encasement or mediastinal involvement\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN|Classic cervical size/laterality/ENE system as HPV-independent oropharynx\nN0|None\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|None\nM1|Distant\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|T1 N0\nII|T2 N0\nIII|T3 N0 or T1–3 N1\nIVA|T4a N0–1 or T1–4a N2\nIVB|T4b or N3\nIVC|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-hypopharynx-treatment.svg\n@T|Situation|Definition\nEarly|RT or selected surgery\nAdvanced|Organ-preserving CRT in eligible patients or laryngopharyngectomy + reconstruction\nAdjuvant|RT/CRT based on risks\nM1|Systemic/palliation\n@end\n## 7. ABSITE pitfalls\nPiriform sinus, postcricoid, posterior pharyngeal wall. High nodal risk and submucosal spread. Airway and nutritional assessment are essential.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Hypopharyngeal SCC: T1 — t / defining features?",
+      "answer": "One hypopharyngeal subsite and/or ≤2 cm"
+    },
+    {
+      "key": "q02",
+      "question": "Hypopharyngeal SCC: T2 — t / defining features?",
+      "answer": ">2–4 cm or more than one subsite/adjacent site, no hemilarynx fixation"
+    },
+    {
+      "key": "q03",
+      "question": "Hypopharyngeal SCC: T3 — t / defining features?",
+      "answer": ">4 cm or hemilarynx fixation or extension to esophageal mucosa"
+    },
+    {
+      "key": "q04",
+      "question": "Hypopharyngeal SCC: T4a — t / defining features?",
+      "answer": "Thyroid/cricoid cartilage, hyoid, thyroid gland, esophageal muscle or central compartment soft tissue"
+    },
+    {
+      "key": "q05",
+      "question": "Hypopharyngeal SCC: T4b — t / defining features?",
+      "answer": "Prevertebral fascia, carotid encasement or mediastinal involvement"
+    },
+    {
+      "key": "q06",
+      "question": "Hypopharyngeal SCC: N — n / spread?",
+      "answer": "Classic cervical size/laterality/ENE system as HPV-independent oropharynx"
+    },
+    {
+      "key": "q07",
+      "question": "Hypopharyngeal SCC: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q08",
+      "question": "Hypopharyngeal SCC: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q09",
+      "question": "Hypopharyngeal SCC: M1 — m / dissemination?",
+      "answer": "Distant"
+    },
+    {
+      "key": "q10",
+      "question": "Hypopharyngeal SCC: I — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q11",
+      "question": "Hypopharyngeal SCC: II — stage grouping?",
+      "answer": "T2 N0"
+    },
+    {
+      "key": "q12",
+      "question": "Hypopharyngeal SCC: III — stage grouping?",
+      "answer": "T3 N0 or T1–3 N1"
+    },
+    {
+      "key": "q13",
+      "question": "Hypopharyngeal SCC: IVA — stage grouping?",
+      "answer": "T4a N0–1 or T1–4a N2"
+    },
+    {
+      "key": "q14",
+      "question": "Hypopharyngeal SCC: IVB — stage grouping?",
+      "answer": "T4b or N3"
+    },
+    {
+      "key": "q15",
+      "question": "Hypopharyngeal SCC: IVC — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q16",
+      "question": "Hypopharyngeal SCC: Early — treatment?",
+      "answer": "RT or selected surgery"
+    },
+    {
+      "key": "q17",
+      "question": "Hypopharyngeal SCC: Advanced — treatment?",
+      "answer": "Organ-preserving CRT in eligible patients or laryngopharyngectomy + reconstruction"
+    },
+    {
+      "key": "q18",
+      "question": "Hypopharyngeal SCC: Adjuvant — treatment?",
+      "answer": "RT/CRT based on risks"
+    },
+    {
+      "key": "q19",
+      "question": "Hypopharyngeal SCC: M1 — treatment?",
+      "answer": "Systemic/palliation"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/head-and-neck/hp/adult/hypopharyngeal-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1",
+      "meaning": "One hypopharyngeal subsite and/or ≤2 cm"
+    },
+    {
+      "cue": "T2",
+      "meaning": ">2–4 cm or more than one subsite/adjacent site, no hemilarynx fixation"
+    },
+    {
+      "cue": "T3",
+      "meaning": ">4 cm or hemilarynx fixation or extension to esophageal mucosa"
+    },
+    {
+      "cue": "T4a",
+      "meaning": "Thyroid/cricoid cartilage, hyoid, thyroid gland, esophageal muscle or central compartment soft tissue"
+    },
+    {
+      "cue": "T4b",
+      "meaning": "Prevertebral fascia, carotid encasement or mediastinal involvement"
+    }
+  ],
+  "primaryImage": "solid-hypopharynx-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Head and neck",
+  "treatmentImage": "solid-hypopharynx-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

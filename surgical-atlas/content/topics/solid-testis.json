@@ -1,0 +1,139 @@
+{
+  "id": "solid-testis",
+  "title": "Testicular germ cell tumors",
+  "cat": "Oncology",
+  "cue": "Testis → Vessel → Cord → Scrotum; N 2–5; S markers",
+  "body": "## 1. Staging system\nAJCC 8 TNMS\n## 2. T / defining features\n@T|Feature|Definition\npT1|Limited to testis incl rete, no LVI (pure seminoma a <3 cm / b ≥3)\npT2|LVI or hilar soft tissue/epididymis/tunica vaginalis invasion\npT3|Spermatic cord\npT4|Scrotum\n@end\n## 3. N / regional spread\n@T|Feature|Definition\ncN1|Mass ≤2 cm\ncN2|>2–5 cm\ncN3|>5 cm\npN|Also uses node count and ENE; do not substitute cN size alone\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM1a|Nonregional nodes or lung\nM1b|Other distant sites\nM0|None\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|N0 M0 S0 (IS = persistently elevated postorchiectomy markers)\nII|N1–3 M0 S0/1\nIII|M1 or N+ with S2/3; IIIA/B/C determined by M and S\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-testis-treatment.svg\n@T|Situation|Definition\nSuspicious testis|Markers then radical inguinal orchiectomy\nStage I seminoma|Surveillance preferred for many; selected carboplatin/RT\nStage I NSGCT|Surveillance, BEP or selected RPLND\nStage II/III|Risk-adapted cisplatin chemotherapy (BEP/EP), selected RT or RPLND\nResidual NSGCT|Consider post-chemo RPLND\n@end\n## 7. ABSITE pitfalls\nS1 below AFP 1000, hCG 5000, LDH 1.5× ULN; S2 AFP 1000–10000, hCG 5000–50000, LDH 1.5–10×; S3 above upper cutoffs; highest marker wins. Pure seminoma cannot elevate AFP. No transscrotal biopsy.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Testicular germ cell tumors: pT1 — t / defining features?",
+      "answer": "Limited to testis incl rete, no LVI (pure seminoma a <3 cm / b ≥3)"
+    },
+    {
+      "key": "q02",
+      "question": "Testicular germ cell tumors: pT2 — t / defining features?",
+      "answer": "LVI or hilar soft tissue/epididymis/tunica vaginalis invasion"
+    },
+    {
+      "key": "q03",
+      "question": "Testicular germ cell tumors: pT3 — t / defining features?",
+      "answer": "Spermatic cord"
+    },
+    {
+      "key": "q04",
+      "question": "Testicular germ cell tumors: pT4 — t / defining features?",
+      "answer": "Scrotum"
+    },
+    {
+      "key": "q05",
+      "question": "Testicular germ cell tumors: cN1 — n / spread?",
+      "answer": "Mass ≤2 cm"
+    },
+    {
+      "key": "q06",
+      "question": "Testicular germ cell tumors: cN2 — n / spread?",
+      "answer": ">2–5 cm"
+    },
+    {
+      "key": "q07",
+      "question": "Testicular germ cell tumors: cN3 — n / spread?",
+      "answer": ">5 cm"
+    },
+    {
+      "key": "q08",
+      "question": "Testicular germ cell tumors: pN — n / spread?",
+      "answer": "Also uses node count and ENE; do not substitute cN size alone"
+    },
+    {
+      "key": "q09",
+      "question": "Testicular germ cell tumors: M1a — m / dissemination?",
+      "answer": "Nonregional nodes or lung"
+    },
+    {
+      "key": "q10",
+      "question": "Testicular germ cell tumors: M1b — m / dissemination?",
+      "answer": "Other distant sites"
+    },
+    {
+      "key": "q11",
+      "question": "Testicular germ cell tumors: M0 — m / dissemination?",
+      "answer": "None"
+    },
+    {
+      "key": "q12",
+      "question": "Testicular germ cell tumors: I — stage grouping?",
+      "answer": "N0 M0 S0 (IS = persistently elevated postorchiectomy markers)"
+    },
+    {
+      "key": "q13",
+      "question": "Testicular germ cell tumors: II — stage grouping?",
+      "answer": "N1–3 M0 S0/1"
+    },
+    {
+      "key": "q14",
+      "question": "Testicular germ cell tumors: III — stage grouping?",
+      "answer": "M1 or N+ with S2/3; IIIA/B/C determined by M and S"
+    },
+    {
+      "key": "q15",
+      "question": "Testicular germ cell tumors: Suspicious testis — treatment?",
+      "answer": "Markers then radical inguinal orchiectomy"
+    },
+    {
+      "key": "q16",
+      "question": "Testicular germ cell tumors: Stage I seminoma — treatment?",
+      "answer": "Surveillance preferred for many; selected carboplatin/RT"
+    },
+    {
+      "key": "q17",
+      "question": "Testicular germ cell tumors: Stage I NSGCT — treatment?",
+      "answer": "Surveillance, BEP or selected RPLND"
+    },
+    {
+      "key": "q18",
+      "question": "Testicular germ cell tumors: Stage II/III — treatment?",
+      "answer": "Risk-adapted cisplatin chemotherapy (BEP/EP), selected RT or RPLND"
+    },
+    {
+      "key": "q19",
+      "question": "Testicular germ cell tumors: Residual NSGCT — treatment?",
+      "answer": "Consider post-chemo RPLND"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "pT1",
+      "meaning": "Limited to testis incl rete, no LVI (pure seminoma a <3 cm / b ≥3)"
+    },
+    {
+      "cue": "pT2",
+      "meaning": "LVI or hilar soft tissue/epididymis/tunica vaginalis invasion"
+    },
+    {
+      "cue": "pT3",
+      "meaning": "Spermatic cord"
+    },
+    {
+      "cue": "pT4",
+      "meaning": "Scrotum"
+    }
+  ],
+  "primaryImage": "solid-testis-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Genitourinary",
+  "treatmentImage": "solid-testis-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}

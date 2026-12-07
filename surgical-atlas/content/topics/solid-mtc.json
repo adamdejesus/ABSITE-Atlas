@@ -1,0 +1,152 @@
+{
+  "id": "solid-mtc",
+  "title": "Medullary thyroid carcinoma",
+  "cat": "Endocrine",
+  "cue": "Same 2–4 ruler; RET before knife",
+  "body": "## 1. Staging system\nAJCC 8\n## 2. T / defining features\n@T|Feature|Definition\nT1a/b|≤1 / >1–2 cm confined\nT2|>2–4 cm confined\nT3a|>4 cm confined\nT3b|Gross strap muscle invasion\nT4a|Gross invasion of adjacent neck structures\nT4b|Prevertebral fascia or carotid/mediastinal vessel encasement\n@end\n## 3. N / regional spread\n@T|Feature|Definition\nN0|None\nN1a|Central VI/VII\nN1b|Lateral or retropharyngeal\n@end\n## 4. M / dissemination\n@T|Feature|Definition\nM0|No distant spread\nM1|Distant spread\n@end\n## 5. Overall stage or risk grouping\n@T|Group|Definition\nI|T1 N0\nII|T2–3 N0\nIII|T1–3 N1a\nIVA|T4a N0/N1a or T1–3 N1b (also T4a N1b)\nIVB|T4b\nIVC|M1\n@end\n## 6. Treatment pathway\n@SOLIDIMAGE|solid-mtc-treatment.svg\n@T|Situation|Definition\nBefore surgery|RET testing; screen pheochromocytoma and hyperparathyroidism\nLocalized|Total thyroidectomy with indicated central/lateral compartment surgery\nPersistent/metastatic|Observe selected indolent disease or targeted/systemic treatment when progressive\n@end\n## 7. ABSITE pitfalls\nNo radioactive iodine (C cells). Exclude pheochromocytoma before thyroidectomy; calcitonin and CEA track disease. No age-55 staging split.\n## 8. Scope\nEducational study guide. Parent groups or selected subgroups, not a complete clinical staging calculator. See references for exact criteria. cTNM, pTNM and ypTNM differ.",
+  "qa": [
+    {
+      "key": "q01",
+      "question": "Medullary thyroid carcinoma: T1a/b — t / defining features?",
+      "answer": "≤1 / >1–2 cm confined"
+    },
+    {
+      "key": "q02",
+      "question": "Medullary thyroid carcinoma: T2 — t / defining features?",
+      "answer": ">2–4 cm confined"
+    },
+    {
+      "key": "q03",
+      "question": "Medullary thyroid carcinoma: T3a — t / defining features?",
+      "answer": ">4 cm confined"
+    },
+    {
+      "key": "q04",
+      "question": "Medullary thyroid carcinoma: T3b — t / defining features?",
+      "answer": "Gross strap muscle invasion"
+    },
+    {
+      "key": "q05",
+      "question": "Medullary thyroid carcinoma: T4a — t / defining features?",
+      "answer": "Gross invasion of adjacent neck structures"
+    },
+    {
+      "key": "q06",
+      "question": "Medullary thyroid carcinoma: T4b — t / defining features?",
+      "answer": "Prevertebral fascia or carotid/mediastinal vessel encasement"
+    },
+    {
+      "key": "q07",
+      "question": "Medullary thyroid carcinoma: N0 — n / spread?",
+      "answer": "None"
+    },
+    {
+      "key": "q08",
+      "question": "Medullary thyroid carcinoma: N1a — n / spread?",
+      "answer": "Central VI/VII"
+    },
+    {
+      "key": "q09",
+      "question": "Medullary thyroid carcinoma: N1b — n / spread?",
+      "answer": "Lateral or retropharyngeal"
+    },
+    {
+      "key": "q10",
+      "question": "Medullary thyroid carcinoma: M0 — m / dissemination?",
+      "answer": "No distant spread"
+    },
+    {
+      "key": "q11",
+      "question": "Medullary thyroid carcinoma: M1 — m / dissemination?",
+      "answer": "Distant spread"
+    },
+    {
+      "key": "q12",
+      "question": "Medullary thyroid carcinoma: I — stage grouping?",
+      "answer": "T1 N0"
+    },
+    {
+      "key": "q13",
+      "question": "Medullary thyroid carcinoma: II — stage grouping?",
+      "answer": "T2–3 N0"
+    },
+    {
+      "key": "q14",
+      "question": "Medullary thyroid carcinoma: III — stage grouping?",
+      "answer": "T1–3 N1a"
+    },
+    {
+      "key": "q15",
+      "question": "Medullary thyroid carcinoma: IVA — stage grouping?",
+      "answer": "T4a N0/N1a or T1–3 N1b (also T4a N1b)"
+    },
+    {
+      "key": "q16",
+      "question": "Medullary thyroid carcinoma: IVB — stage grouping?",
+      "answer": "T4b"
+    },
+    {
+      "key": "q17",
+      "question": "Medullary thyroid carcinoma: IVC — stage grouping?",
+      "answer": "M1"
+    },
+    {
+      "key": "q18",
+      "question": "Medullary thyroid carcinoma: Before surgery — treatment?",
+      "answer": "RET testing; screen pheochromocytoma and hyperparathyroidism"
+    },
+    {
+      "key": "q19",
+      "question": "Medullary thyroid carcinoma: Localized — treatment?",
+      "answer": "Total thyroidectomy with indicated central/lateral compartment surgery"
+    },
+    {
+      "key": "q20",
+      "question": "Medullary thyroid carcinoma: Persistent/metastatic — treatment?",
+      "answer": "Observe selected indolent disease or targeted/systemic treatment when progressive"
+    }
+  ],
+  "photos": [],
+  "related": [
+    "solid-master"
+  ],
+  "parent": null,
+  "note": "Approved by site owner for educational publication, December 7, 2026. Independent clinical editorial review remains outstanding; use cited current staging criteria for clinical decisions.",
+  "reviewed": "",
+  "references": [
+    "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq"
+  ],
+  "video": "",
+  "primaryRows": [
+    {
+      "cue": "T1a/b",
+      "meaning": "≤1 / >1–2 cm confined"
+    },
+    {
+      "cue": "T2",
+      "meaning": ">2–4 cm confined"
+    },
+    {
+      "cue": "T3a",
+      "meaning": ">4 cm confined"
+    },
+    {
+      "cue": "T3b",
+      "meaning": "Gross strap muscle invasion"
+    },
+    {
+      "cue": "T4a",
+      "meaning": "Gross invasion of adjacent neck structures"
+    },
+    {
+      "cue": "T4b",
+      "meaning": "Prevertebral fascia or carotid/mediastinal vessel encasement"
+    }
+  ],
+  "primaryImage": "solid-mtc-staging.svg",
+  "primaryImageCaption": "Original schematic study card; verify formal definitions in cited staging sources.",
+  "visual_status": "Original study diagram from the approved review edition; editable vector artwork.",
+  "oncologyGroup": "Endocrine",
+  "treatmentImage": "solid-mtc-treatment.svg",
+  "source_status": "Owner-approved educational review edition (December 7, 2026); not independently medically peer reviewed."
+}
