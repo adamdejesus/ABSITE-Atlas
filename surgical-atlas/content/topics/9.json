@@ -1,9 +1,9 @@
 {
   "id": "9",
-  "title": "Cryoprecipitate",
+  "title": "Cryo — 8 / 13 / vWF / Fibro",
   "cat": "Hematology",
-  "cue": "Cryoprecipit-8 · 13-year-old Very White Females with Fibromyalgia",
-  "body": "@T|Cue|Component\nCryoprecipit-8|Factor VIII\n13-year-old|Factor XIII\nVery White Females|von Willebrand factor\nFibromyalgia|Fibrinogen\n@end\nAlso contains fibronectin. Main modern use is fibrinogen replacement; specific factor concentrates preferred for hemophilia A. Original phrase preserved as a memory cue, not an epidemiologic association.",
+  "cue": "Cryoprecipit-8",
+  "body": "## Original mnemonic — board transcription / reading\n8 · 13 · vWF · Fibrinogen\n13-year-old very white females with fibromyalgia — cryoprecipit-8.\n## Teaching explanation and clinical distinctions\n@T|Cue|Component\nCryoprecipit-8|Factor VIII\n13-year-old|Factor XIII\nVery White Females|von Willebrand factor\nFibromyalgia|Fibrinogen\n@end\nAlso contains fibronectin. Main modern use is fibrinogen replacement; specific factor concentrates preferred for hemophilia A. Original phrase preserved as a memory cue, not an epidemiologic association.",
   "qa": [
     {
       "question": "What factors are concentrated in cryo?",
@@ -32,5 +32,27 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 9,
+  "original_cue_text": "8 · 13 · vWF · Fibrinogen\n13-year-old very white females with fibromyalgia — cryoprecipit-8.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "8",
+      "meaning": "Factor VIII"
+    },
+    {
+      "cue": "13",
+      "meaning": "Factor XIII"
+    },
+    {
+      "cue": "vWF",
+      "meaning": "von Willebrand factor"
+    },
+    {
+      "cue": "Fibro",
+      "meaning": "Fibrinogen; also fibronectin"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

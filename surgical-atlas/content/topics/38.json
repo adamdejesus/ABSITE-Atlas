@@ -3,7 +3,7 @@
   "title": "Named hernias",
   "cat": "Anatomy",
   "cue": "Richter · Littre · Amyand · De Garengeot · Pantaloon",
-  "body": "@T|Hernia|Contents / relationship\nRichter|Only a portion of bowel wall (often antimesenteric)\nLittre|Meckel diverticulum\nAmyand|Appendix within inguinal hernia\nDe Garengeot|Appendix within femoral hernia\nPantaloon|Direct + indirect defects straddling inferior epigastric vessels\n@end\nRichter may strangulate without complete intestinal obstruction. Direct medial, indirect lateral to inferior epigastric vessels.",
+  "body": "## Original mnemonic — board transcription / reading\nRichter — part bowel.\nLittre — Meckel.\nAmyand — appendix, inguinal hernia.\nDe Garengeot — appendix, femoral hernia.\nPantaloon — direct + indirect.\n## Teaching explanation and clinical distinctions\n@T|Hernia|Contents / relationship\nRichter|Only a portion of bowel wall (often antimesenteric)\nLittre|Meckel diverticulum\nAmyand|Appendix within inguinal hernia\nDe Garengeot|Appendix within femoral hernia\nPantaloon|Direct + indirect defects straddling inferior epigastric vessels\n@end\nRichter may strangulate without complete intestinal obstruction. Direct medial, indirect lateral to inferior epigastric vessels.",
   "qa": [
     {
       "question": "Only part of bowel wall in hernia?",
@@ -48,5 +48,31 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 38,
+  "original_cue_text": "Richter — part bowel.\nLittre — Meckel.\nAmyand — appendix, inguinal hernia.\nDe Garengeot — appendix, femoral hernia.\nPantaloon — direct + indirect.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "Richter",
+      "meaning": "Part of bowel wall"
+    },
+    {
+      "cue": "Littre",
+      "meaning": "Meckel diverticulum"
+    },
+    {
+      "cue": "Amyand",
+      "meaning": "Appendix in inguinal hernia"
+    },
+    {
+      "cue": "De Garengeot",
+      "meaning": "Appendix in femoral hernia"
+    },
+    {
+      "cue": "Pantaloon",
+      "meaning": "Direct + indirect on either side of inferior epigastrics"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

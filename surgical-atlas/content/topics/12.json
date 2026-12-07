@@ -1,9 +1,9 @@
 {
   "id": "12",
-  "title": "Hyperkalemia treatment",
+  "title": "Hyperkalemia Tx",
   "cat": "Critical care",
   "cue": "CB DIAL K",
-  "body": "@T|Cue|Intervention\nC|IV calcium gluconate (membrane stabilization)\nB|Bicarbonate in selected acidotic patients\nD|Dialysis\nI|Insulin + dextrose\nA|Albuterol\nL|Loop diuretic (Lasix)\nK|Potassium binders (Kayexalate / Lokelma)\n@end\nSequence by mechanism: stabilize myocardium with calcium when indicated; shift intracellularly with insulin/dextrose and albuterol (bicarbonate selected cases); remove via dialysis, appropriate loop diuresis or binders. IV calcium does not lower K. Oral binders are not substitutes for emergency stabilization. Monitor glucose after insulin, ECG and repeat potassium.",
+  "body": "## Original mnemonic — board transcription / reading\nC — Calcium gluconate\nB — Bicarbonate\nD — Dialysis\nI — Insulin + dextrose\nA — Albuterol\nL — Lasix\nK — Kayexalate / Lokelma\n## Teaching explanation and clinical distinctions\n@T|Cue|Intervention\nC|IV calcium gluconate (membrane stabilization)\nB|Bicarbonate in selected acidotic patients\nD|Dialysis\nI|Insulin + dextrose\nA|Albuterol\nL|Loop diuretic (Lasix)\nK|Potassium binders (Kayexalate / Lokelma)\n@end\nSequence by mechanism: stabilize myocardium with calcium when indicated; shift intracellularly with insulin/dextrose and albuterol (bicarbonate selected cases); remove via dialysis, appropriate loop diuresis or binders. IV calcium does not lower K. Oral binders are not substitutes for emergency stabilization. Monitor glucose after insulin, ECG and repeat potassium.",
   "qa": [
     {
       "question": "Which therapy stabilizes myocardium without lowering K?",
@@ -42,5 +42,39 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 12,
+  "original_cue_text": "C — Calcium gluconate\nB — Bicarbonate\nD — Dialysis\nI — Insulin + dextrose\nA — Albuterol\nL — Lasix\nK — Kayexalate / Lokelma",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "C",
+      "meaning": "Calcium: stabilize cardiac membrane"
+    },
+    {
+      "cue": "B",
+      "meaning": "Bicarbonate: selected acidotic patients"
+    },
+    {
+      "cue": "D",
+      "meaning": "Dialysis: remove potassium"
+    },
+    {
+      "cue": "I",
+      "meaning": "Insulin + dextrose: shift intracellularly"
+    },
+    {
+      "cue": "A",
+      "meaning": "Albuterol: shift intracellularly"
+    },
+    {
+      "cue": "L",
+      "meaning": "Loop diuretic: urinary removal if appropriate"
+    },
+    {
+      "cue": "K",
+      "meaning": "Potassium binders: removal, not immediate stabilization"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

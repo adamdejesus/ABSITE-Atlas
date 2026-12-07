@@ -1,9 +1,9 @@
 {
   "id": "10",
-  "title": "Warfarin and coagulation",
+  "title": "WEPT — warfarin",
   "cat": "Hematology",
-  "cue": "WEPT — Warfarin Extrinsic PT",
-  "body": "PT/INR is used to monitor warfarin; early sensitivity to short half-life factor VII. Warfarin impairs vitamin K-dependent factors II, VII, IX, X and proteins C/S.\nIntrinsic (aPTT): XII → XI → IX + VIII. Extrinsic (PT): tissue factor + VII. Common: X + V → II (thrombin) → fibrinogen to fibrin. Warfarin affects both pathways, not only extrinsic.",
+  "cue": "WEPT",
+  "body": "## Original mnemonic — board transcription / reading\nWarfarin → Extrinsic → PT.\n## Teaching explanation and clinical distinctions\nPT/INR is used to monitor warfarin; early sensitivity to short half-life factor VII. Warfarin impairs vitamin K-dependent factors II, VII, IX, X and proteins C/S.\nIntrinsic (aPTT): XII → XI → IX + VIII. Extrinsic (PT): tissue factor + VII. Common: X + V → II (thrombin) → fibrinogen to fibrin. Warfarin affects both pathways, not only extrinsic.",
   "qa": [
     {
       "question": "WEPT expansion?",
@@ -36,5 +36,27 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 10,
+  "original_cue_text": "Warfarin → Extrinsic → PT.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "W",
+      "meaning": "Warfarin"
+    },
+    {
+      "cue": "E",
+      "meaning": "Extrinsic pathway"
+    },
+    {
+      "cue": "PT",
+      "meaning": "Prothrombin time / INR"
+    },
+    {
+      "cue": "VII",
+      "meaning": "Short half-life; early PT effect"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

@@ -1,9 +1,9 @@
 {
   "id": "26",
-  "title": "Child–Turcotte–Pugh score",
+  "title": "CTP — ABEAP / A’BAPE",
   "cat": "GI / HPB",
-  "cue": "ABEAP / A’BAPE — Alcohol Brings About Patients’ Encephalitis",
-  "body": "ABEAP = Ascites, Bilirubin, Encephalopathy, Albumin, PT/INR. A’BAPE = Ascites, Bilirubin, Albumin, PT/INR, Encephalopathy. The phrase uses “encephalitis” as a word cue only; the clinical parameter is encephalopathy.\nEach parameter 1–3 points. A 5–6; B 7–9; C 10–15. Ascites and encephalopathy are partly subjective. Used to assess hepatic reserve and prognosis, not alone to establish operative candidacy.",
+  "cue": "ABEAP · A’BAPE",
+  "body": "## Original mnemonic — board transcription / reading\nAscites\nBili\nEncephalopathy\nAlbumin\nPT (INR)\nAlternative phrase on the master list: Alcohol Brings About Patients Encephalitis (word cue only).\n## Teaching explanation and clinical distinctions\nABEAP = Ascites, Bilirubin, Encephalopathy, Albumin, PT/INR. A’BAPE = Ascites, Bilirubin, Albumin, PT/INR, Encephalopathy. The phrase uses “encephalitis” as a word cue only; the clinical parameter is encephalopathy.\nEach parameter 1–3 points. A 5–6; B 7–9; C 10–15. Ascites and encephalopathy are partly subjective. Used to assess hepatic reserve and prognosis, not alone to establish operative candidacy.",
   "qa": [
     {
       "question": "Five Child–Pugh parameters?",
@@ -42,5 +42,31 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 26,
+  "original_cue_text": "Ascites\nBili\nEncephalopathy\nAlbumin\nPT (INR)\nAlternative phrase on the master list: Alcohol Brings About Patients Encephalitis (word cue only).",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "A",
+      "meaning": "Ascites"
+    },
+    {
+      "cue": "B",
+      "meaning": "Bilirubin"
+    },
+    {
+      "cue": "E",
+      "meaning": "Encephalopathy"
+    },
+    {
+      "cue": "A",
+      "meaning": "Albumin"
+    },
+    {
+      "cue": "P",
+      "meaning": "PT / INR"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

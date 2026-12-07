@@ -1,9 +1,9 @@
 {
   "id": "22",
-  "title": "Benzodiazepines vs barbiturates",
+  "title": "Benzos — Ben / Barb",
   "cat": "Pharmacology",
-  "cue": "Ben likes it more frequently. Barb likes it to last longer.",
-  "body": "Both enhance GABA-A receptor-mediated chloride conductance. Classic board distinction: benzodiazepines increase frequency of opening; barbiturates increase duration. Barbiturates at higher concentrations can directly activate the receptor.",
+  "cue": "Ben likes it more frequently; Barb likes it to last longer",
+  "body": "## Original mnemonic — board transcription / reading\nBen — ↑ frequency.\nBarb — ↑ duration.\nGABA.\n## Teaching explanation and clinical distinctions\nBoth enhance GABA-A receptor-mediated chloride conductance. Classic board distinction: benzodiazepines increase frequency of opening; barbiturates increase duration. Barbiturates at higher concentrations can directly activate the receptor.",
   "qa": [
     {
       "question": "Benzodiazepines increase what?",
@@ -31,5 +31,23 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 22,
+  "original_cue_text": "Ben — ↑ frequency.\nBarb — ↑ duration.\nGABA.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "Ben",
+      "meaning": "Benzodiazepines ↑ opening frequency"
+    },
+    {
+      "cue": "Barb",
+      "meaning": "Barbiturates ↑ opening duration"
+    },
+    {
+      "cue": "GABA-A",
+      "meaning": "Chloride channel"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

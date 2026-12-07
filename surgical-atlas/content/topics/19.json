@@ -1,9 +1,9 @@
 {
   "id": "19",
-  "title": "Squamous cell lung cancer",
+  "title": "Squamous cell paraneo",
   "cat": "Oncology",
   "cue": "3 C’s",
-  "body": "Central lesion; Cigarettes (strong smoking association); Calcium (PTHrP-mediated hypercalcemia). Central location and cigarettes are clinical associations, not paraneoplastic syndromes themselves.",
+  "body": "## Original mnemonic — board transcription / reading\nCentral\nCigs\nHyperCalcemia — PTHrP\n## Teaching explanation and clinical distinctions\nCentral lesion; Cigarettes (strong smoking association); Calcium (PTHrP-mediated hypercalcemia). Central location and cigarettes are clinical associations, not paraneoplastic syndromes themselves.",
   "qa": [
     {
       "question": "Expand the 3 C’s.",
@@ -31,5 +31,23 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 19,
+  "original_cue_text": "Central\nCigs\nHyperCalcemia — PTHrP",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "Central",
+      "meaning": "Typical central lesion"
+    },
+    {
+      "cue": "Cigs",
+      "meaning": "Smoking association"
+    },
+    {
+      "cue": "Calcium",
+      "meaning": "PTHrP-mediated hypercalcemia"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

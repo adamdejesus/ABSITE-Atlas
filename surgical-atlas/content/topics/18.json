@@ -1,9 +1,9 @@
 {
   "id": "18",
-  "title": "Small cell lung cancer",
+  "title": "Small cell paraneo",
   "cat": "Oncology",
   "cue": "3 A’s",
-  "body": "@T|A|Association\nACTH|Ectopic Cushing syndrome\nADH|SIADH\nAntibody against Ca channels|Lambert–Eaton myasthenic syndrome (presynaptic P/Q-type voltage-gated calcium channels)\n@end",
+  "body": "## Original mnemonic — board transcription / reading\nACTH\nADH\nAb-Ca → Lambert–Eaton\n## Teaching explanation and clinical distinctions\n@T|A|Association\nACTH|Ectopic Cushing syndrome\nADH|SIADH\nAntibody against Ca channels|Lambert–Eaton myasthenic syndrome (presynaptic P/Q-type voltage-gated calcium channels)\n@end",
   "qa": [
     {
       "question": "What are the 3 A’s?",
@@ -32,5 +32,23 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 18,
+  "original_cue_text": "ACTH\nADH\nAb-Ca → Lambert–Eaton",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "ACTH",
+      "meaning": "Ectopic Cushing syndrome"
+    },
+    {
+      "cue": "ADH",
+      "meaning": "SIADH"
+    },
+    {
+      "cue": "Ab–Ca",
+      "meaning": "Lambert–Eaton: presynaptic calcium-channel antibodies"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

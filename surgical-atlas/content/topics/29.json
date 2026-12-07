@@ -1,9 +1,9 @@
 {
   "id": "29",
-  "title": "Left-to-right cardiac shunts",
+  "title": "L → R shunt",
   "cat": "Pediatrics",
   "cue": "VAP",
-  "body": "VSD, ASD, PDA. Typically acyanotic initially with pulmonary overcirculation. Chronic pulmonary vascular disease may cause shunt reversal (Eisenmenger physiology).",
+  "body": "## Original mnemonic — board transcription / reading\nVSD\nASD\nPDA\n## Teaching explanation and clinical distinctions\nVSD, ASD, PDA. Typically acyanotic initially with pulmonary overcirculation. Chronic pulmonary vascular disease may cause shunt reversal (Eisenmenger physiology).",
   "qa": [
     {
       "question": "Expand VAP.",
@@ -32,5 +32,27 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 29,
+  "original_cue_text": "VSD\nASD\nPDA",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "V",
+      "meaning": "Ventricular septal defect"
+    },
+    {
+      "cue": "A",
+      "meaning": "Atrial septal defect"
+    },
+    {
+      "cue": "P",
+      "meaning": "Patent ductus arteriosus"
+    },
+    {
+      "cue": "L → R",
+      "meaning": "Usually acyanotic initially"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

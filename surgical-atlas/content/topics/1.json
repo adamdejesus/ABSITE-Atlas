@@ -1,9 +1,9 @@
 {
   "id": "1",
-  "title": "Master GI cancer staging & treatment",
+  "title": "Master GI cancer T-staging mnemonic",
   "cat": "Oncology",
-  "cue": "M2 · ES splits · SB shares · CR waits · GB skips · Anal measures",
-  "body": "## T — Depth: the shared anchor\nFive organs hit T2 at the muscularis propria. Gallbladder lacks submucosa and muscularis mucosae, so muscle invasion is T1b. Anal SCC uses size rather than wall depth.\n@T|Deepest invasion|Esophagus|Stomach|Small bowel|Colon|Rectum|Gallbladder\nIntraepithelial|Tis|Tis|Tis|Tis|Tis|Tis\nLamina propria|T1a|T1a|T1a|Tis|Tis|T1a\nSubmucosa|T1b|T1b|T1b|T1|T1|Absent\nMain muscle|T2|T2|T2|T2|T2|T1b\nBeyond muscle|T3|T3|T3|T3|T3|T2a/b\nSerosa breached|—|T4a|T4|T4a|T4a*|T3\nAdjacent organ|T4a/b|T4b|T4|T4b|T4b|T3/T4\n@end\n*Rectal T4a only at a peritonealized surface; esophageal T3 = adventitia. Colon/rectum Tis includes intramucosal carcinoma (lamina propria, no extension through muscularis mucosae). Gastric and esophageal T1a include muscularis mucosae. Small-bowel adenocarcinoma T1a = lamina propria; T1b = submucosa; both group as T1. Anal SCC: T1 ≤2 cm; T2 >2–5 cm; T3 >5 cm; T4 adjacent organ invasion.\n**4A Across / 4B Beyond:** stomach, colon, rectum: T4a serosal penetration, T4b adjacent structure. Esophagus uses specific structures (PADPP vs AVA); gallbladder shifts earlier; small bowel has no T4 subdivisions.\n## N — Nodes: 2–6 / 3 / 2\n@T|Organ|N1|N2|N3|Nodes examined (common target)\nEsophagus|1–2|3–6|≥7|≥15\nStomach|1–2|3–6|≥7|≥16\nSmall bowel|1–2|≥3|—|≥8 overall\nColon / rectum|1–3 or N1c deposits|≥4|—|≥12 (when feasible)\nGallbladder|1–3|≥4|—|≥6\nAnal SCC|By geography|—|—|No routine harvest\n@end\nES 2–6; gastric N3a 7–15 / N3b ≥16 (2–6–15). CRG 3; SB 2. Colorectal N1a=1, N1b=2–3, N2a=4–6, N2b≥7; N1c deposits without positive nodes. Anal N1a = inguinal, mesorectal, superior rectal, internal iliac or obturator; N1b external iliac; N1c both. N0 = no regional metastases. Examined node targets differ from positive nodes and may vary after neoadjuvant treatment.\n## M — Metastasis: M1 = IV\nM0 no distant metastasis; M1 distant disease. All M1 disease is stage IV, but some esophageal and gallbladder stage IV tumors are M0. Colorectal Alone/Both/Cavity: M1a one distant site without peritoneal disease (IVA), M1b ≥2 sites without peritoneal disease (IVB), M1c peritoneal disease ± other sites (IVC). Positive gastric peritoneal cytology is M1, even without visible implants.\n## Stage grouping — Muscle → More → Nodes → Mets\nColon, rectum, small bowel: stage I T1–2 N0; stage II T3–4 N0; stage III regional nodes or qualifying colorectal deposits; stage IV distant metastasis. All I–III assume M0. Stage 0 Tis N0 M0. See individual pages for subdivisions and exceptions.\n## Rx — Before / After / Instead\n@T|Before|After|Instead\nEsophagus, stomach, rectum: locally advanced disease often treated preoperatively|Small bowel, colon, gallbladder: usually surgery first, then risk-adapted adjuvant treatment|Anal SCC: definitive chemoradiation, salvage surgery if needed\n@end\n## Regimen families\n@T|Regimen|Components / typical association\nFOLFOX|5-FU + leucovorin + oxaliplatin; colon, rectum, small bowel\nFLOT|FOLFOX components + docetaxel (different schedule); esophageal/GEJ/gastric adenocarcinoma\nCAPOX|Capecitabine + oxaliplatin; oral fluoropyrimidine alternative\nCROSS|Carboplatin + paclitaxel + radiotherapy; esophageal CRT\nNigro|5-FU + mitomycin + radiation; anal SCC\nBiliary|Adjuvant capecitabine; advanced gemcitabine/cisplatin + durvalumab\n@end\nTreatment is not determined by T alone. Separate cTNM, pTNM and ypTNM; consider histology, nodes, MMR/MSI, margins, resectability, fitness and multidisciplinary assessment. AJCC 8 reference tables except anal version 9. Use the organ pages for staging matrices and treatment.",
+  "cue": "M2 — ES splits · SB shares · CR waits · GB skips · Anal measures 2–5",
+  "body": "## Master GI cancer T-staging mnemonic\nFive hit TWO. Gallbladder skips a layer. Anal measures 2–5.\n## 1. Master organ T-staging figure\n@FIG|T\nRead from the lumen downward through progressively deeper tissue layers.\n## 2. High-yield cancer staging comparison\nFive organs hit T2 at the muscularis propria. Gallbladder lacks submucosa and muscularis mucosae, so muscle invasion is T1b. Anal SCC uses size rather than wall depth.\n@T|Deepest invasion|Esophagus|Stomach|Small bowel|Colon|Rectum|Gallbladder\nIntraepithelial|Tis|Tis|Tis|Tis|Tis|Tis\nLamina propria|T1a|T1a|T1a|Tis|Tis|T1a\nSubmucosa|T1b|T1b|T1b|T1|T1|Absent\nMain muscle|T2|T2|T2|T2|T2|T1b\nBeyond muscle|T3|T3|T3|T3|T3|T2a/b\nSerosa breached|—|T4a|T4|T4a|T4a*|T3\nAdjacent organ|T4a/b|T4b|T4|T4b|T4b|T3/T4\n@end\n*Rectal T4a only at a peritonealized surface; esophageal T3 = adventitia. Colon/rectum Tis includes intramucosal carcinoma (lamina propria, no extension through muscularis mucosae). Gastric and esophageal T1a include muscularis mucosae. Small-bowel adenocarcinoma T1a = lamina propria; T1b = submucosa; both group as T1. Anal SCC: T1 ≤2 cm; T2 >2–5 cm; T3 >5 cm; T4 adjacent organ invasion.\n**4A Across / 4B Beyond:** stomach, colon, rectum: T4a serosal penetration, T4b adjacent structure. Esophagus uses specific structures (PADPP vs AVA); gallbladder shifts earlier; small bowel has no T4 subdivisions.\n\n## 3. The master mnemonic — five rules\n**Rule 1 — M2: Muscle = T2.** Esophagus, stomach, small bowel, colon and rectum are all T2 when the tumor invades the muscularis propria without extending beyond it.\n**Rule 2 — ES splits. SB shares. CR waits.** Esophagus and stomach split T1 into T1a and T1b. Small bowel shares the T1 grouping for both layers. Colon and rectum wait until submucosal invasion before becoming T1.\n@T|Depth|ES|SB|CR\nLamina propria|T1a|T1|Tis\nSubmucosa|T1b|T1|T1\n@end\n**Rule 3 — Gallbladder skips a layer.** Muscle 1b, Beyond 2, Serosa 3. A = Away, B = Beside. T2a peritoneal side; T2b hepatic side. Direct liver invasion is T3.\n**Rule 4 — T4: A = Across, B = Beyond.** Stomach, colon, rectum: T4a across the serosa, T4b beyond into another organ. Esophageal T4a PADPP: Pleura, Azygos vein, Diaphragm, Pericardium, Peritoneum. Esophageal T4b AVA: Aorta, Vertebral body, Airway.\n**Rule 5 — Anal measures 2–5.** Size → Size → Size → Organ. Anal SCC: T1 ≤2 cm; T2 >2–5 cm; T3 >5 cm; T4 adjacent organ invasion. Sphincter, rectal wall, perianal skin or subcutaneous tissue alone do not qualify as T4.\n@FIG|ANAL\n## 4. Rectal cancer: the additional anatomical nuance\n@T|Rectal region|Peritoneal coverage\nUpper third|Anterior and lateral\nMiddle third|Anterior\nLower third|None\n@end\nExtension into mesorectal fat is T3. Penetration of a peritonealized surface is T4a. Direct invasion of an adjacent organ, such as the prostate or vagina, is T4b. A threatened or involved mesorectal fascia does not independently make a tumor T4.\n## 5. The complete staging sequences\n@T|Organ|Sequence from superficial to deep\nEsophagus|1a → 1b → 2 → 3 → 4a/b\nStomach|1a → 1b → 2 → 3 → 4a → 4b\nSmall bowel|1 → 1 → 2 → 3 → 4\nColon|is → 1 → 2 → 3 → 4a → 4b\nRectum|is → 1 → 2 → 3 → 4a → 4b\nGallbladder|1a → absent → 1b → 2 → 3 → 4\nAnal SCC|≤2 cm → ≤5 cm → >5 cm → Organ\n@end\nGallbladder T4 requires main portal vein or hepatic artery invasion, or invasion of at least two extrahepatic organs or structures. Direct liver invasion or invasion of one adjacent extrahepatic organ can be T3.\n## 6. Active recall practice\nThe questions from this visible chat section are included in the recall bank below.\n## 7. Final whiteboard mnemonic\nM2 · ES splits · SB shares · CR waits · GB skips · 4A Across · 4B Beyond · Anal 2–5–Organ.\n## Master GI cancer staging and treatment — TNM\nPart I. Master T staging — use the preceding five rules.\n## Part II. Master N staging — 2–6 / 3 / 2\n@FIG|N\n@T|Organ|N1|N2|N3|Nodes examined (common target)\nEsophagus|1–2|3–6|≥7|≥15\nStomach|1–2|3–6|≥7|≥16\nSmall bowel|1–2|≥3|—|≥8 overall\nColon / rectum|1–3 or N1c deposits|≥4|—|≥12 (when feasible)\nGallbladder|1–3|≥4|—|≥6\nAnal SCC|By geography|—|—|No routine harvest\n@end\nES 2–6; gastric N3a 7–15 / N3b ≥16 (2–6–15). CRG 3; SB 2. Colorectal N1a=1, N1b=2–3, N2a=4–6, N2b≥7; N1c deposits without positive nodes. Anal N1a = inguinal, mesorectal, superior rectal, internal iliac or obturator; N1b external iliac; N1c both. N0 = no regional metastases. Examined node targets differ from positive nodes and may vary after neoadjuvant treatment.\n## Part III. Master M staging — M1 = IV\nM0 no distant metastasis; M1 distant disease. All M1 disease is stage IV, but some esophageal and gallbladder stage IV tumors are M0. Colorectal Alone/Both/Cavity: M1a one distant site without peritoneal disease (IVA), M1b ≥2 sites without peritoneal disease (IVB), M1c peritoneal disease ± other sites (IVC). Positive gastric peritoneal cytology is M1, even without visible implants.\n## Part IV. Combining TNM into the final cancer stage — Muscle → More → Nodes → Mets\nColon, rectum, small bowel: stage I T1–2 N0; stage II T3–4 N0; stage III regional nodes or qualifying colorectal deposits; stage IV distant metastasis. All I–III assume M0. Stage 0 Tis N0 M0. See individual pages for subdivisions and exceptions.\n## Part V. Treatment by T stage — Before / After / Instead\n@FIG|RX\n@T|Before|After|Instead\nEsophagus, stomach, rectum: locally advanced disease often treated preoperatively|Small bowel, colon, gallbladder: usually surgery first, then risk-adapted adjuvant treatment|Anal SCC: definitive chemoradiation, salvage surgery if needed\n@end\n## Part VI. The chemotherapy connection\n@T|Regimen|Components / typical association\nFOLFOX|5-FU + leucovorin + oxaliplatin; colon, rectum, small bowel\nFLOT|FOLFOX components + docetaxel (different schedule); esophageal/GEJ/gastric adenocarcinoma\nCAPOX|Capecitabine + oxaliplatin; oral fluoropyrimidine alternative\nCROSS|Carboplatin + paclitaxel + radiotherapy; esophageal CRT\nNigro|5-FU + mitomycin + radiation; anal SCC\nBiliary|Adjuvant capecitabine; advanced gemcitabine/cisplatin + durvalumab\n@end\nTreatment is not determined by T alone. Separate cTNM, pTNM and ypTNM; consider histology, nodes, MMR/MSI, margins, resectability, fitness and multidisciplinary assessment. AJCC 8 reference tables except anal version 9. Use the organ pages for staging matrices and treatment.\n## Part VII. Interactive TNM staging calculator\nUse the Calculators tab for the staging practice tool.\n## Part VIII. ABSITE rapid-fire questions\nThe original visible chat questions are restored in the recall bank below.\n## Final consolidated whiteboard mnemonic\nM2 — ES splits, SB shares, CR waits, GB skips, Anal measures 2–5.\nN — 2–6 / 3 / 2; Anal Around / Beyond / Combined.\nM1 = IV; Colorectal Alone / Both or more / Cavity.\nOverall stage — Muscle → More → Nodes → Mets.\nRx — Before / After / Instead.\nGB: A Alone, B Bigger. Rectum: One local, Two TME, Three TNT. Anal: Nigro first, APR last. Colon: One cuts, Two considers, Three treats. T4 or N2 → think six months.",
   "qa": [
     {
       "question": "What does M2 mean?",
@@ -64,6 +64,186 @@
       "question": "What is T4a vs T4b in stomach/colon/rectum?",
       "answer": "Serosal penetration vs direct adjacent structure invasion.",
       "key": "11"
+    },
+    {
+      "key": "chat-01",
+      "question": "Gastric cancer invading the muscularis propria",
+      "answer": "T2"
+    },
+    {
+      "key": "chat-02",
+      "question": "Rectal cancer invading the lamina propria",
+      "answer": "Tis"
+    },
+    {
+      "key": "chat-03",
+      "question": "Small bowel adenocarcinoma invading the lamina propria",
+      "answer": "T1"
+    },
+    {
+      "key": "chat-04",
+      "question": "Gallbladder cancer invading its muscular layer",
+      "answer": "T1b"
+    },
+    {
+      "key": "chat-05",
+      "question": "Esophageal cancer invading the adventitia",
+      "answer": "T3"
+    },
+    {
+      "key": "chat-06",
+      "question": "Gastric cancer penetrating the serosa",
+      "answer": "T4a"
+    },
+    {
+      "key": "chat-07",
+      "question": "Rectal cancer extending into mesorectal fat",
+      "answer": "T3"
+    },
+    {
+      "key": "chat-08",
+      "question": "Rectal cancer directly invading the prostate",
+      "answer": "T4b"
+    },
+    {
+      "key": "chat-09",
+      "question": "Gallbladder cancer invading perimuscular connective tissue on the hepatic side",
+      "answer": "T2b"
+    },
+    {
+      "key": "chat-10",
+      "question": "Gallbladder cancer directly invading the liver",
+      "answer": "T3"
+    },
+    {
+      "key": "chat-11",
+      "question": "Small bowel adenocarcinoma penetrating the visceral peritoneum",
+      "answer": "T4"
+    },
+    {
+      "key": "chat-12",
+      "question": "Anal SCC measuring exactly 2 cm",
+      "answer": "T1"
+    },
+    {
+      "key": "chat-13",
+      "question": "Anal SCC measuring exactly 5 cm",
+      "answer": "T2"
+    },
+    {
+      "key": "chat-14",
+      "question": "Anal SCC measuring 6 cm",
+      "answer": "T3"
+    },
+    {
+      "key": "chat-15",
+      "question": "Anal SCC measuring 1 cm with direct vaginal invasion",
+      "answer": "T4"
+    },
+    {
+      "key": "chat-16",
+      "question": "Anal SCC measuring 3 cm with external sphincter invasion alone",
+      "answer": "T2"
+    },
+    {
+      "key": "chat-17",
+      "question": "Colon cancer T3N0M0: stage and treatment?",
+      "answer": "IIA — colectomy; chemotherapy only when indicated by risk and tumor biology."
+    },
+    {
+      "key": "chat-18",
+      "question": "Colon cancer T2N1aM0: stage and treatment?",
+      "answer": "IIIA — colectomy + adjuvant systemic therapy."
+    },
+    {
+      "key": "chat-19",
+      "question": "Colon cancer with peritoneal metastases: M stage?",
+      "answer": "M1c — stage IVC."
+    },
+    {
+      "key": "chat-20",
+      "question": "Rectal cancer invading mesorectal fat with positive regional nodes: treatment?",
+      "answer": "Generally neoadjuvant therapy (often TNT), followed by appropriate surgery."
+    },
+    {
+      "key": "chat-21",
+      "question": "Three positive nodes in an esophageal cancer?",
+      "answer": "N2."
+    },
+    {
+      "key": "chat-22",
+      "question": "Three positive nodes in a colon cancer?",
+      "answer": "N1b."
+    },
+    {
+      "key": "chat-23",
+      "question": "Three positive nodes in a small bowel cancer?",
+      "answer": "N2."
+    },
+    {
+      "key": "chat-24",
+      "question": "Six positive nodes in a gastric cancer?",
+      "answer": "N2."
+    },
+    {
+      "key": "chat-25",
+      "question": "Sixteen positive nodes in a gastric cancer?",
+      "answer": "N3b."
+    },
+    {
+      "key": "chat-26",
+      "question": "Gallbladder cancer with four positive nodes and no distant metastases?",
+      "answer": "N2, stage IVB."
+    },
+    {
+      "key": "chat-27",
+      "question": "Gallbladder carcinoma invading muscular layer: operation?",
+      "answer": "T1b — generally extended cholecystectomy."
+    },
+    {
+      "key": "chat-28",
+      "question": "T1a gallbladder carcinoma: operation?",
+      "answer": "Simple cholecystectomy."
+    },
+    {
+      "key": "chat-29",
+      "question": "Gastric cancer with positive peritoneal cytology but no visible implants?",
+      "answer": "M1 — metastatic disease."
+    },
+    {
+      "key": "chat-30",
+      "question": "Gastric cancer cT3N0M0: treatment?",
+      "answer": "Generally perioperative systemic therapy followed by oncologic gastrectomy if resectable."
+    },
+    {
+      "key": "chat-31",
+      "question": "Anal SCC measuring 3 cm with positive inguinal nodes: TNM and stage?",
+      "answer": "T2N1aM0, stage IIB under AJCC version 9."
+    },
+    {
+      "key": "chat-32",
+      "question": "Anal canal SCC T3N0M0: treatment?",
+      "answer": "Definitive chemoradiation with 5-FU/mitomycin and radiation."
+    },
+    {
+      "key": "chat-33",
+      "question": "Localized anal SCC recurring after definitive chemoradiation: treatment?",
+      "answer": "Salvage APR if resectable."
+    },
+    {
+      "key": "chat-34",
+      "question": "Stage III colon cancer with T4 or N2 disease: usual chemotherapy duration?",
+      "answer": "Generally six months."
+    },
+    {
+      "key": "chat-35",
+      "question": "Rectal cancer cT2N0M0: traditional treatment?",
+      "answer": "Radical resection with appropriate mesorectal excision."
+    },
+    {
+      "key": "chat-36",
+      "question": "A favorable cT1N0 rectal cancer measuring 2 cm: possible organ-preserving treatment?",
+      "answer": "Local excision via an appropriate transanal approach."
     }
   ],
   "photos": [
@@ -80,5 +260,34 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 1,
+  "source_status": "Visible chat sections restored in original order; diagrams implemented as web schematics, not pixel-identical originals. Clinical caveats from prior Atlas retained.",
+  "primaryRows": [
+    {
+      "cue": "M2",
+      "meaning": "Five organs: muscularis propria = T2"
+    },
+    {
+      "cue": "ES · SB · CR",
+      "meaning": "ES splits · SB shares · CR waits"
+    },
+    {
+      "cue": "GB skips",
+      "meaning": "Muscle 1b · beyond 2 · serosa 3"
+    },
+    {
+      "cue": "Anal 2–5",
+      "meaning": "Size, then adjacent organ invasion"
+    },
+    {
+      "cue": "2–6 / 3 / 2",
+      "meaning": "Regional node count patterns"
+    },
+    {
+      "cue": "Before / After / Instead",
+      "meaning": "ES–ST–RE / SB–CO–GB / anal SCC"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

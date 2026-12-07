@@ -1,9 +1,9 @@
 {
   "id": "35",
-  "title": "Pectoral nerve innervation",
+  "title": "Pectoral nerves",
   "cat": "Anatomy",
-  "cue": "Medial = Major + Minor",
-  "body": "Medial pectoral nerve supplies both pectoralis minor and major; lateral pectoral nerve primarily supplies pectoralis major. Named for cords of brachial plexus, not physical medial/lateral position.",
+  "cue": "Medial → Major & Minor; Lateral → Major",
+  "body": "## Original mnemonic — board transcription / reading\nMedial pectoral nerve → pectoralis major + minor.\nLateral pectoral nerve → pectoralis major.\n## Teaching explanation and clinical distinctions\nMedial pectoral nerve supplies both pectoralis minor and major; lateral pectoral nerve primarily supplies pectoralis major. Named for cords of brachial plexus, not physical medial/lateral position.",
   "qa": [
     {
       "question": "Medial pectoral nerve supplies?",
@@ -26,5 +26,19 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 35,
+  "original_cue_text": "Medial pectoral nerve → pectoralis major + minor.\nLateral pectoral nerve → pectoralis major.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "Medial",
+      "meaning": "Pectoralis major + minor"
+    },
+    {
+      "cue": "Lateral",
+      "meaning": "Primarily pectoralis major"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

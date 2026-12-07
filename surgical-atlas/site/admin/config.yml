@@ -86,3 +86,31 @@ collections:
     name: references
     widget: list
     required: false
+
+  - label: Source fidelity status
+    name: source_status
+    widget: text
+    required: false
+  - label: Original cue transcription
+    name: original_cue_text
+    widget: text
+    required: false
+  - label: Chat position
+    name: chat_position
+    widget: number
+    required: false
+
+  - label: Polished mnemonic visual rows
+    name: primaryRows
+    widget: list
+    fields:
+    - label: Memory cue
+      name: cue
+      widget: string
+    - label: Meaning
+      name: meaning
+      widget: text
+  - label: Visual fidelity
+    name: visual_status
+    widget: text
+    required: false

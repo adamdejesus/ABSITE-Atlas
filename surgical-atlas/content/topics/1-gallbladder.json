@@ -2,7 +2,7 @@
   "id": "1-gallbladder",
   "title": "Gallbladder cancer",
   "cat": "Oncology",
-  "cue": "GB skips · A Alone, B Bigger · A Away, B Beside",
+  "cue": "A Alone, B Bigger operation",
   "body": "## Wall and T stage\nNo muscularis mucosae or submucosa. Tis epithelial; T1a lamina propria; T1b muscle; T2 perimuscular CT (a peritoneal, b hepatic; no liver invasion); T3 serosal perforation, direct liver invasion and/or one adjacent extrahepatic organ; T4 main portal vein, hepatic artery or ≥2 extrahepatic organs/structures.\n## Stage groups (M0, AJCC 8)\n@T|T|N0|N1 (1–3)|N2 (≥4)\nT1a/b|I|IIIB|IVB\nT2a|IIA|IIIB|IVB\nT2b|IIB|IIIB|IVB\nT3|IIIA|IIIB|IVB\nT4|IVA|IVA|IVB\n@end\nTis N0 M0 stage 0. M1 = IVB. T3 is III; N2 is IV.\n## Operation — A Alone, B Bigger\nTis/T1a simple cholecystectomy. T1b/T2 and selected resectable T3 extended cholecystectomy: hepatic bed wedge or IVb/V resection + regional portal lymphadenectomy. Incidental T1b+ after cholecystectomy merits completion-resection evaluation. CBD resection only when needed for margin clearance. T4 usually systemic therapy; selected R0 resection may be considered. Adjuvant capecitabine for 6 months is standard in appropriate resected biliary tract cancer beyond very early disease. Advanced disease: gemcitabine/cisplatin + durvalumab.",
   "qa": [
     {
@@ -58,5 +58,34 @@
   "parent": "1",
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 46,
+  "source_status": "Visible chat treatment mnemonic restored; existing organ-specific teaching notes retained. Not a verbatim copy of every paragraph.",
+  "primaryRows": [
+    {
+      "cue": "A Alone",
+      "meaning": "T1a → simple cholecystectomy"
+    },
+    {
+      "cue": "B Bigger",
+      "meaning": "T1b+ → extended resection when feasible"
+    },
+    {
+      "cue": "T2a Away",
+      "meaning": "Peritoneal side"
+    },
+    {
+      "cue": "T2b Beside",
+      "meaning": "Hepatic side, without direct liver invasion"
+    },
+    {
+      "cue": "T3",
+      "meaning": "Direct liver / serosal breach / one adjacent organ"
+    },
+    {
+      "cue": "N2",
+      "meaning": "≥4 positive nodes → IVB"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

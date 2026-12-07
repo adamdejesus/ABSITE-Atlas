@@ -1,9 +1,9 @@
 {
   "id": "24",
-  "title": "Esophageal surgical approaches",
+  "title": "Esoph surg approach",
   "cat": "Anatomy",
-  "cue": "March: Left – Right – Left",
-  "body": "@T|Region|Classic exposure\nCervical|Left neck\nUpper / middle thoracic|Right chest\nDistal thoracic|Left chest\n@end\nThis is a classical exposure mnemonic, not a universal rule for modern esophagectomy or perforation management. Distal cancers may be resected via right transthoracic Ivor Lewis or other approaches depending on indication. LARP for vagus orientation.",
+  "cue": "LRL — March left, right, left",
+  "body": "## Original mnemonic — board transcription / reading\nLeft — Cervical\nRight — Upper\nLeft — Lower\n## Teaching explanation and clinical distinctions\n@T|Region|Classic exposure\nCervical|Left neck\nUpper / middle thoracic|Right chest\nDistal thoracic|Left chest\n@end\nThis is a classical exposure mnemonic, not a universal rule for modern esophagectomy or perforation management. Distal cancers may be resected via right transthoracic Ivor Lewis or other approaches depending on indication. LARP for vagus orientation.",
   "qa": [
     {
       "question": "Classic cervical esophageal exposure?",
@@ -38,5 +38,27 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 24,
+  "original_cue_text": "Left — Cervical\nRight — Upper\nLeft — Lower",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "LEFT",
+      "meaning": "Cervical esophagus"
+    },
+    {
+      "cue": "RIGHT",
+      "meaning": "Upper / middle thoracic esophagus"
+    },
+    {
+      "cue": "LEFT",
+      "meaning": "Distal thoracic esophagus"
+    },
+    {
+      "cue": "March LRL",
+      "meaning": "Classical exposure rule, not a universal operative approach"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

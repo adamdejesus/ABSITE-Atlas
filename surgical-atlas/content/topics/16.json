@@ -1,9 +1,9 @@
 {
   "id": "16",
-  "title": "Congenital adrenal hyperplasia",
+  "title": "CAH",
   "cat": "Endocrine",
-  "cue": "A–T digit grid: 21, 17, 11",
-  "body": "@T|Deficiency|A (mineralocorticoid activity)|T (androgen activity)|BP\n21-hydroxylase|2 (normal/low)|1 ↑|Normal/low\n17α-hydroxylase|1 ↑|7 ↓|High\n11β-hydroxylase|1 ↑|1 ↑|High\n@end\nThe digit 1 indicates increased activity in its column. 21 and 11 cause androgen excess/virilization; 17 causes androgen deficiency. Important correction: elevated BP in 11β and 17α deficiency is driven primarily by DOC, with aldosterone typically suppressed, not elevated. A = aldosterone-like activity, not serum aldosterone.",
+  "cue": "A | T — 21 / 17 / 11",
+  "body": "## Original mnemonic — board transcription / reading\n21: high testosterone / virilization.\n17: mineralocorticoid activity, hypertension, low androgen activity.\n11: mineralocorticoid activity, hypertension, virilization.\n## Teaching explanation and clinical distinctions\n@T|Deficiency|A (mineralocorticoid activity)|T (androgen activity)|BP\n21-hydroxylase|2 (normal/low)|1 ↑|Normal/low\n17α-hydroxylase|1 ↑|7 ↓|High\n11β-hydroxylase|1 ↑|1 ↑|High\n@end\nThe digit 1 indicates increased activity in its column. 21 and 11 cause androgen excess/virilization; 17 causes androgen deficiency. Important correction: elevated BP in 11β and 17α deficiency is driven primarily by DOC, with aldosterone typically suppressed, not elevated. A = aldosterone-like activity, not serum aldosterone.",
   "qa": [
     {
       "question": "21-hydroxylase deficiency: BP and androgens?",
@@ -37,5 +37,23 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 16,
+  "original_cue_text": "21: high testosterone / virilization.\n17: mineralocorticoid activity, hypertension, low androgen activity.\n11: mineralocorticoid activity, hypertension, virilization.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "21",
+      "meaning": "Androgens ↑; mineralocorticoids low/variable"
+    },
+    {
+      "cue": "17",
+      "meaning": "Mineralocorticoid activity ↑; androgens ↓"
+    },
+    {
+      "cue": "11",
+      "meaning": "Mineralocorticoid activity ↑; androgens ↑"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

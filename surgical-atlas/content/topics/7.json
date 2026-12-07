@@ -1,9 +1,9 @@
 {
   "id": "7",
-  "title": "Pancreatic neuroendocrine tumor locations",
+  "title": "PNET location",
   "cat": "Endocrine",
-  "cue": "G → backward G · Sideways I / V",
-  "body": "@T|Visual cue|Tumor|Typical location\nG at head|Gastrinoma|Duodenum / pancreatic head\nS inside G|Somatostatinoma|Pancreatic head / duodenum\nSideways I|Insulinoma|Throughout pancreas\nSideways V|VIPoma|Predominantly body/tail (often tail)\nBackward G|Glucagonoma|Body/tail\n@end\nGastrinoma triangle: cystic duct–CBD junction, pancreatic neck/body junction, second/third duodenal junction. Many gastrinomas are duodenal, particularly in MEN1. Insulinomas can be anywhere throughout pancreas. The drawn locations are tendencies, not rules for localization.",
+  "cue": "G → sideways I → sideways V → backward G",
+  "body": "## Original mnemonic — board transcription / reading\nHead = Gastrinoma; triangle: cystic duct/CBD, neck of pancreas, D2/D3. Somatostatinoma.\nSideways I = Insulinoma.\nSideways V = VIPoma.\nBackward G = Glucagonoma.\n## Teaching explanation and clinical distinctions\n@T|Visual cue|Tumor|Typical location\nG at head|Gastrinoma|Duodenum / pancreatic head\nS inside G|Somatostatinoma|Pancreatic head / duodenum\nSideways I|Insulinoma|Throughout pancreas\nSideways V|VIPoma|Predominantly body/tail (often tail)\nBackward G|Glucagonoma|Body/tail\n@end\nGastrinoma triangle: cystic duct–CBD junction, pancreatic neck/body junction, second/third duodenal junction. Many gastrinomas are duodenal, particularly in MEN1. Insulinomas can be anywhere throughout pancreas. The drawn locations are tendencies, not rules for localization.",
   "qa": [
     {
       "question": "Where do gastrinomas commonly arise?",
@@ -42,5 +42,31 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 7,
+  "original_cue_text": "Head = Gastrinoma; triangle: cystic duct/CBD, neck of pancreas, D2/D3. Somatostatinoma.\nSideways I = Insulinoma.\nSideways V = VIPoma.\nBackward G = Glucagonoma.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "G · head",
+      "meaning": "Gastrinoma: duodenum / pancreatic head"
+    },
+    {
+      "cue": "S · head",
+      "meaning": "Somatostatinoma: head / duodenum"
+    },
+    {
+      "cue": "Sideways I",
+      "meaning": "Insulinoma: throughout pancreas"
+    },
+    {
+      "cue": "Sideways V",
+      "meaning": "VIPoma: predominantly body/tail"
+    },
+    {
+      "cue": "Backward G",
+      "meaning": "Glucagonoma: body/tail"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

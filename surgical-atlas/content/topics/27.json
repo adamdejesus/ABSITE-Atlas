@@ -1,9 +1,9 @@
 {
   "id": "27",
-  "title": "Crohn’s disease",
+  "title": "CDz — GUTS",
   "cat": "GI / HPB",
   "cue": "GUTS",
-  "body": "Granulomas (noncaseating, not always present); Ulceration; Transmural inflammation; Skip lesions. Transmural inflammation explains fistulas, fibrosis, strictures and abscesses. Distinguish from typically continuous mucosal ulcerative colitis.",
+  "body": "## Original mnemonic — board transcription / reading\nGranulomas\nUlcerations\nTransmural (fistula, fibrosis, stricture)\nSkip lesions\n## Teaching explanation and clinical distinctions\nGranulomas (noncaseating, not always present); Ulceration; Transmural inflammation; Skip lesions. Transmural inflammation explains fistulas, fibrosis, strictures and abscesses. Distinguish from typically continuous mucosal ulcerative colitis.",
   "qa": [
     {
       "question": "Expand GUTS.",
@@ -32,5 +32,27 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 27,
+  "original_cue_text": "Granulomas\nUlcerations\nTransmural (fistula, fibrosis, stricture)\nSkip lesions",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "G",
+      "meaning": "Granulomas"
+    },
+    {
+      "cue": "U",
+      "meaning": "Ulcerations"
+    },
+    {
+      "cue": "T",
+      "meaning": "Transmural → fistula, fibrosis, stricture"
+    },
+    {
+      "cue": "S",
+      "meaning": "Skip lesions"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

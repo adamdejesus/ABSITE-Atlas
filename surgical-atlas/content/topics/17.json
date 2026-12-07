@@ -1,9 +1,9 @@
 {
   "id": "17",
-  "title": "Pheochromocytoma preparation",
+  "title": "Pheo — Phirst, Phull",
   "cat": "Endocrine",
-  "cue": "Phirst — Phull",
-  "body": "Phirst: alpha blockade first (phenoxybenzamine or selective α1 blockade). Phull: restore intravascular volume with appropriate salt/fluid intake. Beta blocker only after adequate alpha blockade when needed for tachycardia. Never initiate beta blockade first because unopposed alpha effects may trigger severe hypertension. Coordinate surgery and endocrine/anesthesia evaluation.",
+  "cue": "Phirst · Phull",
+  "body": "## Original mnemonic — board transcription / reading\nPhirst — alpha blockade first.\nPhull — increase intravascular volume.\n## Teaching explanation and clinical distinctions\nPhirst: alpha blockade first (phenoxybenzamine or selective α1 blockade). Phull: restore intravascular volume with appropriate salt/fluid intake. Beta blocker only after adequate alpha blockade when needed for tachycardia. Never initiate beta blockade first because unopposed alpha effects may trigger severe hypertension. Coordinate surgery and endocrine/anesthesia evaluation.",
   "qa": [
     {
       "question": "What does Phirst mean?",
@@ -37,5 +37,23 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 17,
+  "original_cue_text": "Phirst — alpha blockade first.\nPhull — increase intravascular volume.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "Phirst",
+      "meaning": "Alpha blockade first"
+    },
+    {
+      "cue": "Phull",
+      "meaning": "Restore intravascular volume"
+    },
+    {
+      "cue": "Then β",
+      "meaning": "Beta blockade only after adequate alpha blockade, if needed"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

@@ -1,9 +1,9 @@
 {
   "id": "31",
-  "title": "Tetralogy of Fallot",
+  "title": "TOF",
   "cat": "Pediatrics",
   "cue": "PROVe",
-  "body": "Pulmonary stenosis / RV outflow tract obstruction; Right ventricular hypertrophy; Overriding aorta; Ventricular septal defect. Degree of RVOT obstruction drives right-to-left shunting and cyanosis.",
+  "body": "## Original mnemonic — board transcription / reading\nPulmonic stenosis\nRVH\nOverriding aorta\nVSD\n## Teaching explanation and clinical distinctions\nPulmonary stenosis / RV outflow tract obstruction; Right ventricular hypertrophy; Overriding aorta; Ventricular septal defect. Degree of RVOT obstruction drives right-to-left shunting and cyanosis.",
   "qa": [
     {
       "question": "Expand PROVe.",
@@ -27,5 +27,27 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 31,
+  "original_cue_text": "Pulmonic stenosis\nRVH\nOverriding aorta\nVSD",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "P",
+      "meaning": "Pulmonary stenosis / RVOT obstruction"
+    },
+    {
+      "cue": "R",
+      "meaning": "Right ventricular hypertrophy"
+    },
+    {
+      "cue": "O",
+      "meaning": "Overriding aorta"
+    },
+    {
+      "cue": "V",
+      "meaning": "Ventricular septal defect"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

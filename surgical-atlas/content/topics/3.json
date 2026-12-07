@@ -1,9 +1,9 @@
 {
   "id": "3",
-  "title": "Thoracic outlet anatomy",
+  "title": "Thoracic outlet",
   "cat": "Anatomy",
   "cue": "Veins Pass Anteriorly, Arteries Behind Muscle",
-  "body": "## Anterior → posterior\n@T|Cue|Structure\nV — Veins|Subclavian vein\nP — Pass|Phrenic nerve\nA — Anteriorly|Anterior scalene\nA — Arteries|Subclavian artery\nB — Behind|Brachial plexus\nM — Muscle|Middle scalene\n@end\nVein travels anterior to anterior scalene. Phrenic nerve lies on its anterior surface, running lateral to medial as it descends. Artery and plexus pass between anterior and middle scalenes above first rib. Neurogenic TOS = brachial plexus; venous = subclavian vein; arterial = subclavian artery.",
+  "body": "## Original mnemonic — board transcription / reading\nV — Subclavian vein\nP — Phrenic nerve (lateral → medial)\nA — Anterior scalene\nA — Subclavian artery\nB — Brachial plexus\nM — Middle scalene\n## Teaching explanation and clinical distinctions\n## Anterior → posterior\n@T|Cue|Structure\nV — Veins|Subclavian vein\nP — Pass|Phrenic nerve\nA — Anteriorly|Anterior scalene\nA — Arteries|Subclavian artery\nB — Behind|Brachial plexus\nM — Muscle|Middle scalene\n@end\nVein travels anterior to anterior scalene. Phrenic nerve lies on its anterior surface, running lateral to medial as it descends. Artery and plexus pass between anterior and middle scalenes above first rib. Neurogenic TOS = brachial plexus; venous = subclavian vein; arterial = subclavian artery.",
   "qa": [
     {
       "question": "What passes anterior to the anterior scalene?",
@@ -43,5 +43,35 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 3,
+  "original_cue_text": "V — Subclavian vein\nP — Phrenic nerve (lateral → medial)\nA — Anterior scalene\nA — Subclavian artery\nB — Brachial plexus\nM — Middle scalene",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "V · Veins",
+      "meaning": "Subclavian vein"
+    },
+    {
+      "cue": "P · Pass",
+      "meaning": "Phrenic nerve"
+    },
+    {
+      "cue": "A · Anteriorly",
+      "meaning": "Anterior scalene"
+    },
+    {
+      "cue": "A · Arteries",
+      "meaning": "Subclavian artery"
+    },
+    {
+      "cue": "B · Behind",
+      "meaning": "Brachial plexus"
+    },
+    {
+      "cue": "M · Muscle",
+      "meaning": "Middle scalene"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

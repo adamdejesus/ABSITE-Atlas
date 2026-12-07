@@ -1,9 +1,9 @@
 {
   "id": "6",
-  "title": "Chemotherapy toxicities",
+  "title": "Chemo Tox Man",
   "cat": "Oncology",
   "cue": "Chemo Tox Man",
-  "body": "@T|Body region|Cue|Drugs|Classic toxicity\nEars / kidneys|C|Cisplatin (carboplatin less)|Ototoxicity / nephrotoxicity\nLungs|B|Bleomycin / busulfan|Pulmonary fibrosis\nArms / peripheral nerves|V|Vincristine|Peripheral neuropathy\nHeart|TD|Trastuzumab / doxorubicin|Cardiotoxicity\nBladder|Cy|Cyclophosphamide (also ifosfamide)|Hemorrhagic cystitis\nMarrow|M56|Methotrexate / 5-FU / 6-MP|Myelosuppression\n@end\nCarboplatin especially thrombocytopenia/myelosuppression. MESNA binds acrolein in urine to help prevent cystitis with ifosfamide and high-dose cyclophosphamide. Oxaliplatin neuropathy/cold sensitivity; taxanes neuropathy/myelosuppression; fluoropyrimidines mucositis/diarrhea/myelosuppression. See GI regimen family for FLOT, FOLFOX and CAPOX.",
+  "body": "## Original mnemonic — board transcription / reading\nC — Cisplatin / carboplatin: ears and kidneys.\nB — Bleomycin / busulfan: pulmonary fibrosis.\nV — Vincristine: peripheral neuropathy.\nT/D — Trastuzumab / doxorubicin: cardiotoxicity.\nCyclophosphamide: hemorrhagic cystitis.\nM / 5 / 6 — Methotrexate, 5-FU, 6-MP: myelosuppression.\n## Teaching explanation and clinical distinctions\n@T|Body region|Cue|Drugs|Classic toxicity\nEars / kidneys|C|Cisplatin (carboplatin less)|Ototoxicity / nephrotoxicity\nLungs|B|Bleomycin / busulfan|Pulmonary fibrosis\nArms / peripheral nerves|V|Vincristine|Peripheral neuropathy\nHeart|TD|Trastuzumab / doxorubicin|Cardiotoxicity\nBladder|Cy|Cyclophosphamide (also ifosfamide)|Hemorrhagic cystitis\nMarrow|M56|Methotrexate / 5-FU / 6-MP|Myelosuppression\n@end\nCarboplatin especially thrombocytopenia/myelosuppression. MESNA binds acrolein in urine to help prevent cystitis with ifosfamide and high-dose cyclophosphamide. Oxaliplatin neuropathy/cold sensitivity; taxanes neuropathy/myelosuppression; fluoropyrimidines mucositis/diarrhea/myelosuppression. See GI regimen family for FLOT, FOLFOX and CAPOX.",
   "qa": [
     {
       "question": "Cisplatin major toxicities?",
@@ -52,5 +52,35 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 6,
+  "original_cue_text": "C — Cisplatin / carboplatin: ears and kidneys.\nB — Bleomycin / busulfan: pulmonary fibrosis.\nV — Vincristine: peripheral neuropathy.\nT/D — Trastuzumab / doxorubicin: cardiotoxicity.\nCyclophosphamide: hemorrhagic cystitis.\nM / 5 / 6 — Methotrexate, 5-FU, 6-MP: myelosuppression.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "C",
+      "meaning": "Cisplatin: ear and kidney toxicity"
+    },
+    {
+      "cue": "B",
+      "meaning": "Bleomycin / busulfan: lung fibrosis"
+    },
+    {
+      "cue": "V",
+      "meaning": "Vincristine: peripheral neuropathy"
+    },
+    {
+      "cue": "T / D",
+      "meaning": "Trastuzumab / doxorubicin: heart"
+    },
+    {
+      "cue": "Cy",
+      "meaning": "Cyclophosphamide: hemorrhagic cystitis"
+    },
+    {
+      "cue": "M / 5 / 6",
+      "meaning": "Methotrexate / 5-FU / 6-MP: myelosuppression"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

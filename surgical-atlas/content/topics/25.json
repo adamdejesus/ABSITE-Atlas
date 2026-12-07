@@ -1,9 +1,9 @@
 {
   "id": "25",
-  "title": "MELD score",
+  "title": "MELD — BIC",
   "cat": "GI / HPB",
   "cue": "BIC",
-  "body": "@T|Version|Inputs\nOriginal MELD|Bilirubin, INR, creatinine\nMELD-Na|BIC + sodium\nMELD 3.0|BIC + sodium, albumin, adult sex adjustment; updated coefficients/interactions\n@end\nMELD uses objective laboratory data. Current US liver transplant allocation uses MELD 3.0 in applicable candidates. It is not the same as Child–Pugh; use validated calculator for clinical scoring.",
+  "body": "## Original mnemonic — board transcription / reading\nBili\nINR\nCr\nObjective numbers.\n## Teaching explanation and clinical distinctions\n@T|Version|Inputs\nOriginal MELD|Bilirubin, INR, creatinine\nMELD-Na|BIC + sodium\nMELD 3.0|BIC + sodium, albumin, adult sex adjustment; updated coefficients/interactions\n@end\nMELD uses objective laboratory data. Current US liver transplant allocation uses MELD 3.0 in applicable candidates. It is not the same as Child–Pugh; use validated calculator for clinical scoring.",
   "qa": [
     {
       "question": "BIC?",
@@ -32,5 +32,27 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 25,
+  "original_cue_text": "Bili\nINR\nCr\nObjective numbers.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "B",
+      "meaning": "Bilirubin"
+    },
+    {
+      "cue": "I",
+      "meaning": "INR"
+    },
+    {
+      "cue": "C",
+      "meaning": "Creatinine"
+    },
+    {
+      "cue": "Modern MELD",
+      "meaning": "MELD-Na adds sodium; MELD 3.0 also uses albumin and adult sex adjustment"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

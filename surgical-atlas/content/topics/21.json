@@ -1,9 +1,9 @@
 {
   "id": "21",
-  "title": "Tibial and peroneal nerve functions",
+  "title": "TIP → PED",
   "cat": "Anatomy",
   "cue": "TIP / PED",
-  "body": "TIP = Tibial, Inversion, Plantarflexion. PED = Peroneal, Eversion, Dorsiflexion. Superficial peroneal primarily eversion; deep peroneal dorsiflexion. Tibialis anterior (deep peroneal) also contributes to inversion, so the mnemonic is not exclusive.",
+  "body": "## Original mnemonic — board transcription / reading\nTibial nerve — Inversion, Plantarflexion.\nPeroneal nerve — Eversion, Dorsiflexion.\n## Teaching explanation and clinical distinctions\nTIP = Tibial, Inversion, Plantarflexion. PED = Peroneal, Eversion, Dorsiflexion. Superficial peroneal primarily eversion; deep peroneal dorsiflexion. Tibialis anterior (deep peroneal) also contributes to inversion, so the mnemonic is not exclusive.",
   "qa": [
     {
       "question": "TIP?",
@@ -37,5 +37,23 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 21,
+  "original_cue_text": "Tibial nerve — Inversion, Plantarflexion.\nPeroneal nerve — Eversion, Dorsiflexion.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "TIP",
+      "meaning": "Tibial: inversion, plantarflexion"
+    },
+    {
+      "cue": "PED",
+      "meaning": "Peroneal: eversion, dorsiflexion"
+    },
+    {
+      "cue": "Exception",
+      "meaning": "Deep peroneal tibialis anterior also inverts"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

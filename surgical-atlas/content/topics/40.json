@@ -2,8 +2,8 @@
   "id": "40",
   "title": "Todani classification",
   "cat": "GI / HPB",
-  "cue": "I / Di / Duo / All / Bile / Cannoli",
-  "body": "@T|Type|Mnemonic / anatomy|Typical management\nI|Roman I, fusiform extrahepatic duct dilation|Cyst excision + cholecystectomy + biliary reconstruction\nII|Di, true extrahepatic diverticulum|Diverticulectomy ± duct repair\nIII|Three / Duo, intraduodenal choledochocele|Endoscopic sphincterotomy/unroofing in appropriate cases\nIVA|A = ALL ducts (intra + extrahepatic)|Extrahepatic excision + reconstruction ± liver resection\nIVB|B = Bile duct (multiple extrahepatic only)|Extrahepatic excision + reconstruction\nV|Caroli disease, stuffed cannoli liver (intrahepatic)|Localized liver resection, selected diffuse disease transplant\n@end\nRoux-en-Y hepaticojejunostomy common; hepaticoduodenostomy possible in selected cases. Caroli syndrome = Caroli disease + congenital hepatic fibrosis. Classic association ARPKD, PKHD1 (not PKD1 as original notebook said). Cysts carry risks of cholangitis, stones and malignancy.",
+  "cue": "I / Di / Three-Duo / ALL / Bile duct / Caroli",
+  "body": "## Original mnemonic — board transcription / reading\nI — fusiform CBD dilation.\nII — Di, true diverticulum.\nIII — Three-Duo, choledochocele.\nIVA — ALL ducts (extra/intrahepatic).\nIVB — Bile duct (extrahepatic). Think type I.\nV — Caroli disease, stuffed cannoli liver.\n## Teaching explanation and clinical distinctions\n@T|Type|Mnemonic / anatomy|Typical management\nI|Roman I, fusiform extrahepatic duct dilation|Cyst excision + cholecystectomy + biliary reconstruction\nII|Di, true extrahepatic diverticulum|Diverticulectomy ± duct repair\nIII|Three / Duo, intraduodenal choledochocele|Endoscopic sphincterotomy/unroofing in appropriate cases\nIVA|A = ALL ducts (intra + extrahepatic)|Extrahepatic excision + reconstruction ± liver resection\nIVB|B = Bile duct (multiple extrahepatic only)|Extrahepatic excision + reconstruction\nV|Caroli disease, stuffed cannoli liver (intrahepatic)|Localized liver resection, selected diffuse disease transplant\n@end\nRoux-en-Y hepaticojejunostomy common; hepaticoduodenostomy possible in selected cases. Caroli syndrome = Caroli disease + congenital hepatic fibrosis. Classic association ARPKD, PKHD1 (not PKD1 as original notebook said). Cysts carry risks of cholangitis, stones and malignancy.",
   "qa": [
     {
       "question": "Type I morphology?",
@@ -52,5 +52,35 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 40,
+  "original_cue_text": "I — fusiform CBD dilation.\nII — Di, true diverticulum.\nIII — Three-Duo, choledochocele.\nIVA — ALL ducts (extra/intrahepatic).\nIVB — Bile duct (extrahepatic). Think type I.\nV — Caroli disease, stuffed cannoli liver.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "I",
+      "meaning": "Fusiform extrahepatic dilation"
+    },
+    {
+      "cue": "II · Di",
+      "meaning": "True diverticulum"
+    },
+    {
+      "cue": "III · Duo",
+      "meaning": "Choledochocele in duodenum"
+    },
+    {
+      "cue": "IVA · ALL",
+      "meaning": "Intra + extrahepatic"
+    },
+    {
+      "cue": "IVB · Bile",
+      "meaning": "Multiple extrahepatic"
+    },
+    {
+      "cue": "V · Cannoli",
+      "meaning": "Caroli: intrahepatic; PKHD1 association in Caroli syndrome"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

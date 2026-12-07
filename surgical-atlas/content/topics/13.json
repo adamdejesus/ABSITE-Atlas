@@ -1,9 +1,9 @@
 {
   "id": "13",
-  "title": "Tumor lysis vs refeeding syndrome",
+  "title": "Tumor lysis / Refeeding",
   "cat": "Critical care",
-  "cue": "KPMg down (refeeding) · KPU up, Ca down (TLS)",
-  "body": "@T|Lab|Tumor lysis|Refeeding\nPotassium|↑|↓\nPhosphate|↑|↓\nMagnesium|Variable|↓\nCalcium|↓|Variable\nUric acid|↑|Not defining\n@end\nTumor lysis releases intracellular solutes and nucleic acid metabolites; phosphate binds calcium. Refeeding insulin drives K, P, Mg into cells, with increased thiamine demand. Original board listed high Mg for TLS; this is not a diagnostic hallmark. Clinical prevention/treatment depends on risk, renal function, electrolytes and nutrition.",
+  "cue": "Tumor lysis: hyper K/P/uric acid · Refeeding: hypo K/P/Mg",
+  "body": "## Original mnemonic — board transcription / reading\nTumor lysis: hyperkalemia, hyperphosphatemia, hyperuricemia.\nRefeeding: hypo K, P, Mg.\nSee the teaching notes for the calcium distinction and correction.\n## Teaching explanation and clinical distinctions\n@T|Lab|Tumor lysis|Refeeding\nPotassium|↑|↓\nPhosphate|↑|↓\nMagnesium|Variable|↓\nCalcium|↓|Variable\nUric acid|↑|Not defining\n@end\nTumor lysis releases intracellular solutes and nucleic acid metabolites; phosphate binds calcium. Refeeding insulin drives K, P, Mg into cells, with increased thiamine demand. Original board listed high Mg for TLS; this is not a diagnostic hallmark. Clinical prevention/treatment depends on risk, renal function, electrolytes and nutrition.",
   "qa": [
     {
       "question": "Classic four TLS abnormalities?",
@@ -42,5 +42,23 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 13,
+  "original_cue_text": "Tumor lysis: hyperkalemia, hyperphosphatemia, hyperuricemia.\nRefeeding: hypo K, P, Mg.\nSee the teaching notes for the calcium distinction and correction.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "Tumor lysis",
+      "meaning": "↑ K, ↑ phosphate, ↑ uric acid; ↓ calcium"
+    },
+    {
+      "cue": "Refeeding",
+      "meaning": "↓ K, ↓ phosphate, ↓ Mg"
+    },
+    {
+      "cue": "Distinction",
+      "meaning": "Tumor lysis releases intracellular contents; refeeding shifts them into cells"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

@@ -2,7 +2,7 @@
   "id": "1-stomach",
   "title": "Gastric cancer",
   "cat": "Oncology",
-  "cue": "2–6–15 · T1a Endoscopy, T1b Excision, T2+ Therapy first",
+  "cue": "T1a Endoscopy, T1b Excision, T2+ Therapy first",
   "body": "## T / N / M\nTis intraepithelial; T1a lamina propria/muscularis mucosae; T1b submucosa; T2 muscularis propria; T3 subserosa; T4a serosa; T4b adjacent organs. N1 1–2; N2 3–6; N3a 7–15; N3b ≥16. Positive peritoneal cytology = M1.\n## Gastric pathologic stage (AJCC 8, M0)\n@T|T|N0|N1|N2|N3a|N3b\nT1|IA|IB|IIA|IIB|IIIB\nT2|IB|IIA|IIB|IIIA|IIIB\nT3|IIA|IIB|IIIA|IIIB|IIIC\nT4a|IIB|IIIA|IIIA|IIIB|IIIC\nT4b|IIIA|IIIB|IIIB|IIIC|IIIC\n@end\nTis N0 M0 = 0; M1 = IV. This is pTNM after primary resection; do not use the table as cTNM/ypTNM.\n## Treatment\n@T|Stage|Typical pathway\nFavorable Tis / T1a|Endoscopic resection (often ESD)\nUnfavorable T1a / T1b|Gastrectomy + lymphadenectomy\ncT2–4 or N+|Perioperative systemic therapy + gastrectomy when resectable\nUnresectable / M1|Systemic therapy ± palliation\n@end\nSubtotal vs total depends on location and margins. D2 lymphadenectomy for locally advanced resectable tumors. Staging laparoscopy/washings in appropriate locally advanced cases. FDA approved perioperative durvalumab + FLOT followed by durvalumab on Nov 25, 2025 for resectable gastric/GEJ adenocarcinoma. Individualize using tumor biology and clinical status.",
   "qa": [
     {
@@ -46,5 +46,30 @@
   "parent": "1",
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 42,
+  "source_status": "Visible chat treatment mnemonic restored; existing organ-specific teaching notes retained. Not a verbatim copy of every paragraph.",
+  "primaryRows": [
+    {
+      "cue": "T1a",
+      "meaning": "Favorable mucosal lesion → ESD"
+    },
+    {
+      "cue": "T1b",
+      "meaning": "Gastrectomy + lymphadenectomy"
+    },
+    {
+      "cue": "T2+ / N+",
+      "meaning": "Perioperative systemic therapy if resectable"
+    },
+    {
+      "cue": "2–6–15",
+      "meaning": "N-category upper limits"
+    },
+    {
+      "cue": "M1",
+      "meaning": "Distant metastasis or positive peritoneal cytology"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

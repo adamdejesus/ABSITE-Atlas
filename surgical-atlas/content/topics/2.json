@@ -1,9 +1,9 @@
 {
   "id": "2",
-  "title": "Siewert–Stein classification",
+  "title": "Siewert–Stein GEJ tumors",
   "cat": "Oncology",
   "cue": "5–1–0–2–5",
-  "body": "## Tumor epicenter relative to GEJ\n@T|Type|Epicenter|Classic operation\nI|1–5 cm above|Esophagectomy\nII|1 cm above to 2 cm below|Esophagectomy or gastrectomy-based resection\nIII|2–5 cm below|Gastrectomy + distal esophagus and D2 nodes\n@end\nI distal esophageal; II true cardia/GEJ; III subcardial gastric adenocarcinoma. Type II approach depends on tumor extension, achievable margins and nodal drainage. Siewert classification is an anatomic location system, not TNM. AJCC 8: tumors involving GEJ with epicenter ≤2 cm into proximal stomach staged as esophageal, >2 cm staged as gastric.",
+  "body": "## Original mnemonic — board transcription / reading\nType I: 1–5 cm above GEJ.\nType II: 1 cm above to 2 cm below GEJ.\nType III: 2–5 cm below GEJ.\n## Teaching explanation and clinical distinctions\n## Tumor epicenter relative to GEJ\n@T|Type|Epicenter|Classic operation\nI|1–5 cm above|Esophagectomy\nII|1 cm above to 2 cm below|Esophagectomy or gastrectomy-based resection\nIII|2–5 cm below|Gastrectomy + distal esophagus and D2 nodes\n@end\nI distal esophageal; II true cardia/GEJ; III subcardial gastric adenocarcinoma. Type II approach depends on tumor extension, achievable margins and nodal drainage. Siewert classification is an anatomic location system, not TNM. AJCC 8: tumors involving GEJ with epicenter ≤2 cm into proximal stomach staged as esophageal, >2 cm staged as gastric.",
   "qa": [
     {
       "question": "What is Siewert I?",
@@ -44,5 +44,23 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 2,
+  "original_cue_text": "Type I: 1–5 cm above GEJ.\nType II: 1 cm above to 2 cm below GEJ.\nType III: 2–5 cm below GEJ.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "I · ABOVE",
+      "meaning": "1–5 cm above GEJ"
+    },
+    {
+      "cue": "II · AT",
+      "meaning": "1 cm above to 2 cm below GEJ"
+    },
+    {
+      "cue": "III · BELOW",
+      "meaning": "2–5 cm below GEJ"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

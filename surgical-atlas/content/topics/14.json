@@ -3,7 +3,7 @@
   "title": "Splenectomy vaccines",
   "cat": "Immunology",
   "cue": "SHiN",
-  "body": "@T|Cue|Encapsulated organism|Vaccine\nS|Streptococcus pneumoniae|Pneumococcal\nHi|Haemophilus influenzae type b|Hib\nN|Neisseria meningitidis|MenACWY and MenB\n@end\nAsplenia increases risk from encapsulated organisms. Elective vaccination ideally ≥14 days before splenectomy; after urgent splenectomy follow local/CDC timing and prior vaccination history. Annual influenza and routine immunizations also matter.",
+  "body": "## Original mnemonic — board transcription / reading\nS — Strep pneumoniae\nHi — Haemophilus influenzae\nN — Neisseria meningitidis\nEncapsulated organisms.\n## Teaching explanation and clinical distinctions\n@T|Cue|Encapsulated organism|Vaccine\nS|Streptococcus pneumoniae|Pneumococcal\nHi|Haemophilus influenzae type b|Hib\nN|Neisseria meningitidis|MenACWY and MenB\n@end\nAsplenia increases risk from encapsulated organisms. Elective vaccination ideally ≥14 days before splenectomy; after urgent splenectomy follow local/CDC timing and prior vaccination history. Annual influenza and routine immunizations also matter.",
   "qa": [
     {
       "question": "What is SHiN?",
@@ -31,5 +31,27 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 14,
+  "original_cue_text": "S — Strep pneumoniae\nHi — Haemophilus influenzae\nN — Neisseria meningitidis\nEncapsulated organisms.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "S",
+      "meaning": "Streptococcus pneumoniae"
+    },
+    {
+      "cue": "Hi",
+      "meaning": "Haemophilus influenzae type b"
+    },
+    {
+      "cue": "N",
+      "meaning": "Neisseria meningitidis"
+    },
+    {
+      "cue": "Prevention",
+      "meaning": "Pneumococcal, Hib, MenACWY/MenB as indicated; annual influenza"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

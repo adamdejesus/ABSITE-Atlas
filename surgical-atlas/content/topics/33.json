@@ -1,9 +1,9 @@
 {
   "id": "33",
-  "title": "Parathyroid anatomy",
+  "title": "Parathyroid",
   "cat": "Endocrine",
-  "cue": "Quadrant diagram — superior lateral / inferior medial",
-  "body": "Original diagram: RLN vertical, inferior thyroid artery horizontal; superior PT superolateral and inferior PT inferomedial as a teaching schematic. More reliable surgical relationship: superior gland posterior/dorsal to RLN plane, inferior gland anterior/ventral. Superior arises fourth pharyngeal pouch; inferior third with thymus, migrates farther, more variable. Inferior thyroid artery is a key landmark and commonly provides blood supply. Gland location varies; not a fixed quadrant rule.",
+  "cue": "RLN × inferior thyroid artery",
+  "body": "## Original mnemonic — board transcription / reading\nS / I — superior / inferior; M / L — medial / lateral.\nSPT upper lateral; IPT lower medial in the drawn quadrant schematic.\n## Teaching explanation and clinical distinctions\nOriginal diagram: RLN vertical, inferior thyroid artery horizontal; superior PT superolateral and inferior PT inferomedial as a teaching schematic. More reliable surgical relationship: superior gland posterior/dorsal to RLN plane, inferior gland anterior/ventral. Superior arises fourth pharyngeal pouch; inferior third with thymus, migrates farther, more variable. Inferior thyroid artery is a key landmark and commonly provides blood supply. Gland location varies; not a fixed quadrant rule.",
   "qa": [
     {
       "question": "Superior parathyroid embryology?",
@@ -41,5 +41,23 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 33,
+  "original_cue_text": "S / I — superior / inferior; M / L — medial / lateral.\nSPT upper lateral; IPT lower medial in the drawn quadrant schematic.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "Superior",
+      "meaning": "Typically posterior to RLN plane"
+    },
+    {
+      "cue": "Inferior",
+      "meaning": "Typically anterior to RLN plane"
+    },
+    {
+      "cue": "Quadrant",
+      "meaning": "Superior-lateral / inferior-medial schematic; variable anatomy"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

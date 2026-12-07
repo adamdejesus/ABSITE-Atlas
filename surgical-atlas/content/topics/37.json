@@ -1,9 +1,9 @@
 {
   "id": "37",
-  "title": "Femoral triangle anatomy",
+  "title": "Femoral anatomy",
   "cat": "Anatomy",
-  "cue": "LEVAN (medial → lateral)",
-  "body": "Lymphatics, Empty space/femoral canal, Vein, Artery, Nerve. Femoral sheath contains artery, vein and canal (lymphatics/potential space within canal); femoral nerve is outside sheath. Reverse order lateral to medial = NAVEL.",
+  "cue": "LEVAN / NAVEL",
+  "body": "## Original mnemonic — board transcription / reading\nLymphatics · Empty space · Vein · Artery · Nerve.\nMedial to lateral = LEVAN; lateral to medial = NAVEL.\n## Teaching explanation and clinical distinctions\nLymphatics, Empty space/femoral canal, Vein, Artery, Nerve. Femoral sheath contains artery, vein and canal (lymphatics/potential space within canal); femoral nerve is outside sheath. Reverse order lateral to medial = NAVEL.",
   "qa": [
     {
       "question": "Expand LEVAN medial to lateral.",
@@ -33,5 +33,31 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 37,
+  "original_cue_text": "Lymphatics · Empty space · Vein · Artery · Nerve.\nMedial to lateral = LEVAN; lateral to medial = NAVEL.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "N",
+      "meaning": "Nerve — outside femoral sheath"
+    },
+    {
+      "cue": "A",
+      "meaning": "Artery"
+    },
+    {
+      "cue": "V",
+      "meaning": "Vein"
+    },
+    {
+      "cue": "E / L",
+      "meaning": "Empty space / lymphatics in femoral canal"
+    },
+    {
+      "cue": "NAVEL",
+      "meaning": "Lateral → medial; LEVAN reverses"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

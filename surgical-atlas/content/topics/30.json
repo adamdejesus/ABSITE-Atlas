@@ -1,9 +1,9 @@
 {
   "id": "30",
-  "title": "Cyanotic congenital heart disease",
+  "title": "R → L shunt",
   "cat": "Pediatrics",
   "cue": "5 T’s",
-  "body": "Tricuspid atresia; Transposition of great arteries; Total anomalous pulmonary venous return (TAPVR); Tetralogy of Fallot; Truncus arteriosus. Classically cyanotic defects; not all are simple right-to-left shunts (mixing or parallel circulation also occurs).",
+  "body": "## Original mnemonic — board transcription / reading\nTricuspid atresia\nTransposition of great arteries\nTotal anomalous pulmonary venous return (TAPVR)\nTetralogy → PROVe\nTruncus arteriosus\n## Teaching explanation and clinical distinctions\nTricuspid atresia; Transposition of great arteries; Total anomalous pulmonary venous return (TAPVR); Tetralogy of Fallot; Truncus arteriosus. Classically cyanotic defects; not all are simple right-to-left shunts (mixing or parallel circulation also occurs).",
   "qa": [
     {
       "question": "Name the 5 T’s.",
@@ -32,5 +32,31 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 30,
+  "original_cue_text": "Tricuspid atresia\nTransposition of great arteries\nTotal anomalous pulmonary venous return (TAPVR)\nTetralogy → PROVe\nTruncus arteriosus",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "T",
+      "meaning": "Tricuspid atresia"
+    },
+    {
+      "cue": "T",
+      "meaning": "Transposition of great arteries"
+    },
+    {
+      "cue": "T",
+      "meaning": "Total anomalous pulmonary venous return"
+    },
+    {
+      "cue": "T",
+      "meaning": "Tetralogy of Fallot"
+    },
+    {
+      "cue": "T",
+      "meaning": "Truncus arteriosus"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

@@ -1,9 +1,9 @@
 {
   "id": "34",
-  "title": "Hand interosseous muscles",
+  "title": "Hand interossei",
   "cat": "Anatomy",
   "cue": "PAD / DAB",
-  "body": "Palmar interossei ADduct fingers toward middle finger; Dorsal interossei ABduct away. Ulnar nerve (deep motor branch). Original handwritten expansions were reversed; acronym correct and retained.",
+  "body": "## Original mnemonic — board transcription / reading\nPalmar ADduct; Dorsal ABduct. The original board reverses the written actions; the acronym is retained with the correction.\n## Teaching explanation and clinical distinctions\nPalmar interossei ADduct fingers toward middle finger; Dorsal interossei ABduct away. Ulnar nerve (deep motor branch). Original handwritten expansions were reversed; acronym correct and retained.",
   "qa": [
     {
       "question": "PAD?",
@@ -31,5 +31,23 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 34,
+  "original_cue_text": "Palmar ADduct; Dorsal ABduct. The original board reverses the written actions; the acronym is retained with the correction.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "PAD",
+      "meaning": "Palmar ADduct"
+    },
+    {
+      "cue": "DAB",
+      "meaning": "Dorsal ABduct"
+    },
+    {
+      "cue": "Ulnar",
+      "meaning": "Deep motor branch supplies interossei"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

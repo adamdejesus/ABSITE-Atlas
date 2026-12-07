@@ -16,11 +16,12 @@ for f in (ROOT/'content/topics').glob('*.json'):
  qkeys=[str(q['key']) for q in p['qa']];assert len(set(qkeys))==len(qkeys) and all(re.fullmatch(r'[a-zA-Z0-9_-]+',k) for k in qkeys),f'Duplicate/invalid question ID: {f}'
  assert all(isinstance(q[k],str) and q[k].strip() for q in p['qa'] for k in ['question','answer']),f'Blank question or answer: {f}'
  p['qaKeys']=qkeys;p['qa']=[[q['question'],q['answer']] for q in p['qa']];p['photos']=[Path(x).name for x in p.get('photos',[]) or []];assert all(x in photos for x in p['photos']),f'Missing image: {f}'
+ assert isinstance(p.get('primaryRows'),list) and p['primaryRows'] and all(isinstance(r.get(k),str) and r[k].strip() for r in p['primaryRows'] for k in ('cue','meaning')),f'Invalid visual rows: {f}'
  p['related']=[str(x) for x in p.get('related',[]) or []];p['parent']=p.get('parent') or None;p['note']=p.get('note') or '';p['reviewed']=p.get('reviewed') or ''
  p['references']=[safe_url(x) for x in p.get('references',[]) or []];p['video']=safe_url(p['video']) if p.get('video') else ''
  pages.append(p)
 # original order, followed by new ID strings; preserve IDs rather than array indexes
-order=['1','1-esophagus','1-stomach','1-small-bowel','1-colon','1-rectum','1-gallbladder','1-anal']+[str(x) for x in range(2,41)]
+order=json.loads((ROOT/'content/chat_sequence.json').read_text())['order']
 pages.sort(key=lambda p:(order.index(p['id']) if p['id'] in order else len(order),p['id']))
 ids={p['id'] for p in pages};assert len(ids)==len(pages)
 for p in pages:

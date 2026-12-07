@@ -1,9 +1,9 @@
 {
   "id": "28",
-  "title": "Pentalogy of Cantrell",
+  "title": "Cantrell pentad",
   "cat": "Pediatrics",
   "cue": "SCOPeD",
-  "body": "Sternal anomaly, Cardiac anomaly, Omphalocele/supraumbilical abdominal wall defect, Pericardial defect, Diaphragmatic defect. Classic clue: supraumbilical omphalocele plus ectopia cordis. Ventral midline thoracoabdominal defects.",
+  "body": "## Original mnemonic — board transcription / reading\nSternal anomalies\nCV anomalies\nOmphalocele\nPericardial defect\nDiaphragmatic defect\nSupraumbilical omphalocele + ectopia cordis.\n## Teaching explanation and clinical distinctions\nSternal anomaly, Cardiac anomaly, Omphalocele/supraumbilical abdominal wall defect, Pericardial defect, Diaphragmatic defect. Classic clue: supraumbilical omphalocele plus ectopia cordis. Ventral midline thoracoabdominal defects.",
   "qa": [
     {
       "question": "Expand SCOPeD.",
@@ -28,5 +28,31 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 28,
+  "original_cue_text": "Sternal anomalies\nCV anomalies\nOmphalocele\nPericardial defect\nDiaphragmatic defect\nSupraumbilical omphalocele + ectopia cordis.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "S",
+      "meaning": "Sternal anomaly"
+    },
+    {
+      "cue": "C",
+      "meaning": "Cardiac anomaly"
+    },
+    {
+      "cue": "O",
+      "meaning": "Omphalocele"
+    },
+    {
+      "cue": "Pe",
+      "meaning": "Pericardial defect"
+    },
+    {
+      "cue": "D",
+      "meaning": "Diaphragmatic defect"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

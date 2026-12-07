@@ -3,7 +3,7 @@
   "title": "Colonoscopy surveillance",
   "cat": "GI / HPB",
   "cue": "Rule of 3’s",
-  "body": "## Post-polypectomy intervals (USMSTF 2020, high-quality exam, average-risk)\n@T|Number of small lesions (<10 mm)|Tubular adenomas|Sessile serrated lesions\n0 (normal)|10 years|10 years\n1–2|7–10 years|5–10 years\n3–4|3–5 years|3–5 years\n5–10|3 years|3 years\n>10|1 year; evaluate genetic risk|Assess serrated polyposis criteria; individualize\n@end\nThree advanced adenoma features → 3 years: size ≥10 mm, villous/tubulovillous histology, high-grade dysplasia. SSL ≥10 mm or with dysplasia → 3 years. Piecemeal resection of adenoma or SSL ≥20 mm → 6 months. Original one photo says 20 cm; other notes correctly say 2 cm. Assumes complete excision except piecemeal recommendation; not applicable to hereditary syndromes, IBD, malignant polyps or prior CRC without adjustment.",
+  "body": "## Original mnemonic — board transcription / reading\n@T|Number|Adenoma|SSL\n0|10 yr|—\n1–2|7–10 yr|5–10 yr\n3–4|3–5 yr|—\n5–10|3 yr|—\n>10|1 yr / polyposis evaluation|—\n@end\nRule of 3: BIG ≥1 cm, villous/tubulovillous, high-grade dysplasia → 3 yr.\n≥2 cm piecemeal → 6 mo.\n## Teaching explanation and clinical distinctions\n## Post-polypectomy intervals (USMSTF 2020, high-quality exam, average-risk)\n@T|Number of small lesions (<10 mm)|Tubular adenomas|Sessile serrated lesions\n0 (normal)|10 years|10 years\n1–2|7–10 years|5–10 years\n3–4|3–5 years|3–5 years\n5–10|3 years|3 years\n>10|1 year; evaluate genetic risk|Assess serrated polyposis criteria; individualize\n@end\nThree advanced adenoma features → 3 years: size ≥10 mm, villous/tubulovillous histology, high-grade dysplasia. SSL ≥10 mm or with dysplasia → 3 years. Piecemeal resection of adenoma or SSL ≥20 mm → 6 months. Original one photo says 20 cm; other notes correctly say 2 cm. Assumes complete excision except piecemeal recommendation; not applicable to hereditary syndromes, IBD, malignant polyps or prior CRC without adjustment.",
   "qa": [
     {
       "question": "Normal high-quality colonoscopy repeat?",
@@ -59,5 +59,39 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 32,
+  "original_cue_text": "@T|Number|Adenoma|SSL\n0|10 yr|—\n1–2|7–10 yr|5–10 yr\n3–4|3–5 yr|—\n5–10|3 yr|—\n>10|1 yr / polyposis evaluation|—\n@end\nRule of 3: BIG ≥1 cm, villous/tubulovillous, high-grade dysplasia → 3 yr.\n≥2 cm piecemeal → 6 mo.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "0",
+      "meaning": "10 years"
+    },
+    {
+      "cue": "1–2",
+      "meaning": "Adenoma 7–10 y · SSL 5–10 y"
+    },
+    {
+      "cue": "3–4",
+      "meaning": "3–5 years"
+    },
+    {
+      "cue": "5–10",
+      "meaning": "3 years"
+    },
+    {
+      "cue": ">10 adenomas",
+      "meaning": "1 year; evaluate genetic risk"
+    },
+    {
+      "cue": "Rule of 3",
+      "meaning": "≥1 cm / villous / high-grade dysplasia → 3 years"
+    },
+    {
+      "cue": "≥2 cm piecemeal",
+      "meaning": "6 months"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

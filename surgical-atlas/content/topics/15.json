@@ -1,9 +1,9 @@
 {
   "id": "15",
-  "title": "Sarcoma lymphatic spread",
+  "title": "Lymphatic spread sarcomas",
   "cat": "Oncology",
-  "cue": "SCARE (traditional) / CARE (evidence nuance)",
-  "body": "@T|Letter|Sarcoma\nS|Synovial\nC|Clear cell\nA|Angiosarcoma\nR|Rhabdomyosarcoma\nE|Epithelioid\n@end\nMost soft-tissue sarcomas spread hematogenously, commonly to lung. SCARE is traditional teaching; synovial has relatively low nodal spread in newer series, so CARE more strongly identifies higher-risk histologies. Not all patients need routine lymphadenectomy.",
+  "cue": "SCARE",
+  "body": "## Original mnemonic — board transcription / reading\nS — Synovial cell sarcoma\nC — Clear cell sarcoma\nA — Angiosarcoma\nR — Rhabdomyosarcoma\nE — Epithelioid sarcoma\n## Teaching explanation and clinical distinctions\n@T|Letter|Sarcoma\nS|Synovial\nC|Clear cell\nA|Angiosarcoma\nR|Rhabdomyosarcoma\nE|Epithelioid\n@end\nMost soft-tissue sarcomas spread hematogenously, commonly to lung. SCARE is traditional teaching; synovial has relatively low nodal spread in newer series, so CARE more strongly identifies higher-risk histologies. Not all patients need routine lymphadenectomy.",
   "qa": [
     {
       "question": "Usual metastatic route of sarcomas?",
@@ -32,5 +32,31 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 15,
+  "original_cue_text": "S — Synovial cell sarcoma\nC — Clear cell sarcoma\nA — Angiosarcoma\nR — Rhabdomyosarcoma\nE — Epithelioid sarcoma",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "S",
+      "meaning": "Synovial sarcoma (traditional mnemonic)"
+    },
+    {
+      "cue": "C",
+      "meaning": "Clear cell sarcoma"
+    },
+    {
+      "cue": "A",
+      "meaning": "Angiosarcoma"
+    },
+    {
+      "cue": "R",
+      "meaning": "Rhabdomyosarcoma"
+    },
+    {
+      "cue": "E",
+      "meaning": "Epithelioid sarcoma"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

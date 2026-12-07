@@ -1,9 +1,9 @@
 {
   "id": "4",
-  "title": "Multiple endocrine neoplasia",
+  "title": "MEN",
   "cat": "Endocrine",
-  "cue": "DST — Diamond, Square, Triangle · 3P / 2P1M / 1P2M",
-  "body": "@T|Feature|MEN1 (Diamond)|MEN2A (Square)|MEN2B (Triangle)\nMnemonic|3P|2P1M|1P2M (plus phenotype)\nPituitary|Adenoma (often prolactinoma)|—|—\nParathyroid|Multigland hyperplasia|Hyperparathyroidism|—\nPancreatic/duodenal NET|Often gastrinoma|—|—\nPheochromocytoma|—|Yes|Yes\nMTC|—|Yes|Yes, aggressive\nOther|—|Hirschsprung association (some RET variants)|Mucosal neuromas, marfanoid habitus, intestinal ganglioneuromatosis\nGene|MEN1 (menin) LOF|RET GOF|RET GOF (M918T classic)\nInheritance|AD|AD|AD\n@end\n5 vs 1: high-risk MEN2A RET codon 634 generally thyroidectomy by age 5; MEN2B M918T within first year, often first months. Timing mutation-specific. Screen for pheo and address it before thyroid surgery when present. Your B→13→1m drawing cues intestinal ganglioneuromatosis, mucosal neuromas and marfanoid habitus.",
+  "cue": "D · S · T — Diamond, Square, Triangle",
+  "body": "## Original mnemonic — board transcription / reading\nMEN1 — 3P: Pituitary, Parathyroid, Pancreas.\nMEN2A — 2P, 1M: Parathyroid, Pheo, MTC.\nMEN2B — 1P, 2M: Pheo, MTC, Mucosal neuromas / Marfanoid habitus; intestinal ganglioneuromatosis.\nB → 13 → 1m. Menin LOF; RET GOF; AD.\n## Teaching explanation and clinical distinctions\n@T|Feature|MEN1 (Diamond)|MEN2A (Square)|MEN2B (Triangle)\nMnemonic|3P|2P1M|1P2M (plus phenotype)\nPituitary|Adenoma (often prolactinoma)|—|—\nParathyroid|Multigland hyperplasia|Hyperparathyroidism|—\nPancreatic/duodenal NET|Often gastrinoma|—|—\nPheochromocytoma|—|Yes|Yes\nMTC|—|Yes|Yes, aggressive\nOther|—|Hirschsprung association (some RET variants)|Mucosal neuromas, marfanoid habitus, intestinal ganglioneuromatosis\nGene|MEN1 (menin) LOF|RET GOF|RET GOF (M918T classic)\nInheritance|AD|AD|AD\n@end\n5 vs 1: high-risk MEN2A RET codon 634 generally thyroidectomy by age 5; MEN2B M918T within first year, often first months. Timing mutation-specific. Screen for pheo and address it before thyroid surgery when present. Your B→13→1m drawing cues intestinal ganglioneuromatosis, mucosal neuromas and marfanoid habitus.",
   "qa": [
     {
       "question": "MEN1 3 Ps?",
@@ -60,5 +60,27 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 4,
+  "original_cue_text": "MEN1 — 3P: Pituitary, Parathyroid, Pancreas.\nMEN2A — 2P, 1M: Parathyroid, Pheo, MTC.\nMEN2B — 1P, 2M: Pheo, MTC, Mucosal neuromas / Marfanoid habitus; intestinal ganglioneuromatosis.\nB → 13 → 1m. Menin LOF; RET GOF; AD.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "D · MEN1",
+      "meaning": "3P: pituitary, parathyroid, pancreatic NET"
+    },
+    {
+      "cue": "S · MEN2A",
+      "meaning": "2P1M: parathyroid, pheo, MTC"
+    },
+    {
+      "cue": "T · MEN2B",
+      "meaning": "Pheo, MTC, mucosal neuromas, marfanoid habitus"
+    },
+    {
+      "cue": "Genes",
+      "meaning": "MEN1 / menin loss; MEN2 / RET gain"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

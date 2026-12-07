@@ -2,8 +2,8 @@
   "id": "36",
   "title": "Inguinal nerve anatomy",
   "cat": "Anatomy",
-  "cue": "High — In front — Inside",
-  "body": "@T|Nerve|Position cue|Distribution\nIliohypogastric|High|Suprapubic\nIlioinguinal|In front of cord|Upper medial thigh, penile root, anterior scrotum (or mons/labia)\nGenital branch of genitofemoral|Inside cord|Scrotal/labial sensation, cremaster motor\n@end\nSensory overlap and variation. Genital branch enters deep ring with cord; ilioinguinal nerve enters canal through abdominal wall rather than deep ring.",
+  "cue": "High / In front / Inside",
+  "body": "## Original mnemonic — board transcription / reading\nIliohypogastric — high — suprapubic.\nIlioinguinal — in front — upper medial thigh / penile root.\nGenital branch — inside — scrotum.\n## Teaching explanation and clinical distinctions\n@T|Nerve|Position cue|Distribution\nIliohypogastric|High|Suprapubic\nIlioinguinal|In front of cord|Upper medial thigh, penile root, anterior scrotum (or mons/labia)\nGenital branch of genitofemoral|Inside cord|Scrotal/labial sensation, cremaster motor\n@end\nSensory overlap and variation. Genital branch enters deep ring with cord; ilioinguinal nerve enters canal through abdominal wall rather than deep ring.",
   "qa": [
     {
       "question": "High nerve?",
@@ -38,5 +38,23 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 36,
+  "original_cue_text": "Iliohypogastric — high — suprapubic.\nIlioinguinal — in front — upper medial thigh / penile root.\nGenital branch — inside — scrotum.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "High",
+      "meaning": "Iliohypogastric → suprapubic"
+    },
+    {
+      "cue": "In front",
+      "meaning": "Ilioinguinal → upper medial thigh / penile root"
+    },
+    {
+      "cue": "Inside",
+      "meaning": "Genital branch → cremaster / scrotum"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

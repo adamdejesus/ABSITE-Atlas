@@ -2,8 +2,8 @@
   "id": "5",
   "title": "Liver anatomy",
   "cat": "GI / HPB",
-  "cue": "Hepatic vein columns / portal vein rows · 20–30–40",
-  "body": "## Couinaud grid\n@T|Section|Superior|Inferior\nRight posterior|VII|VI\nRight anterior|VIII|V\nLeft medial|IVa|IVb\nLeft lateral|II|III\n@end\nSegment I = caudate, may receive portal inflow from both sides and drains directly to IVC. RHV divides right anterior/posterior; MHV functional right/left (Cantlie plane); LHV roughly separates left medial/lateral in schematic. Portal pedicles run within segments and hepatic veins generally between sections. Portal plane helps separate superior/inferior. Right portal branches supply V–VIII; left II–IV; I variable.\n## FLR 20–30–40\n20% healthy liver; 30% chemotherapy-injured liver; 40% cirrhotic liver. Teaching estimates for standardized future liver remnant, individualized to function and quality. See gallbladder for IVb/V resection.",
+  "cue": "7 8 4a 2 / 6 5 4b 3 — segment 1",
+  "body": "## Original mnemonic — board transcription / reading\n@T|RHV / MHV / LHV: Couinaud grid| | |\n7|8|4a|2\n6|5|4b|3\n@end\n1 — caudate. Portal vein branches follow the segments.\n20 / 30 / 40.\n## Teaching explanation and clinical distinctions\n## Couinaud grid\n@T|Section|Superior|Inferior\nRight posterior|VII|VI\nRight anterior|VIII|V\nLeft medial|IVa|IVb\nLeft lateral|II|III\n@end\nSegment I = caudate, may receive portal inflow from both sides and drains directly to IVC. RHV divides right anterior/posterior; MHV functional right/left (Cantlie plane); LHV roughly separates left medial/lateral in schematic. Portal pedicles run within segments and hepatic veins generally between sections. Portal plane helps separate superior/inferior. Right portal branches supply V–VIII; left II–IV; I variable.\n## FLR 20–30–40\n20% healthy liver; 30% chemotherapy-injured liver; 40% cirrhotic liver. Teaching estimates for standardized future liver remnant, individualized to function and quality. See gallbladder for IVb/V resection.",
   "qa": [
     {
       "question": "What are right posterior segments?",
@@ -49,5 +49,27 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 5,
+  "original_cue_text": "@T|RHV / MHV / LHV: Couinaud grid| | |\n7|8|4a|2\n6|5|4b|3\n@end\n1 — caudate. Portal vein branches follow the segments.\n20 / 30 / 40.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "7 · 8 · 4a · 2",
+      "meaning": "Superior segments"
+    },
+    {
+      "cue": "6 · 5 · 4b · 3",
+      "meaning": "Inferior segments"
+    },
+    {
+      "cue": "1",
+      "meaning": "Caudate: posterior, direct IVC drainage"
+    },
+    {
+      "cue": "20 / 30 / 40",
+      "meaning": "Approximate future liver remnant targets: normal / chemotherapy-injured / cirrhotic"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

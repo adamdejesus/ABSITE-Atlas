@@ -1,9 +1,9 @@
 {
   "id": "11",
-  "title": "Hypersensitivity reactions",
+  "title": "Hypersensitivity",
   "cat": "Immunology",
   "cue": "ACID",
-  "body": "@T|Type|Cue|Mechanism|Example\nI|Anaphylaxis|IgE / mast cells|Anaphylaxis\nII|Cytotoxic / cell-targeted|IgG/IgM directed against cell surface or matrix|Graves (receptor stimulation)\nIII|Immune complex|Immune complex deposition|Serum sickness / SLE\nIV|Delayed|T-cell-mediated|Contact dermatitis\n@end\nOriginal type II wording “cell mediated” refers to antibody targeting cells; T-cell-mediated hypersensitivity is type IV. Graves is functional receptor stimulation, not necessarily cell destruction.",
+  "body": "## Original mnemonic — board transcription / reading\nI — Anaphylactic\nII — Cell-targeted (Graves)\nIII — Immune complex (serum sickness, SLE)\nIV — Delayed (contact dermatitis)\n## Teaching explanation and clinical distinctions\n@T|Type|Cue|Mechanism|Example\nI|Anaphylaxis|IgE / mast cells|Anaphylaxis\nII|Cytotoxic / cell-targeted|IgG/IgM directed against cell surface or matrix|Graves (receptor stimulation)\nIII|Immune complex|Immune complex deposition|Serum sickness / SLE\nIV|Delayed|T-cell-mediated|Contact dermatitis\n@end\nOriginal type II wording “cell mediated” refers to antibody targeting cells; T-cell-mediated hypersensitivity is type IV. Graves is functional receptor stimulation, not necessarily cell destruction.",
   "qa": [
     {
       "question": "Type I mechanism?",
@@ -41,5 +41,27 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 11,
+  "original_cue_text": "I — Anaphylactic\nII — Cell-targeted (Graves)\nIII — Immune complex (serum sickness, SLE)\nIV — Delayed (contact dermatitis)",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "I · A",
+      "meaning": "Anaphylaxis — IgE"
+    },
+    {
+      "cue": "II · C",
+      "meaning": "Cell-targeted antibodies — IgG/IgM"
+    },
+    {
+      "cue": "III · I",
+      "meaning": "Immune complex — serum sickness, SLE"
+    },
+    {
+      "cue": "IV · D",
+      "meaning": "Delayed — T cells, contact dermatitis"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

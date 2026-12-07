@@ -1,9 +1,9 @@
 {
   "id": "39",
-  "title": "Laparoscopic inguinal hernia anatomy",
+  "title": "Laparoscopic inguinal anatomy",
   "cat": "Anatomy",
-  "cue": "Pain versus Doom",
-  "body": "Triangle of doom: between vas deferens (medial) and gonadal vessels (lateral), contains external iliac artery/vein. Triangle of pain: lateral to gonadal vessels and inferior to iliopubic tract, nerves include lateral femoral cutaneous and femoral branch genitofemoral; avoid fixation in these areas. Direct defect medial to inferior epigastric vessels; indirect lateral. Hesselbach boundaries: rectus lateral border, inferior epigastric vessels, inguinal ligament.",
+  "cue": "Pain / Doom",
+  "body": "## Original mnemonic — board transcription / reading\nTriangle of pain. Triangle of doom.\nSee original sketch and clinical explanation.\n## Teaching explanation and clinical distinctions\nTriangle of doom: between vas deferens (medial) and gonadal vessels (lateral), contains external iliac artery/vein. Triangle of pain: lateral to gonadal vessels and inferior to iliopubic tract, nerves include lateral femoral cutaneous and femoral branch genitofemoral; avoid fixation in these areas. Direct defect medial to inferior epigastric vessels; indirect lateral. Hesselbach boundaries: rectus lateral border, inferior epigastric vessels, inguinal ligament.",
   "qa": [
     {
       "question": "Triangle of doom contents?",
@@ -38,5 +38,23 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 39,
+  "original_cue_text": "Triangle of pain. Triangle of doom.\nSee original sketch and clinical explanation.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "Doom",
+      "meaning": "Vas deferens + gonadal vessels; external iliac vessels"
+    },
+    {
+      "cue": "Pain",
+      "meaning": "Lateral to gonadal vessels; below iliopubic tract"
+    },
+    {
+      "cue": "Rule",
+      "meaning": "Avoid fixation in both triangles"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

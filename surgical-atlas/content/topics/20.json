@@ -1,9 +1,9 @@
 {
   "id": "20",
-  "title": "Testicular cancer chemotherapy",
+  "title": "Eradicate Ball Cancer",
   "cat": "Oncology",
-  "cue": "Eradicate Ball Cancer",
-  "body": "Etoposide, Bleomycin, Cisplatin. Standard regimen name BEP. Used in appropriate higher-stage/metastatic seminomatous and nonseminomatous germ cell tumors. Stage II does not universally require BEP; risk group and histology guide treatment. Link to Chemo Tox Man: bleomycin lung fibrosis, cisplatin kidney/ear toxicity.",
+  "cue": "E · B · C",
+  "body": "## Original mnemonic — board transcription / reading\nEtoposide\nBleomycin\nCisplatin\n## Teaching explanation and clinical distinctions\nEtoposide, Bleomycin, Cisplatin. Standard regimen name BEP. Used in appropriate higher-stage/metastatic seminomatous and nonseminomatous germ cell tumors. Stage II does not universally require BEP; risk group and histology guide treatment. Link to Chemo Tox Man: bleomycin lung fibrosis, cisplatin kidney/ear toxicity.",
   "qa": [
     {
       "question": "What does Eradicate Ball Cancer stand for?",
@@ -36,5 +36,27 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 20,
+  "original_cue_text": "Etoposide\nBleomycin\nCisplatin",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "E · Eradicate",
+      "meaning": "Etoposide"
+    },
+    {
+      "cue": "B · Ball",
+      "meaning": "Bleomycin"
+    },
+    {
+      "cue": "C · Cancer",
+      "meaning": "Cisplatin"
+    },
+    {
+      "cue": "BEP",
+      "meaning": "Standard regimen name; use according to risk/stage"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }

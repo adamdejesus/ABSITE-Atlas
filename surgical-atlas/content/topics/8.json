@@ -1,9 +1,9 @@
 {
   "id": "8",
-  "title": "Fractional excretion of sodium",
+  "title": "FeNa",
   "cat": "Critical care",
-  "cue": "PUUP! Creatinine before sodium",
-  "body": "## Formula\nFeNa (%) = 100 × (plasma Cr × urine Na) / (urine Cr × plasma Na).\nPUUP = P U on top, U P on bottom; Cr before Na. <1% typically prerenal, 1–2% indeterminate, >2% suggests tubular injury. Diuretics, CKD and other causes of AKI may limit interpretation; do not use FeNa alone.",
+  "cue": "PUUP! — Cr before Na",
+  "body": "## Original mnemonic — board transcription / reading\nPcr × UNa / Ucr × PNa\nP U / U P; creatinine before sodium.\n## Teaching explanation and clinical distinctions\n## Formula\nFeNa (%) = 100 × (plasma Cr × urine Na) / (urine Cr × plasma Na).\nPUUP = P U on top, U P on bottom; Cr before Na. <1% typically prerenal, 1–2% indeterminate, >2% suggests tubular injury. Diuretics, CKD and other causes of AKI may limit interpretation; do not use FeNa alone.",
   "qa": [
     {
       "question": "What is the FeNa formula?",
@@ -42,5 +42,27 @@
   "parent": null,
   "reviewed": "2026-12-06",
   "video": "",
-  "references": []
+  "references": [],
+  "chat_position": 8,
+  "original_cue_text": "Pcr × UNa / Ucr × PNa\nP U / U P; creatinine before sodium.",
+  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "primaryRows": [
+    {
+      "cue": "PU / UP",
+      "meaning": "Plasma Cr × urine Na / urine Cr × plasma Na"
+    },
+    {
+      "cue": "× 100",
+      "meaning": "Express as percentage"
+    },
+    {
+      "cue": "<1%",
+      "meaning": "Typical prerenal pattern"
+    },
+    {
+      "cue": ">2%",
+      "meaning": "Suggests tubular injury in context"
+    }
+  ],
+  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
 }
