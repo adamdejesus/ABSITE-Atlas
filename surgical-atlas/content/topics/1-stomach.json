@@ -3,7 +3,7 @@
   "title": "Gastric cancer",
   "cat": "Oncology",
   "cue": "T1a Endoscopy, T1b Excision, T2+ Therapy first",
-  "body": "## T / N / M\nTis intraepithelial; T1a lamina propria/muscularis mucosae; T1b submucosa; T2 muscularis propria; T3 subserosa; T4a serosa; T4b adjacent organs. N1 1–2; N2 3–6; N3a 7–15; N3b ≥16. Positive peritoneal cytology = M1.\n## Gastric pathologic stage (AJCC 8, M0)\n@T|T|N0|N1|N2|N3a|N3b\nT1|IA|IB|IIA|IIB|IIIB\nT2|IB|IIA|IIB|IIIA|IIIB\nT3|IIA|IIB|IIIA|IIIB|IIIC\nT4a|IIB|IIIA|IIIA|IIIB|IIIC\nT4b|IIIA|IIIB|IIIB|IIIC|IIIC\n@end\nTis N0 M0 = 0; M1 = IV. This is pTNM after primary resection; do not use the table as cTNM/ypTNM.\n## Treatment\n@T|Stage|Typical pathway\nFavorable Tis / T1a|Endoscopic resection (often ESD)\nUnfavorable T1a / T1b|Gastrectomy + lymphadenectomy\ncT2–4 or N+|Perioperative systemic therapy + gastrectomy when resectable\nUnresectable / M1|Systemic therapy ± palliation\n@end\nSubtotal vs total depends on location and margins. D2 lymphadenectomy for locally advanced resectable tumors. Staging laparoscopy/washings in appropriate locally advanced cases. FDA approved perioperative durvalumab + FLOT followed by durvalumab on Nov 25, 2025 for resectable gastric/GEJ adenocarcinoma. Individualize using tumor biology and clinical status.",
+  "body": "## 1. Anatomy — standard GI wall\nMucosa → submucosa → muscularis propria → subserosa → serosa → adjacent organ.\n## 2. T — ES splits; M2; 4A Across / 4B Beyond\n@FIG|WALL-stomach\n@T|T|Depth\nTis|Intraepithelial\nT1a|Lamina propria / muscularis mucosae\nT1b|Submucosa\nT2|Muscularis propria\nT3|Subserosa\nT4a|Serosa\nT4b|Adjacent structures\n@end\n## 3. N — 2–6–15\n@T|N|Positive nodes\nN0|0\nN1|1–2\nN2|3–6\nN3a|7–15\nN3b|≥16\n@end\nThe mnemonic uses upper limits. Common staging target ≥16 examined nodes.\n## 4. M — cytology counts\nM0 no distant metastasis. M1 includes positive peritoneal cytology even without gross implants. This motivates staging laparoscopy and washings for appropriate locally advanced tumors.\n## 5. Overall stage — gastric pTNM after primary resection (AJCC 8, M0)\n@T|T|N0|N1|N2|N3a|N3b\nT1|IA|IB|IIA|IIB|IIIB\nT2|IB|IIA|IIB|IIIA|IIIB\nT3|IIA|IIB|IIIA|IIIB|IIIC\nT4a|IIB|IIIA|IIIA|IIIB|IIIC\nT4b|IIIA|IIIB|IIIB|IIIC|IIIC\n@end\nTis N0 M0 = 0; M1 = IV (pathologic). Observe the upper-left diagonal: T1 N0 IA, T2 N0 IB, T3 N0 IIA, T4a N0 IIB, T4b N0 IIIA. N3b is at least IIIB. This matrix is not for cTNM or ypTNM.\n## 6. Rx — T1a Endoscopy, T1b Excision, T2+ Therapy first\n@T|Clinical stage|Typical pathway\nFavorable Tis / T1a|Endoscopic resection, usually ESD\nT1a not eligible for endoscopy|Gastrectomy + lymphadenectomy\nT1b N0|Gastrectomy + lymphadenectomy\ncT2–T4 or N+|Perioperative systemic therapy + gastrectomy if resectable\nUnresectable / M1|Systemic therapy ± palliation\n@end\n## 7. Operative and chemotherapy pearls\nSubtotal versus total gastrectomy depends on location and margins; distal gastric cancer does not automatically require total gastrectomy. Appropriate lymphadenectomy, typically D2 for locally advanced resectable disease.\nFDA update (November 25, 2025): perioperative durvalumab with FLOT followed by durvalumab alone approved for adults with resectable gastric or GEJ adenocarcinoma. Individualize by clinical context and tumor biology.\n## 8. Final whiteboard\n**ES splits → M2 → subserosa 3 → Across / Beyond → 2–6–15 → positive washings = M1 → Endoscopy / Excision / Therapy first.**",
   "qa": [
     {
       "question": "What is gastric N3b?",
@@ -44,11 +44,14 @@
   ],
   "note": "The 2025 FDA durvalumab update was verified. Treatment examples are not blanket recommendations.",
   "parent": "1",
-  "reviewed": "2026-12-06",
+  "reviewed": "2026-12-07",
   "video": "",
-  "references": [],
+  "references": [
+    "https://www.cancer.gov/types/stomach/hp/stomach-treatment-pdq",
+    "https://www.fda.gov/drugs/cancer-approvals/fda-approves-durvalumab-resectable-gastric-or-gastroesophageal-junction-adenocarcinoma"
+  ],
   "chat_position": 42,
-  "source_status": "Visible chat treatment mnemonic restored; existing organ-specific teaching notes retained. Not a verbatim copy of every paragraph.",
+  "source_status": "Expanded from the supplied original ChatGPT T-staging and TNM + treatment responses. Shared rules first; organ-specific detail, caveats and questions retained.",
   "primaryRows": [
     {
       "cue": "T1a",
@@ -71,5 +74,5 @@
       "meaning": "Distant metastasis or positive peritoneal cytology"
     }
   ],
-  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
+  "visual_status": "Chat-style teaching diagrams recreated as editable vector graphics; exact historical rendered image files were not supplied."
 }

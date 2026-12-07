@@ -3,7 +3,7 @@
   "title": "Anal SCC",
   "cat": "Oncology",
   "cue": "Nigro first, APR last",
-  "body": "## Size not depth (AJCC version 9)\n@T|T|Definition|N0 M0|N1 M0\nT1|≤2 cm|I|IIB\nT2|>2 to ≤5 cm|IIA|IIB\nT3|>5 cm|IIIA|IIIA\nT4|Invades adjacent organ (vagina, urethra, bladder)|IIIB|IIIC\n@end\nSphincter, rectal wall, perianal skin and subcutaneous involvement alone do not make T4. HSIL is preinvasive; no Tis category for invasive staging in version 9. M1 = IV. Small with nodes stays II; big becomes III.\n## N geography\nN1a inguinal, mesorectal, superior rectal, internal iliac or obturator. N1b external iliac. N1c both. Inguinal nodes are regional for anal SCC.\n## Rx\nHSIL: local treatment/ablation. Selected T1N0 anal margin or superficially invasive tumors may be locally excised. Most invasive anal canal SCC T1–4 M0: definitive chemoradiation (5-FU + mitomycin + RT; capecitabine alternative). Complete response surveillance. Persistent/progressive or recurrent localized disease: salvage APR if resectable. Allow continued regression for months in responding tumors. M1: systemic therapy; FDA approved retifanlimab + carboplatin/paclitaxel in May 2025 for inoperable locally recurrent/metastatic anal canal SCC.",
+  "body": "## 1. Anatomy — size, not wall depth\nInvasive anal SCC (AJCC version 9), not rectal adenocarcinoma. HSIL is preinvasive; the invasive version 9 system has no stage 0.\n## 2. T — 2–5–Organ\n@FIG|ANAL\n@T|T|Diameter / invasion\nT1|≤2 cm\nT2|>2 to ≤5 cm\nT3|>5 cm\nT4|Adjacent organ invasion, regardless of diameter\n@end\nAdjacent organ examples: vagina, urethra, bladder. Sphincter, rectal wall, perianal skin or subcutaneous tissue involvement alone is not T4.\n## 3. N — geography: Around / Beyond / Combined\n@FIG|ANAL-N\n@T|N|Regional involvement\nN0|None\nN1a · Around|Inguinal, mesorectal, superior rectal, internal iliac or obturator\nN1b · Beyond|External iliac\nN1c · Combined|Both N1a and N1b territories\n@end\nInguinal nodes are regional for anal SCC but generally nonregional in rectal adenocarcinoma. No routine operative node harvest.\n## 4. M — M1 = IV\nM0 no distant spread; M1 distant metastasis.\n## 5. Overall stage — Small with nodes stays II; big becomes III\n@T|T|N0 M0|N1 M0\nT1 ≤2 cm|I|IIB\nT2 >2–5 cm|IIA|IIB\nT3 >5 cm|IIIA|IIIA\nT4 adjacent organ|IIIB|IIIC\n@end\nAJCC version 9. Older AJCC 8 resources group these differently.\n## 6. Rx — Nigro first, APR last\n@FIG|ANAL-RX\n@T|Disease|Typical pathway\nHSIL / preinvasive|Local treatment or ablation\nSelected T1 N0 anal margin tumors|Wide local excision\nMost anal canal T1–T4 M0|Definitive chemoradiation\nRegional N+ M0|Definitive chemoradiation\nPersistent/recurrent localized disease|Salvage APR when resectable\nM1|Systemic therapy\n@end\n## 7. Treatment pearls\nNigro: 5-FU + mitomycin C + radiation; capecitabine may replace infusional 5-FU. Responding tumors may regress for months; avoid premature salvage APR without progression. FDA May 15, 2025: retifanlimab with carboplatin/paclitaxel for first-line inoperable locally recurrent/metastatic anal canal SCC.\n## 8. Final whiteboard\n**2–5–Organ → Around / Beyond / Combined → Small with nodes stays II → Nigro first, APR last.**",
   "qa": [
     {
       "question": "2 cm anal SCC?",
@@ -44,6 +44,11 @@
       "question": "What is salvage treatment for localized recurrence?",
       "answer": "APR if resectable.",
       "key": "7"
+    },
+    {
+      "key": "linear-stage-1",
+      "question": "Anal SCC T3 N0 M0: overall AJCC version 9 stage?",
+      "answer": "IIIA."
     }
   ],
   "photos": [],
@@ -54,11 +59,16 @@
   ],
   "note": "Anal version 9 grouping verified against the American Cancer Society (revised November 2025). Older edition 8 tables differ.",
   "parent": "1",
-  "reviewed": "2026-12-06",
+  "reviewed": "2026-12-07",
   "video": "",
-  "references": [],
+  "references": [
+    "https://pubmed.ncbi.nlm.nih.gov/37114458/",
+    "https://pubmed.ncbi.nlm.nih.gov/38140735/",
+    "https://www.cancer.org/cancer/types/anal-cancer/detection-diagnosis-staging/staging.html",
+    "https://www.fda.gov/drugs/cancer-approvals/fda-approves-retifanlimab-dlwr-carboplatin-and-paclitaxel-and-single-agent-squamous-cell-carcinoma"
+  ],
   "chat_position": 47,
-  "source_status": "Visible chat treatment mnemonic restored; existing organ-specific teaching notes retained. Not a verbatim copy of every paragraph.",
+  "source_status": "Expanded from the supplied original ChatGPT T-staging and TNM + treatment responses. Shared rules first; organ-specific detail, caveats and questions retained.",
   "primaryRows": [
     {
       "cue": "2",
@@ -85,5 +95,5 @@
       "meaning": "Salvage for persistent/recurrent localized disease"
     }
   ],
-  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
+  "visual_status": "Chat-style teaching diagrams recreated as editable vector graphics; exact historical rendered image files were not supplied."
 }

@@ -3,7 +3,7 @@
   "title": "Esophageal cancer",
   "cat": "Oncology",
   "cue": "A Ablate, B Begin surgery, 2 Assess, 3 Treat first",
-  "body": "## T and EUS wall layers\n@T|Depth|T\nHigh-grade dysplasia|Tis\nLamina propria / muscularis mucosae|T1a\nSubmucosa|T1b\nMuscularis propria|T2\nAdventitia|T3\nPleura, azygos, diaphragm, pericardium, peritoneum (PADPP)|T4a\nAorta, vertebral body, airway (AVA)|T4b\n@end\nEUS layers 1–5: bright superficial mucosa, dark deep mucosa, bright submucosa, dark muscularis propria, bright adventitial interface. The esophagus generally lacks serosa.\n## N / M / stage\nN0 none; N1 1–2; N2 3–6; N3 ≥7. M1 = IVB. pTNM: Tis N0 = 0; early N0 stage depends on grade, histology and for SCC location. T1 N1 = IIB; T1 N2 or T2 N1 = IIIA; T2 N2, T3 N1–2, T4a N0–1 = IIIB; T4a N2, T4b or N3 = IVA (M0). See NCI full histology-specific tables for precise pTNM/cTNM/ypTNM.\n## Rx — A Ablate, B Begin surgery, 2 Assess, 3 Treat first\n@T|Clinical stage|Typical pathway\nTis / favorable T1a N0|Endoscopic resection ± ablation\nT1b N0|Usually esophagectomy; selected superficial low-risk adenocarcinoma may be treated endoscopically\nLow-risk cT2 N0|Upfront surgery may be appropriate\nHigh-risk cT2 or N+|Multimodal therapy\nT3 / resectable T4a|Multimodal treatment + surgery when appropriate\nUnresectable T4b|Definitive chemoradiation or systemic therapy\nM1|Systemic therapy ± palliation\n@end\nHigh-risk cues from notebook: ≥3 cm, LVI, poor differentiation. Adenocarcinoma: perioperative FLOT for many fit patients; CROSS is another approach in selected cases. SCC: neoadjuvant CRT + surgery or definitive CRT. Residual disease after neoadjuvant CRT and R0 resection may warrant nivolumab.",
+  "body": "## 1. Anatomy — five alternating EUS layers\nThe esophagus generally lacks serosa. Read lumen to outside: bright superficial mucosa, dark deep mucosa, bright submucosa, dark muscularis propria, bright adventitial interface.\n@FIG|ES-EUS\n## 2. T — ES splits; M2; PADPP / AVA\n@FIG|WALL-esophagus\n@T|T|Deepest invasion\nTis|High-grade dysplasia / intraepithelial\nT1a|Lamina propria or muscularis mucosae\nT1b|Submucosa\nT2|Muscularis propria\nT3|Adventitia\nT4a · PADPP|Pleura, Azygos vein, Diaphragm, Pericardium, Peritoneum\nT4b · AVA|Aorta, Vertebral body, Airway\n@end\n**T4a** potentially resectable structures; **T4b** generally unresectable. Do not apply the stomach serosal rule to the esophagus.\n## 3. N — 2–6\n@T|N|Positive regional nodes\nN0|0\nN1|1–2\nN2|3–6\nN3|≥7\n@end\nCommon surgical staging target: ≥15 examined nodes.\n## 4. M — M1 = IVB\nM0 no distant metastasis; M1 distant metastasis (IVB). IVA may be M0.\n## 5. Overall stage — ES = Extra Stuff\nEsophageal prognostic staging depends on histology, grade, location (for some SCC groups), and timing (cTNM, pTNM or ypTNM). The following is an abbreviated AJCC 8 pathologic framework, not a universal stage lookup.\n@T|Pathologic finding, M0|General grouping\nTis N0|0\nT1 N0|I (subgroups vary)\nT2 N0|I–II (grade/histology dependent)\nT3 N0|II (subgroups vary)\nT1 N1|IIB\nT1 N2 or T2 N1|IIIA\nT2 N2 or T3 N1–2|IIIB\nT4a N0–1|IIIB\nT4a N2, T4b or N3|IVA\n@end\nUse the linked NCI histology-specific tables for exact assignment; the original teaching framework intentionally simplifies early stages.\n## 6. Rx — A Ablate, B Begin surgery, 2 Assess, 3 Treat first\n@T|Clinical category|Typical treatment\nTis / favorable T1a N0|Endoscopic resection ± ablation\nT1b N0|Usually esophagectomy; selected superficial low-risk adenocarcinoma may be managed endoscopically\nLow-risk cT2 N0|Upfront esophagectomy may be appropriate\nHigh-risk cT2 or N+|Multimodal therapy\nT3 / resectable T4a|Multimodal therapy + surgery when appropriate\nT4b M0|Definitive CRT or systemic therapy\nM1|Systemic therapy ± palliation\n@end\n## 7. Operative and chemotherapy pearls\nHigh-risk cues: tumor approximately ≥3 cm, LVI, poor differentiation. Adenocarcinoma: perioperative FLOT preferred for many fit patients (ESOPEC-informed practice). SCC: neoadjuvant CRT + surgery or definitive CRT in appropriate cases.\n@T|Regimen|Components\nCROSS|Carboplatin + paclitaxel + radiation\nFLOT|5-FU + leucovorin + oxaliplatin + docetaxel\n@end\nResidual pathologic disease following neoadjuvant CRT and R0 resection may qualify for adjuvant nivolumab.\n## 8. Final whiteboard\n**ES splits → M2 → adventitia 3 → PADPP / AVA → N 2–6 → M1 IVB → A Ablate / B Begin surgery / 2 Assess / 3 Treat first.**",
   "qa": [
     {
       "question": "Which EUS layer is submucosa?",
@@ -63,11 +63,13 @@
   ],
   "note": "",
   "parent": "1",
-  "reviewed": "2026-12-06",
+  "reviewed": "2026-12-07",
   "video": "",
-  "references": [],
+  "references": [
+    "https://www.cancer.gov/types/esophageal/hp/esophageal-treatment-pdq"
+  ],
   "chat_position": 41,
-  "source_status": "Visible chat treatment mnemonic restored; existing organ-specific teaching notes retained. Not a verbatim copy of every paragraph.",
+  "source_status": "Expanded from the supplied original ChatGPT T-staging and TNM + treatment responses. Shared rules first; organ-specific detail, caveats and questions retained.",
   "primaryRows": [
     {
       "cue": "Tis / 1a",
@@ -94,5 +96,5 @@
       "meaning": "T4a vs T4b structures"
     }
   ],
-  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
+  "visual_status": "Chat-style teaching diagrams recreated as editable vector graphics; exact historical rendered image files were not supplied."
 }

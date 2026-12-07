@@ -3,7 +3,7 @@
   "title": "Small bowel adenocarcinoma",
   "cat": "Oncology",
   "cue": "Treat like colon, operate by location",
-  "body": "## TNM and stage\nT1a lamina propria; T1b submucosa (both T1); T2 muscularis propria; T3 subserosa or nonperitonealized perimuscular tissue; T4 serosal perforation or adjacent organs. N1 1–2, N2 ≥3, M1 distant disease.\n@T|Stage|TNM (M0 unless IV)\n0|Tis N0\nI|T1–2 N0\nIIA|T3 N0\nIIB|T4 N0\nIIIA|Any T N1\nIIIB|Any T N2\nIV|M1\n@end\n## Treatment\nT1–2 N0: oncologic resection. T3 N0: surgery ± adjuvant treatment based on risk. T4 N0: resect if feasible and strongly consider adjuvant treatment. N+: resection + adjuvant chemotherapy (FOLFOX/CAPOX often used; evidence less robust than colon). M1 systemic therapy.\n@T|Location|Operation\nD2 / near ampulla (nonampullary primary)|Pancreaticoduodenectomy when needed\nSelected distal duodenum|Segmental duodenal resection\nJejunum / ileum|Segmental resection + mesenteric nodes\nNear ileocecal valve|May require ileocecal or right colon resection\n@end",
+  "body": "## 1. Anatomy — small bowel wall\nConventional nonampullary small intestinal adenocarcinoma, not GIST or NET. Lymphatics in the lamina propria explain why invasion there counts as T1, unlike colorectal carcinoma.\n## 2. T — SB shares; M2\n@FIG|WALL-small-bowel\n@T|T|Deepest invasion\nTis|Intraepithelial\nT1|Lamina propria or submucosa\nT2|Muscularis propria\nT3|Subserosa or nonperitonealized perimuscular tissue without serosal penetration\nT4|Visceral peritoneal perforation or adjacent organ invasion\n@end\n**SB shares:** both superficial layers group as T1. CAP also reports T1a (lamina propria) and T1b (submucosa); preserve the distinction when asked for a pathologic subcategory. T4 has no a/b subdivision.\n## 3. N — 2\n@T|N|Positive regional nodes\nN0|0\nN1|1–2\nN2|≥3\n@end\nCommon surgical staging target ≥8 examined nodes overall.\n## 4. M — M1 = IV\nM0 none; M1 distant disease.\n## 5. Overall stage — Muscle → More → Nodes → Mets\n@T|Stage|TNM (M0 unless IV)\n0|Tis N0\nI|T1–2 N0\nIIA|T3 N0\nIIB|T4 N0\nIIIA|Any T N1\nIIIB|Any T N2\nIV|M1\n@end\n## 6. Rx — Treat like colon, operate by location\n@T|Stage|Typical treatment\nT1–2 N0|Oncologic resection\nT3 N0|Resection ± adjuvant therapy by risk\nT4 N0|Resection if feasible; strongly consider adjuvant therapy\nAny T, N+|Resection + adjuvant chemotherapy when appropriate\nM1|Systemic therapy\n@end\n## 7. Operation by location\n@T|Location|Typical operation\nD2 / periampullary duodenum|Pancreaticoduodenectomy when needed (nonampullary primary)\nSelected distal duodenum|Segmental duodenal resection\nJejunum|Segmental resection + mesenteric nodes\nIleum|Segmental resection + mesenteric nodes\nNear ileocecal valve|May require ileocecal or right colonic resection\n@end\nFOLFOX/CAPOX often used; adjuvant evidence is less robust than in colon and partly extrapolated.\n## 8. Final whiteboard\n**SB shares → M2 → 3 beyond muscle → 4 serosa/organ → N 2 → Treat like colon, operate by location.**",
   "qa": [
     {
       "question": "Lamina propria invasion in small bowel?",
@@ -29,6 +29,11 @@
       "question": "Node-positive resected small bowel adenocarcinoma treatment?",
       "answer": "Adjuvant chemotherapy commonly FOLFOX or CAPOX.",
       "key": "4"
+    },
+    {
+      "key": "linear-t-1",
+      "question": "What are the formal CAP T1 subdivisions in small bowel adenocarcinoma?",
+      "answer": "T1a lamina propria; T1b submucosa."
     }
   ],
   "photos": [],
@@ -38,11 +43,14 @@
   ],
   "note": "Earlier comparison grouped both T1 depths together; the detailed AJCC definitions distinguish T1a and T1b. Both group as T1.",
   "parent": "1",
-  "reviewed": "2026-12-06",
+  "reviewed": "2026-12-07",
   "video": "",
-  "references": [],
+  "references": [
+    "https://www.cancer.gov/types/small-intestine/hp/small-intestine-treatment-pdq",
+    "https://documents.cap.org/documents/New-Cancer-Protocols-June-2025/Small_Int_4.3.0.0.REL_CAPCP.pdf"
+  ],
   "chat_position": 43,
-  "source_status": "Visible chat treatment mnemonic restored; existing organ-specific teaching notes retained. Not a verbatim copy of every paragraph.",
+  "source_status": "Expanded from the supplied original ChatGPT T-staging and TNM + treatment responses. Shared rules first; organ-specific detail, caveats and questions retained.",
   "primaryRows": [
     {
       "cue": "T1–2 N0",
@@ -65,5 +73,5 @@
       "meaning": "Duodenum vs jejunum/ileum determines operation"
     }
   ],
-  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
+  "visual_status": "Chat-style teaching diagrams recreated as editable vector graphics; exact historical rendered image files were not supplied."
 }
