@@ -82,5 +82,7 @@
       "meaning": "Methotrexate / 5-FU / 6-MP: myelosuppression"
     }
   ],
-  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
+  "visual_status": "User-approved ChatGPT-generated mnemonic; original hand-drawn sketch preserved in Source images.",
+  "primaryImage": "chemo-tox-approved.webp",
+  "primaryImageCaption": "Chemo-Tox Man — approved ChatGPT mnemonic. Cisplatin is classically nephrotoxic and ototoxic; carboplatin is less so and more characteristically causes myelosuppression, especially thrombocytopenia."
 }
