@@ -68,5 +68,7 @@
       "meaning": "Glucagonoma: body/tail"
     }
   ],
-  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
+  "visual_status": "User-approved ChatGPT-generated mnemonic image; original whiteboard preserved under Source images.",
+  "primaryImage": "pnet-approved.webp",
+  "primaryImageCaption": "Approved mnemonic sketch. The purple triangle marks the gastrinoma search region; insulinomas can occur throughout the pancreas. Locations are tendencies, not exclusive rules."
 }

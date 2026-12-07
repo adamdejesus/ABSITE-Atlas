@@ -16,6 +16,7 @@ for f in (ROOT/'content/topics').glob('*.json'):
  qkeys=[str(q['key']) for q in p['qa']];assert len(set(qkeys))==len(qkeys) and all(re.fullmatch(r'[a-zA-Z0-9_-]+',k) for k in qkeys),f'Duplicate/invalid question ID: {f}'
  assert all(isinstance(q[k],str) and q[k].strip() for q in p['qa'] for k in ['question','answer']),f'Blank question or answer: {f}'
  p['qaKeys']=qkeys;p['qa']=[[q['question'],q['answer']] for q in p['qa']];p['photos']=[Path(x).name for x in p.get('photos',[]) or []];assert all(x in photos for x in p['photos']),f'Missing image: {f}'
+ if p.get('primaryImage'): assert isinstance(p['primaryImage'],str) and p['primaryImage'] in photos,f'Missing primary image: {f}'
  assert isinstance(p.get('primaryRows'),list) and p['primaryRows'] and all(isinstance(r.get(k),str) and r[k].strip() for r in p['primaryRows'] for k in ('cue','meaning')),f'Invalid visual rows: {f}'
  p['related']=[str(x) for x in p.get('related',[]) or []];p['parent']=p.get('parent') or None;p['note']=p.get('note') or '';p['reviewed']=p.get('reviewed') or ''
  p['references']=[safe_url(x) for x in p.get('references',[]) or []];p['video']=safe_url(p['video']) if p.get('video') else ''
