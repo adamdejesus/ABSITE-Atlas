@@ -66,8 +66,19 @@ for a in pc_manifest['assets']:
 
 for p in (ROOT/'src').iterdir():shutil.copy2(p,OUT/p.name)
 (OUT/'study-data.js').write_text('window.ATLAS_DATA = '+json.dumps(dict(pages=pages,photos=photos,refs=refs,pcPhotos=pc_manifest),ensure_ascii=False)+';\n')
+# Give the application shell content-addressed filenames. An older service worker
+# cannot intercept a new URL from a newly published index.html.
+index=OUT/'index.html'
+html=index.read_text()
+for name in ('style.css','study-data.js','app.js'):
+ asset=OUT/name
+ digest=hashlib.sha256(asset.read_bytes()).hexdigest()[:16]
+ fingerprinted=f'{asset.stem}.{digest}{asset.suffix}'
+ shutil.copy2(asset,OUT/fingerprinted)
+ html=html.replace(f'"{name}"',f'"{fingerprinted}"')
+index.write_text(html)
 # Cache only public study assets; never cache CMS or authentication. Version based on content hash.
 files=sorted(p for p in OUT.rglob('*') if p.is_file() and 'admin' not in p.relative_to(OUT).parts)
 h=hashlib.sha256();[h.update(p.read_bytes()) for p in files];version=h.hexdigest()[:16];urls=['./']+['./'+p.relative_to(OUT).as_posix() for p in files]
-(OUT/'sw.js').write_text('const CACHE="atlas-'+version+'";const URLS='+json.dumps(urls)+''';self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(URLS)).then(()=>self.skipWaiting())));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('atlas-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));self.addEventListener('fetch',e=>{let u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||u.pathname.includes('/admin/'))return;if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match('./')));return}if(!URLS.some(x=>new URL(x,self.registration.scope).href===u.href))return;e.respondWith(caches.open(CACHE).then(c=>c.match(e.request).then(r=>r||fetch(e.request))))});''')
+(OUT/'sw.js').write_text('const CACHE="atlas-'+version+'";const URLS='+json.dumps(urls)+''';self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(URLS)).then(()=>self.skipWaiting())));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('atlas-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));self.addEventListener('fetch',e=>{let u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||u.pathname.includes('/admin/'))return;if(e.request.mode==='navigate'){e.respondWith(fetch(e.request,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Navigation unavailable');return r}).catch(()=>caches.match('./')));return}if(!URLS.some(x=>new URL(x,self.registration.scope).href===u.href))return;if(/\\/(?:app\\.js|study-data\\.js|style\\.css)$/.test(u.pathname)){e.respondWith(fetch(e.request,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Asset unavailable');return r}).catch(()=>caches.match(e.request)));return;}e.respondWith(caches.open(CACHE).then(c=>c.match(e.request).then(r=>r||fetch(e.request))))});''')
 print(f'Built {len(pages)} pages, {sum(len(p["qa"]) for p in pages)} recall questions, {len(photos)} cropped images')
