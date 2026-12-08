@@ -2,6 +2,8 @@
 import json,re,shutil,hashlib
 from pathlib import Path
 from urllib.parse import urlparse
+from urllib.request import Request, urlopen
+from concurrent.futures import ThreadPoolExecutor
 ROOT=Path(__file__).resolve().parent; OUT=ROOT/'dist'
 CATS={'Anatomy','Oncology','Endocrine','GI / HPB','Critical care','Hematology','Immunology','Pediatrics','Pharmacology'}
 def safe_url(value):
@@ -34,8 +36,36 @@ for p in pages:
 refs=json.loads((ROOT/'content/references.json').read_text());[safe_url(r[1]) for r in refs]
 if OUT.exists():shutil.rmtree(OUT)
 shutil.copytree(ROOT/'site',OUT)
+
+# Materialize licensed photos at deployment; source outages must not break the Atlas.
+pc_manifest=json.loads((ROOT/'content/pancreatic-photo-sources.json').read_text())
+allowed_hosts={'upload.wikimedia.org','thumb.wikimedia.org','www.mdpi.com','media.springernature.com'}
+def fetch_pc_photo(a):
+ name=a['file']
+ assert re.fullmatch(r'pc-photo-[a-z0-9-]+\.(jpg|png)',name)
+ target=OUT/'media'/name
+ try:
+  if not target.is_file():
+   assert urlparse(a['url']).hostname in allowed_hosts
+   req=Request(a['url'],headers={'User-Agent':'ABSITE-Atlas/1.0 (educational surgical atlas; https://github.com/adamdejesus/ABSITE-Atlas)'})
+   with urlopen(req,timeout=12) as r:
+    assert urlparse(r.geturl()).scheme=='https'
+    data=r.read(12*1024*1024+1)
+   assert 0<len(data)<=12*1024*1024
+   assert (name.endswith('.jpg') and data.startswith(b'\xff\xd8\xff')) or (name.endswith('.png') and data.startswith(b'\x89PNG\r\n\x1a\n'))
+   target.write_bytes(data)
+  print('Pancreatic photo available:',name)
+  return (a['id'],'media/'+name)
+ except Exception as exc:
+  print('Pancreatic photo unavailable; browser source and schematic fallback:',name,type(exc).__name__)
+  return (a['id'],None)
+with ThreadPoolExecutor(max_workers=4) as pool:
+ pc_local=dict(pool.map(fetch_pc_photo,pc_manifest['assets']))
+for a in pc_manifest['assets']:
+ a['local']=pc_local[a['id']]
+
 for p in (ROOT/'src').iterdir():shutil.copy2(p,OUT/p.name)
-(OUT/'study-data.js').write_text('window.ATLAS_DATA = '+json.dumps(dict(pages=pages,photos=photos,refs=refs),ensure_ascii=False)+';\n')
+(OUT/'study-data.js').write_text('window.ATLAS_DATA = '+json.dumps(dict(pages=pages,photos=photos,refs=refs,pcPhotos=pc_manifest),ensure_ascii=False)+';\n')
 # Cache only public study assets; never cache CMS or authentication. Version based on content hash.
 files=sorted(p for p in OUT.rglob('*') if p.is_file() and 'admin' not in p.relative_to(OUT).parts)
 h=hashlib.sha256();[h.update(p.read_bytes()) for p in files];version=h.hexdigest()[:16];urls=['./']+['./'+p.relative_to(OUT).as_posix() for p in files]

@@ -1,0 +1,194 @@
+{
+  "assets": [
+    {
+      "id": "honeycomb",
+      "file": "pc-photo-honeycomb.jpg",
+      "caption": "Honeycomb — SCN microcystic memory cue",
+      "author": "Einebillion",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Honey_comb_with_capped_honey.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Honey_comb_with_capped_honey.jpg/960px-Honey_comb_with_capped_honey.jpg",
+      "fallback": "sunburst"
+    },
+    {
+      "id": "scn-gross",
+      "file": "pc-photo-scn-gross.png",
+      "caption": "Gross and microscopic comparison: SCN (D–I), MCN (A–C)",
+      "author": "Wei Chen, Nehaal Ahmed and Somashekar G. Krishna, Diagnostics 2023;13:65, Fig. 5",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.mdpi.com/2075-4418/13/1/65",
+      "url": "https://www.mdpi.com/diagnostics/diagnostics-13-00065/article_deploy/html/images/diagnostics-13-00065-g005.png",
+      "fallback": "sunburst"
+    },
+    {
+      "id": "scn-hist",
+      "file": "pc-photo-scn-hist.jpg",
+      "caption": "Serous cystadenoma — high-power H&E, cuboidal lining",
+      "author": "Nephron",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Pancreatic_serous_cystadenoma_-_high_mag.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pancreatic_serous_cystadenoma_-_high_mag.jpg",
+      "fallback": "sunburst"
+    },
+    {
+      "id": "mcn-hist",
+      "file": "pc-photo-mcn-hist.jpg",
+      "caption": "Mucinous cystadenoma — mucinous epithelium and underlying stroma",
+      "author": "Humpath",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Mucinous_cystadenoma_of_the_pancreas_7.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Mucinous_cystadenoma_of_the_pancreas_7.jpg",
+      "fallback": "egg"
+    },
+    {
+      "id": "grapes-photo",
+      "file": "pc-photo-grapes-photo.jpg",
+      "caption": "Green grapes on the vine — IPMN branch-duct memory cue",
+      "author": "Steve Howe (cheers2wine.com)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:VineyardGreenGrapes.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/VineyardGreenGrapes.jpg",
+      "fallback": "grapes"
+    },
+    {
+      "id": "ipmn-gross",
+      "file": "pc-photo-ipmn-gross.jpg",
+      "caption": "Main- and branch-duct IPMN — gross specimen and histology",
+      "author": "Hideki Shibata et al., Clin J Gastroenterol 2017;10:274–278",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Histopathology_of_intraductal_papillary_mucinous_neoplasm_types.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Histopathology_of_intraductal_papillary_mucinous_neoplasm_types.jpg",
+      "fallback": "branch"
+    },
+    {
+      "id": "ipmn-hist",
+      "file": "pc-photo-ipmn-hist.jpg",
+      "caption": "Pancreatobiliary-type IPMN — papillary histology",
+      "author": "Hideki Shibata et al., Clin J Gastroenterol 2017;10:274–278",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Histopathology_of_pancreatobiliary_intraductal_papillary_mucinous_neoplasm_in_the_pancreas.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Histopathology_of_pancreatobiliary_intraductal_papillary_mucinous_neoplasm_in_the_pancreas.jpg",
+      "fallback": "branch"
+    },
+    {
+      "id": "spn-gross",
+      "file": "pc-photo-spn-gross.jpg",
+      "caption": "SPN: CT, resected specimen with hemorrhagic degeneration (D–E), and histology (F)",
+      "author": "Fatmaelzahraa Abdelfattah Denewar et al., Egypt J Radiol Nucl Med 2025;56:55, Fig. 2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://link.springer.com/article/10.1186/s43055-025-01472-7",
+      "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1186%2Fs43055-025-01472-7/MediaObjects/43055_2025_1472_Fig2_HTML.jpg",
+      "fallback": "spn"
+    },
+    {
+      "id": "spn-hist",
+      "file": "pc-photo-spn-hist.jpg",
+      "caption": "Solid pseudopapillary tumor — H&E at two magnifications",
+      "author": "Mikael Häggström, MD",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Histopathology_of_solid_pseudopapillary_tumor.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Histopathology_of_solid_pseudopapillary_tumor.jpg/960px-Histopathology_of_solid_pseudopapillary_tumor.jpg",
+      "fallback": "spn"
+    },
+    {
+      "id": "balloon-photo",
+      "file": "pc-photo-balloon-photo.jpg",
+      "caption": "Water balloons — pseudocyst memory cue",
+      "author": "Michelle Grewe",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Water_balloons.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Water_balloons.jpg",
+      "fallback": "balloon"
+    },
+    {
+      "id": "hen-photo",
+      "file": "pc-photo-hen-photo.jpg",
+      "caption": "Broody hen on her nest — Mother Chicken Nest",
+      "author": "Cleur Monie",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:A_broody_hen_on_a_nest.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/A_broody_hen_on_a_nest.jpg/960px-A_broody_hen_on_a_nest.jpg",
+      "fallback": "hen"
+    },
+    {
+      "id": "pomegranate-photo",
+      "file": "pc-photo-pomegranate-photo.jpg",
+      "caption": "Split pomegranate — hemorrhagic SPN memory cue",
+      "author": "Susan Slater",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Pomegranate_cut_in_half.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Pomegranate_cut_in_half.jpg/960px-Pomegranate_cut_in_half.jpg",
+      "fallback": "pomegranate"
+    }
+  ],
+  "slots": [
+    {
+      "originalUrl": "https://images.openai.com/static-rsc-4/uEY0WDQXYZUZvKf3YZKB0COJYTCQ8z9Q6UDQW7IgusFAb6fpncZQ968h_MooylcebaUxrClnzhbNhKI31VZZlb_MsY-CuDDYqR8vbhIQxia96o-5JaJJAklzPS8eKxcVsKlFMR906yCFu2mN1FKhLDWJwd1Gs57FIu85duDXpT8?purpose=inline",
+      "replacement": "honeycomb"
+    },
+    {
+      "originalUrl": "https://images.openai.com/static-rsc-4/MhG7pCiQQYbBBIyoNPHRkd1IB1hlRA_LRVX10cQwtkUCMntWTPNscEi0xNZKZd-wj27JhdB3Ity_M0R-LX3XPpQBrqxgE5Ooipo2HtVsd1bKYn0VFwBWN8P8WURg-gUMUbgpt2Bjz9sek-n-6sb3BXNjE-OMzOl22RpH4PhLo6w?purpose=inline",
+      "replacement": "scn-gross"
+    },
+    {
+      "originalUrl": "https://images.openai.com/static-rsc-4/n6MDTybQpY-TC9OuO-Pm7nP2JeL-E23hLPY8vKGNnH7CwxSedppvu597oKz14Pb-mmTfONWIFV0i-oX14CqJBiqaTa8qCBBKvirr9lnOxvqKx_8g5GCSRvnw2KKNKbJZJECbKhf5bzmt7Rze7yKLS6XtnnScwkLItSV1Hn04myU?purpose=inline",
+      "replacement": "scn-hist"
+    },
+    {
+      "originalUrl": "https://images.openai.com/static-rsc-4/8JOYgEdDXZscqwyH4r_IuB60MZIqJWp9_QOhKhu9nNFafpLcaLIqee9NId2Rc1Qk48P_HFF-oF_FQxhJtTQIwi66-un3opNP91pVcIizOJsksQmrSokQ1_04lFTbgxn6jqn_1LdxmymrzlsLNDW_Gn-8PvQV8PTF8Wl43FzqDt8?purpose=inline",
+      "replacement": "mcn-hist"
+    },
+    {
+      "originalUrl": "https://images.openai.com/static-rsc-4/Ma0X_qg4R8NYVacqWV5al-2wHkAdhQhEC2lscAQpAzxqEzQZk8hjJWh-cKSg8wlwetqJX6llF45L-Wo1ia7Z4sihpNSu7LlKKGvOqP_6BMFpWqIeWAphNkBaVHPpobZcrvipZ62izxTo8qnM_OzaXQUUSdBtBNlPj8HaKciSeRPuVi5Rc_JdmJG6ZUtrfp_-?purpose=inline",
+      "replacement": "grapes-photo"
+    },
+    {
+      "originalUrl": "https://images.openai.com/static-rsc-4/WynbtiH8B_FF_SLAaNTjiim9M5KDHy4waE43A-je4GIJALA7TjOa03NDMkVAfRkWfYQBCjmrAePX-7pQnt_skFtdyR-uGWi9gwyVxe6BeN6M-4tqEe6Bm_lKQGFmrb7tpvu-2i2crA7-wFqn60pnZJqWYaWmLBBurty65WONNGU?purpose=inline",
+      "replacement": "ipmn-gross"
+    },
+    {
+      "originalUrl": "https://images.openai.com/static-rsc-4/3TOFkwfCQ-idXdIN_UVn0rZqTL79efXwoOX1QRRMbttlxIXYm5n3nyj8lZkIqBrucgvRFU1OIXFpOZVEJ9haEuEvt5Li5XxL2WJnMvCby9MYhIHuFZkGCeInDdEI4vxKpV5z6y6bsUgwGuk0Bxt78xeaoSwcw_qd26zNerswNC0?purpose=inline",
+      "replacement": "ipmn-hist"
+    },
+    {
+      "originalUrl": "https://images.openai.com/static-rsc-4/M4NQDiGMmvEDLh3cv2sjCQHGBCEAWU1b4n8owHyyc9SVrEgO_saKKHpK6AqDvcgfSROW1PkT2YxxWYUuUtcN0qVt5273NQkkExNyqfTdpoKmbrqWjy0SNeD4NGGe_oc-p7Cywkgw3evjssM7ohDwr0YCp5qfh8w4eDnSmzfz3oU?purpose=inline",
+      "replacement": "spn-gross"
+    },
+    {
+      "originalUrl": "https://images.openai.com/static-rsc-4/DjdHDbtTTr6comrt-4fsWSdDyqBalkXqvFOoaMOtgC8JH1Bp7fJ0Qaech3WSxOeFyG1XVWXDNeLbZ_XJug8kY40ytUj4JT_Awexgc6uSL6KxpQpmQuC61lKTazWYRTTWk4LTKbraccpAUwHa3O8mQCu7vOL3TORJQ5RJaZN6J6w?purpose=inline",
+      "replacement": "spn-hist"
+    },
+    {
+      "originalUrl": "https://images.openai.com/static-rsc-4/NUBARNCTpQjRO59d4XCXf9BwnJCcwynReUR8vnYZ9wuWH-OOyBkMMNYlezzSOsmTGHk4KADgy2yZlfoHcQazCR5gVglHKlWMjIUg5PB9S1IlJ5AQCCPv_jghnPo7VFOYm-osYXKNtl1cVzk63DBQ3ST4mhyalobjNoMNUMw0K9E?purpose=inline",
+      "replacement": "balloon-photo"
+    },
+    {
+      "originalUrl": "https://images.openai.com/static-rsc-4/6a0RrMsPM5uqWSfIqEPr7xn8t93w4eY0K8qtZ7MlM50-9WA1oQqIOy24zA5oQGzMX5OhTp7UioFkO-NzF68jHKVA30grAK10fQdYFmOGb1zV53OKW9pMy-3xn7KP5fgePA5eyCIas_2AIVtqvLhS7pwpg4VKiy7kZxSCqEbMAaw5c40afhMReoFAfuYFMwzu?purpose=inline",
+      "replacement": "honeycomb"
+    },
+    {
+      "originalUrl": "https://images.openai.com/static-rsc-4/6P6HOvcC__GNTwRzI3EYQtA64Z_VNgKllj_YuGhGAjqxwJZxolIunavTd7rX1_P05x0AyZYcFCOs5O0nXjLJWwMvNcQxA7SaZ4k0BIFy9rt9Pi9vqgxz-MVvhaNtEEd81rkLZzPmRbhCBOqMR59TbJJ3xlLHSe_fgej2yUyPp_U?purpose=inline",
+      "replacement": "hen-photo"
+    },
+    {
+      "originalUrl": "https://images.openai.com/static-rsc-4/EWxDfuyGEMazjqdZugvEkbdBaAESZt4Fh5-xzcU9Q8t5QZyf13dtAk3NsC-w7SJ2MzNcwBAgM-uy3355zVjclUE0VQUlJlaq2cggvxeJ-_r5AVlTZ-CM7pt5GSwBKqeabgRbNW8N2zxn3NZiBsR0-2isUaYDdbC-G9IYSHcR_7Q?purpose=inline",
+      "replacement": "grapes-photo"
+    },
+    {
+      "originalUrl": "https://images.openai.com/static-rsc-4/1w7Fi2OULv-tOZnj5AnXWeYmlsACdTwRkIzO65JO3ljxoaCr73BHaGI0lc5xaBrUIaCyieOqFgSuQACw1E2-8z95Ab6XI-D32Kto5VoU7D9bJN6qX2tj54ioIyF81oaIvaXiLcEAtImkbLHVyGUGV-s0CCKYxE7OiEu0_mJ1uu8?purpose=inline",
+      "replacement": "pomegranate-photo"
+    }
+  ]
+}

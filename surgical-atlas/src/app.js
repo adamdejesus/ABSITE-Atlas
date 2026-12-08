@@ -93,7 +93,20 @@ if('serviceWorker' in navigator && ['https:','http:'].includes(location.protocol
 /* Pancreatic cyst guide: preserve source text; use PDF-derived local diagrams. */
 function pcFigure(key,caption){const f='pancreatic-cysts-'+key+'.svg';return D.photos[f]?'<figure class="pc-figure"><a href="'+esc(D.photos[f])+'" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="'+esc(D.photos[f])+'" alt="'+esc(caption)+'"></a><figcaption>'+esc(caption)+'</figcaption></figure>':''}
 function pcGrid(items){return '<div class="pc-figures">'+items.map(([key,caption])=>pcFigure(key,caption)).join('')+'</div>'}
-function pcSourceImages(p){return '<h2>PDF-derived diagrams</h2><p>Vector shapes recovered from the supplied conversation PDF. These are schematics, not the original third-party pathology photos.</p>'+pcGrid(p.photos.map(f=>[f.replace(/^pancreatic-cysts-/,'').replace(/\.svg$/,''),f.replace(/^pancreatic-cysts-/,'').replace(/\.svg$/,'').replace(/-/g,' ')]))}
+
+function pcWebFigure(id){
+ const a=(D.pcPhotos?.assets||[]).find(x=>x.id===id);if(!a)return '';
+ const backup=D.photos['pancreatic-cysts-'+a.fallback+'.svg']||'';
+ return '<figure class="pc-figure pc-web-photo"><a href="'+esc(a.source)+'" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="'+esc(a.local||a.url)+'" data-pc-remote="'+esc(a.local?a.url:'')+'" data-pc-fallback="'+esc(backup)+'" alt="'+esc(a.caption)+'"></a><figcaption><strong>'+esc(a.caption)+'</strong><span class="pc-photo-status"></span><br>'+esc(a.author)+' · <a href="'+esc(a.licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(a.license)+'</a> · <a href="'+esc(a.source)+'" target="_blank" rel="noopener noreferrer">Image source</a> · Unmodified image</figcaption></figure>';
+}
+document.addEventListener('error',e=>{
+ const img=e.target;if(!(img instanceof HTMLImageElement)||!img.matches('.pc-web-photo img'))return;
+ if(img.dataset.pcRemote){const u=img.dataset.pcRemote;delete img.dataset.pcRemote;img.src=u;return}
+ const state=img.closest('figure')?.querySelector('.pc-photo-status');
+ if(img.dataset.pcFallback){const u=img.dataset.pcFallback;delete img.dataset.pcFallback;if(state)state.textContent=' — Source photo unavailable; schematic shown instead.';img.alt='Mnemonic schematic (not pathology photograph)';img.src=u;return}
+ img.hidden=true;if(state)state.textContent=' — Image unavailable; open the source link.';
+},true);
+function pcSourceImages(p){return '<h2>Licensed replacement photographs</h2><div class="pc-figures">'+(D.pcPhotos?.assets||[]).map(a=>pcWebFigure(a.id)).join('')+'</div>'+'<h2>PDF-derived diagrams</h2><p>Vector shapes recovered from the supplied conversation PDF. These are schematics, not the original third-party pathology photos.</p>'+pcGrid(p.photos.map(f=>[f.replace(/^pancreatic-cysts-/,'').replace(/\.svg$/,''),f.replace(/^pancreatic-cysts-/,'').replace(/\.svg$/,'').replace(/-/g,' ')]))}
 function renderPancreaticMarkdown(markdown){
 const plain=s=>s.replace(/&#x20;/gi,' ').replace(/\\([~*&])/g,'$1');
 const fmt=s=>esc(plain(s)).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/(^|[^*])\*([^*]+)\*/g,'$1<em>$2</em>');
@@ -114,7 +127,7 @@ for(let i=0;i<lines.length;i++){
  if(title.includes('revised Atlanta classification'))atlanta=true;
  continue}
  const im=l.match(/^\[([^\]]+)\]\((https:\/\/[^\s]+)\)$/);
- if(im){if(im[2].includes('images.openai.com/'))originalImageTitles.push(im[1]);continue}
+ if(im){if(im[2].includes('images.openai.com/')){originalImageTitles.push(im[1]);const slot=(D.pcPhotos?.slots||[]).find(x=>x.originalUrl===im[2]);if(slot)out.push(pcWebFigure(slot.replacement));}continue}
  if(l.startsWith('|')&&i+1<lines.length&&/^\s*\|[\s:|-]+\|\s*$/.test(lines[i+1])){
  const head=cells(l),rows=[];i++;while(i+1<lines.length&&lines[i+1].trim().startsWith('|'))rows.push(cells(lines[++i]));
  out.push('<div class="tablewrap" tabindex="0"><table><thead><tr>'+head.map(x=>'<th scope="col">'+fmt(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((x,j)=>j===0?'<th scope="row">'+fmt(x)+'</th>':'<td>'+fmt(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>');
@@ -125,6 +138,6 @@ for(let i=0;i<lines.length;i++){
  if(section===10&&l.startsWith('Imagine walking through a farm'))out.push(pcGrid(bySection[10]));
 }
 const toc='<details class="pc-toc" open><summary>On this page</summary><ol>'+nav.map(([n,t])=>'<li><button type="button" data-pc-scroll="pc-section-'+n+'">'+esc(t)+'</button></li>').join('')+'</ol></details>';
-return '<div class="pc-transcript">'+toc+out.join('\n')+'<details class="pc-toc"><summary>Original external image references (not included in PDF)</summary><ul>'+originalImageTitles.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul><p>The PDF contained schematic replacements, shown above.</p></details></div>';
+return '<div class="pc-transcript">'+toc+out.join('\n')+'<details class="pc-toc"><summary>Original chat image references (replaced with credited photographs above)</summary><ul>'+originalImageTitles.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul><p>Licensed replacement photographs appear in their corresponding slots; the PDF-derived schematics remain available.</p></details></div>';
 }
 document.addEventListener('click',event=>{const b=event.target.closest('[data-pc-scroll]');if(b)document.getElementById(b.dataset.pcScroll)?.scrollIntoView({behavior:'smooth',block:'start'});});

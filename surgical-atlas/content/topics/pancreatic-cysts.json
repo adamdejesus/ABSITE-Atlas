@@ -138,7 +138,7 @@
     "solid-pnet"
   ],
   "parent": null,
-  "note": "Original supplied Markdown preserved in this topic record. Diagrams use vector geometry recovered from the supplied PDF (pages 12–23); the original external pathology photographs were not present in that export. Original image-reference titles are retained separately, not misrepresented as the PDF schematics. Historical teaching estimates are retained from the original text. Recall questions are additional Atlas study aids.",
+  "note": "Original supplied Markdown preserved. PDF-derived diagrams are retained alongside licensed replacement photographs, credited individually. The original external image URLs are not used for display. Historical teaching estimates remain as in the original text. Recall questions are additional study aids.",
   "reviewed": "",
   "references": [
     "https://chatgpt.com/s/t_6b17741396188191949dc76db7623e68"
@@ -168,6 +168,6 @@
   ],
   "primaryImage": "pancreatic-cysts-matrix.svg",
   "primaryImageCaption": "CEA/amylase matrix — schematic recovered from PDF, p. 12.",
-  "visual_status": "Local PDF-derived vector diagrams; no remote image dependency.",
-  "source_status": "User-supplied Markdown, PDF-derived schematic drawings, and separately labeled active recall questions; not independently peer reviewed."
+  "visual_status": "PDF-derived local vector diagrams and licensed replacement photographs.",
+  "source_status": "User-supplied Markdown, PDF-derived schematics, licensed external photographs, and separately labeled active recall questions; not independently peer reviewed."
 }
