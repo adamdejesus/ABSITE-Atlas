@@ -1,0 +1,68 @@
+{
+  "id": "h-pylori-therapy",
+  "title": "H. pylori treatment — TACO and Please Make Tummy Better",
+  "cat": "GI / HPB",
+  "cue": "TACO · Please Make Tummy Better · 14–4–2",
+  "body": "## Triple therapy — TACO\n\n**Tacos hurt my belly.** Clarithromycin-based triple therapy. T means triple therapy, not a fourth drug.\n\n@T|Cue|Medication|Mechanism\nT|Triple therapy|Three medications\nA|Amoxicillin|Inhibits bacterial cell wall synthesis\nC|Clarithromycin|Inhibits the 50S ribosomal subunit\nO|Omeprazole|Proton pump inhibitor\n@end\n\n## Quadruple therapy — Please Make Tummy Better\n\nBismuth-based quadruple therapy.\n\n@T|Cue|Medication|Mechanism\nPlease (P)|PPI|Acid suppression\nMake (M)|Metronidazole|Damages bacterial DNA\nTummy (T)|Tetracycline|Inhibits the 30S ribosomal subunit\nBetter (B)|Bismuth|Antimicrobial and mucosal protective effects\n@end\n\n## When do you use each?\n\nThe 2024 ACG guidelines favor optimized bismuth quadruple therapy as empiric treatment when antibiotic susceptibility is unknown. Clarithromycin triple therapy is generally reserved for proven clarithromycin-sensitive infections.\n\n@GUIDEIMAGE|hpylori-decision.svg|Confirmed clarithromycin susceptibility versus unknown susceptibility; always confirm eradication.\n\n@T|Clinical scenario|Preferred answer\nUnknown susceptibility|Bismuth quadruple\nPrevious macrolide exposure|Avoid empiric clarithromycin\nConfirmed clarithromycin susceptibility|TACO is an option\nTrue penicillin allergy|Bismuth quadruple\nFailed clarithromycin triple therapy|Optimized bismuth quadruple, if not previously used\nFailed optimized bismuth quadruple|Consider rifabutin triple therapy if appropriate\n@end\n\n## Drug doses worth memorizing\n\n@T|Medication|Typical adult dose\nTriple therapy|14 days\nAmoxicillin|1 g BID\nClarithromycin|500 mg BID\nOmeprazole|20 mg BID\nOptimized quadruple therapy|14 days\nPPI|BID\nMetronidazole|500 mg TID–QID\nTetracycline|500 mg QID\nBismuth subsalicylate|300–524 mg QID\n@end\n\n## The 14–4–2 rule\n\n**14 days** of treatment; **4 weeks** after antibiotics before test of cure; **2 weeks** off PPI/PCAB before testing.\n\nConfirm eradication with a urea breath test, stool antigen test or appropriate biopsy-based testing. Hold antibiotics and bismuth for at least 4 weeks and PPIs/PCABs for 2 weeks before testing. Serology cannot establish eradication.\n\n## ABSITE traps\n\nDo not automatically substitute doxycycline for tetracycline in optimized quadruple therapy. Bismuth can cause benign black stools. Avoid empiric clarithromycin with unknown susceptibility or prior macrolide exposure.",
+  "primaryImage": "hpylori-taco-pmtb.svg",
+  "primaryImageCaption": "TACO · Please Make Tummy Better · 14–4–2",
+  "primaryRows": [
+    {
+      "cue": "TACO",
+      "meaning": "Triple therapy: amoxicillin, clarithromycin, omeprazole"
+    },
+    {
+      "cue": "PMTB",
+      "meaning": "PPI, metronidazole, tetracycline, bismuth"
+    },
+    {
+      "cue": "14–4–2",
+      "meaning": "14 days treatment; 4 weeks until test; 2 weeks off PPI/PCAB"
+    }
+  ],
+  "photos": [
+    "hpylori-taco-pmtb.svg",
+    "hpylori-decision.svg"
+  ],
+  "qa": [
+    {
+      "key": "taco",
+      "question": "What does TACO stand for?",
+      "answer": "Triple therapy: amoxicillin, clarithromycin, omeprazole."
+    },
+    {
+      "key": "pmtb",
+      "question": "What does Please Make Tummy Better stand for?",
+      "answer": "PPI, metronidazole, tetracycline, bismuth."
+    },
+    {
+      "key": "empiric",
+      "question": "Preferred empiric H. pylori therapy?",
+      "answer": "Optimized bismuth quadruple therapy."
+    },
+    {
+      "key": "susceptibility",
+      "question": "When is clarithromycin triple therapy appropriate?",
+      "answer": "When clarithromycin susceptibility is demonstrated and the regimen is otherwise appropriate."
+    },
+    {
+      "key": "14-4-2",
+      "question": "What is the 14–4–2 rule?",
+      "answer": "14 days of therapy; at least 4 weeks until test of cure; off PPIs for 2 weeks."
+    }
+  ],
+  "references": [
+    "https://pubmed.ncbi.nlm.nih.gov/39626064/",
+    "https://gi.org/journals-publications/ebgi/schoenfeld_sep2024/"
+  ],
+  "related": [
+    "1-stomach",
+    "pancreatic-cysts"
+  ],
+  "parent": null,
+  "video": "",
+  "reviewed": "",
+  "note": "ACG 2024: avoid empiric clarithromycin-based triple therapy. This is an educational regimen comparison, not patient-specific prescribing.",
+  "visual_status": "Approved mnemonic concepts redrawn as locally hosted vector teaching cards; illustrations are schematics, not clinical images.",
+  "source_status": "Approved chat guide and active recall, transcribed into native Atlas records; external photo previews replaced by original local teaching illustrations."
+}

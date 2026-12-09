@@ -1,0 +1,100 @@
+{
+  "id": "liver-abscesses",
+  "title": "Liver abscesses and hydatid cysts — Pus, Paste, Parasite",
+  "cat": "GI / HPB",
+  "cue": "Pus · Paste · Parasite — 3 M's and PAIR",
+  "body": "## Master comparison table\n\n@T|Feature|Pyogenic|Amebic|Echinococcal\nMemory image|Pus|Anchovy paste|Daughter cysts\nEtiology|Bacteria|Entamoeba histolytica|Echinococcus granulosus\nRelative frequency|Most common in US|Endemic regions|Endemic regions\nRisk factor|Biliary tract disease|Mexico, India, contaminated food/water|Sheep and dog exposure\nTransmission|Biliary, portal or hematogenous|Fecal–oral, then portal spread|Ingestion of eggs\nCommon organisms|E. coli, Klebsiella, streptococci, anaerobes|Protozoan|Tapeworm\nContents|Purulent fluid|Anchovy-paste necrotic material|Hydatid fluid and daughter cysts\nLocation|Variable|Usually right lobe|Liver most commonly\nImaging|Rim-enhancing collection|Often solitary hypodense collection|Double wall, daughter cysts, ± calcification\nDiagnosis|Blood and aspirate cultures|Serology and imaging|Imaging and serology\nFirst-line medication|Broad-spectrum antibiotics|Metronidazole|Albendazole when indicated\nDrainage|Usually yes|Not routinely|Selected controlled procedures only\nClassic complication|Sepsis|Rupture into pericardium|Anaphylaxis and dissemination\n@end\n\nThe approximate 80% pyogenic frequency from the original whiteboard is a traditional teaching association in some populations, not a universal epidemiologic percentage.\n\n## A. Pyogenic — Pus from the biliary pipe\n\nImagine an infected bile duct delivering bacteria into the liver, producing a collection of pus requiring drainage. Most common in the US; biliary tract is a leading source; E. coli is a classic organism; drain when indicated.\n\nBroad-spectrum antibiotics covering enteric gram-negative organisms and anaerobes, such as ceftriaxone plus metronidazole, with percutaneous drainage when appropriate. Selected small uncomplicated abscesses may respond to antibiotics alone. Surgical drainage is considered when percutaneous treatment fails, the abscess ruptures or another intra-abdominal condition requires surgery. If the biliary system is obstructed, decompress the source when indicated.\n\n@T|Organism or presentation|Think\nKlebsiella liver abscess with visual symptoms|Metastatic endophthalmitis\nCryptogenic liver abscess|Consider occult colorectal pathology\nStreptococcus or Staphylococcus bacteremia without apparent abdominal source|Consider hematogenous spread, including endocarditis\nMultiple liver abscesses with biliary obstruction|Ascending biliary infection\n@end\n\n## B. Amebic — Mexico, Metronidazole, Medical management\n\nThe 3 M's: Mexico (and India) are classic endemic regions; metronidazole (Flagyl) kills invasive trophozoites; medical management is the norm for an anchovy-paste abscess.\n\n@GUIDEIMAGE|liver-amebic-steps.svg|Treat invasive liver disease with metronidazole, then eradicate intestinal organisms with a luminal agent.\n\nMetronidazole 750 mg TID for 7–10 days, followed by a luminal agent such as paromomycin. Metronidazole alone does not reliably eradicate residual intestinal organisms.\n\n## Exceptions to no drainage\n\nConsider drainage for large left-lobe abscesses at risk for pericardial rupture, failure to improve after several days of appropriate therapy, impending rupture, secondary bacterial infection or uncertain diagnosis.\n\n## C. Echinococcal — The dangerous double-walled balloon\n\nDaughter cysts, Dogs, Double wall — Danger if disrupted.\n\n@T|Mnemonic|Association\nDogs|Definitive host\nDaughter cysts|Characteristic internal cysts\nDouble wall|Characteristic ultrasound appearance\nDanger|Anaphylaxis and parasite dissemination following spillage\n@end\n\n@GUIDEIMAGE|liver-hydatid-cycle.svg|Dog definitive host; sheep intermediate host; humans accidental intermediate hosts.\n\nDogs carry adult tapeworms in the intestine and pass eggs in feces. Sheep ingest eggs and develop hydatid cysts. Humans ingest eggs from contaminated food, water or soil; larvae commonly reach the liver and lungs.\n\n## Diagnostic findings\n\n@T|Finding|Association\nDouble wall|Hydatid cyst\nDaughter cysts|Multivesicular hydatid disease\nWater lily sign|Detached internal membrane\nPeripheral calcification|May occur, particularly in degenerating cysts\nHydatid sand|Protoscolices and parasitic debris\nIndirect hemagglutination test|Classic serologic test\nELISA|Common antibody-based diagnostic test\nEosinophilia|May occur; absence does not exclude disease\n@end\n\n## Treatment — Albendazole and PAIR\n\nDo not perform unplanned aspiration of a suspected hydatid cyst: spillage can cause anaphylaxis and dissemination. Distinguish controlled therapeutic drainage from routine abscess drainage.\n\n@GUIDEIMAGE|liver-hydatid-pair.svg|PAIR: puncture, aspiration, injection, re-aspiration. Conceptual schematic, not a procedural guide.\n\nAlbendazole is used alone or in conjunction with interventions according to stage, size and location. PAIR should not be used when biliary communication is present. Complicated cysts often require surgery, with precautions against spillage. Inactive uncomplicated cysts may be followed with imaging.\n\n## Advanced ABSITE knowledge — WHO classification\n\n@GUIDEIMAGE|liver-hydatid-who-stages.svg|CE1 unilocular; CE2 daughter cysts; CE3a water lily; CE3b Swiss cheese; CE4 degenerated; CE5 calcified wall.\n\n@T|Stage|General treatment pattern\nCE1 and CE3a, smaller than 5 cm|Albendazole\nCE1 and CE3a, 5–10 cm|PAIR + albendazole, if appropriate\nCE1 and CE3a, larger than 10 cm|Specialist percutaneous treatment + albendazole\nCE2 and CE3b, 5 cm or smaller|Initial albendazole\nCE2 and CE3b, larger than 5 cm|Surgery + albendazole generally favored\nCE4 and CE5, uncomplicated inactive|Watch and wait\n@end\n\n2025 WHO stage-based approach for uncomplicated hepatic disease. Biliary communication, infection, rupture and other complications modify management.\n\n## Original whiteboard reference\n\n@GUIDEIMAGE|liver-abscess-whiteboard.webp|Your original handwritten three-column whiteboard, cropped to the written area. The 80% estimate and drainage notes are preserved; see management caveats above.",
+  "primaryImage": "liver-abscess-master.svg",
+  "primaryImageCaption": "Pus · Paste · Parasite — 3 M's and PAIR",
+  "primaryRows": [
+    {
+      "cue": "Pus",
+      "meaning": "Pyogenic: biliary source, E. coli, antibiotics and drainage"
+    },
+    {
+      "cue": "Paste",
+      "meaning": "Amebic: Mexico/India, Flagyl then luminal agent; no routine drainage"
+    },
+    {
+      "cue": "Parasite",
+      "meaning": "Echinococcal: dogs, daughter cysts, double wall, danger from spillage; albendazole and stage-specific treatment"
+    }
+  ],
+  "photos": [
+    "liver-abscess-whiteboard.webp",
+    "liver-abscess-master.svg",
+    "liver-amebic-steps.svg",
+    "liver-hydatid-cycle.svg",
+    "liver-hydatid-pair.svg",
+    "liver-hydatid-who-stages.svg"
+  ],
+  "qa": [
+    {
+      "key": "biliary",
+      "question": "What is a leading source of pyogenic liver abscess?",
+      "answer": "Biliary tract infection."
+    },
+    {
+      "key": "pyogenic-drain",
+      "question": "How do you treat a typical drainable pyogenic liver abscess?",
+      "answer": "Broad-spectrum antibiotics and percutaneous drainage."
+    },
+    {
+      "key": "paste",
+      "question": "Which liver abscess contains anchovy-paste material?",
+      "answer": "Amebic liver abscess."
+    },
+    {
+      "key": "luminal",
+      "question": "What drug follows metronidazole in amebic liver abscess?",
+      "answer": "A luminal amebicide, such as paromomycin."
+    },
+    {
+      "key": "amebic-drain",
+      "question": "Does an uncomplicated amebic liver abscess routinely require drainage?",
+      "answer": "No."
+    },
+    {
+      "key": "left-lobe",
+      "question": "Why are large left-lobe amebic abscesses particularly concerning?",
+      "answer": "Risk of rupture into the pericardium."
+    },
+    {
+      "key": "daughter",
+      "question": "What hepatic lesion contains daughter cysts?",
+      "answer": "Echinococcal hydatid cyst."
+    },
+    {
+      "key": "rupture",
+      "question": "What is the major risk of uncontrolled hydatid cyst rupture?",
+      "answer": "Anaphylaxis and parasite dissemination."
+    },
+    {
+      "key": "pair",
+      "question": "What does PAIR stand for?",
+      "answer": "Puncture, aspiration, injection, re-aspiration."
+    },
+    {
+      "key": "biliary-communication",
+      "question": "What communication contraindicates PAIR?",
+      "answer": "Biliary communication."
+    }
+  ],
+  "references": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8040501/",
+    "https://www.who.int/publications/i/item/9789240110472",
+    "https://www.ncbi.nlm.nih.gov/books/NBK616284/table/fm-ch1.tab1/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK616291/table/ch1.tab1/"
+  ],
+  "related": [
+    "solid-hcc",
+    "solid-icc",
+    "pancreatic-cysts"
+  ],
+  "parent": null,
+  "video": "",
+  "reviewed": "",
+  "note": "Original whiteboard photo preserved as a compressed crop. Hydatid disease is a parasitic cyst, not a routine pyogenic abscess. The stage-based recommendations concern uncomplicated hepatic disease.",
+  "visual_status": "Approved mnemonic concepts redrawn as locally hosted vector teaching cards; illustrations are schematics, not clinical images.",
+  "source_status": "Approved chat guide and active recall, transcribed into native Atlas records; external photo previews replaced by original local teaching illustrations."
+}

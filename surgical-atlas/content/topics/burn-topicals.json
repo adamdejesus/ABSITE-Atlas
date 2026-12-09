@@ -1,0 +1,74 @@
+{
+  "id": "burn-topicals",
+  "title": "Topical burn antimicrobials — silver nitrate, mafenide, sulfadiazine",
+  "cat": "Critical care",
+  "cue": "Na–NO · MA = MA · Sulfa–Cells",
+  "body": "## Silver nitrate — Na and NO\n\n**N**itr**a**te → Na ↓ (hyponatremia). N = NO significant eschar penetration. Hypochloremia and black staining are additional associations.\n\n## Mafenide acetate — MA = MA\n\n**M**afenide **A**cetate = **M**etabolic **A**cidosis. MAfenide goes Miles Across eschar — all the way into cartilage. Classically used for deep ear burns to prevent suppurative chondritis.\n\n## Silver sulfadiazine — Sulfa affects blood cells\n\nRed cells: hemolysis risk in G6PD deficiency. White cells: transient leukopenia, particularly neutropenia.\n\n## Master comparison table\n\n@T|Feature|Silver nitrate|Mafenide acetate|Silver sulfadiazine\nMemory cue|Na–NO|MA = MA|Sulfa–Cells\nBrand name|—|Sulfamylon|Silvadene\nPreparation|0.5% solution|Cream or 5% solution|1% cream\nEschar penetration|No significant penetration|Yes|Poor\nCartilage penetration|Poor|Yes|Poor\nMajor toxicity|Hyponatremia, hypochloremia|Metabolic acidosis|Leukopenia\nAdditional toxicity|Black staining|Painful application|Hemolysis in G6PD deficiency\nAntifungal activity|Limited|Poor|Some\nClassic indication|Antimicrobial dressings|Deep burns, ear burns|Traditional topical burn treatment\n@end\n\n## Understand the mechanism\n\n@GUIDEIMAGE|burn-topicals-mechanisms.svg|Silver precipitation, carbonic anhydrase inhibition, and sulfonamide-associated hematologic toxicity.\n\nSilver nitrate: Ag⁺ binds Cl⁻ → insoluble AgCl; limited penetration and electrolyte disturbances, including Na⁺ and Cl⁻ depletion.\n\nMafenide acetate: carbonic anhydrase inhibition → renal bicarbonate loss → hyperchloremic non-anion-gap metabolic acidosis → compensatory hyperventilation.\n\nSilver sulfadiazine: sulfonamide-associated hematologic toxicity → leukopenia and possible hemolysis.\n\n## Classic ABSITE presentations\n\n@T|Question stem|Answer\nHyponatremia after topical therapy|Silver nitrate\nHypochloremia|Silver nitrate\nUnexplained non-gap metabolic acidosis|Mafenide acetate\nCarbonic anhydrase inhibition|Mafenide acetate\nBest eschar penetration among these three|Mafenide acetate\nDeep auricular cartilage burn|Mafenide acetate\nTransient neutropenia|Silver sulfadiazine\nG6PD-associated hemolysis|Silver sulfadiazine\nDelayed re-epithelialization|Silver sulfadiazine\nBlack staining|Silver nitrate\n@end\n\nSilver sulfadiazine is not necessarily preferred for contemporary superficial partial-thickness burn care because it can delay healing. These are classic exam pharmacology distinctions.",
+  "primaryImage": "burn-topicals-master.svg",
+  "primaryImageCaption": "Na–NO · MA = MA · Sulfa–Cells",
+  "primaryRows": [
+    {
+      "cue": "Na–NO",
+      "meaning": "Silver nitrate: hyponatremia; no significant eschar penetration"
+    },
+    {
+      "cue": "MA = MA",
+      "meaning": "Mafenide acetate: metabolic acidosis; penetrates eschar and cartilage"
+    },
+    {
+      "cue": "Sulfa–Cells",
+      "meaning": "Silver sulfadiazine: leukopenia and G6PD-associated hemolysis risk"
+    }
+  ],
+  "photos": [
+    "burn-topicals-master.svg",
+    "burn-topicals-mechanisms.svg"
+  ],
+  "qa": [
+    {
+      "key": "na",
+      "question": "Which topical burn antimicrobial causes hyponatremia?",
+      "answer": "Silver nitrate."
+    },
+    {
+      "key": "ma",
+      "question": "Which topical burn antimicrobial causes metabolic acidosis?",
+      "answer": "Mafenide acetate."
+    },
+    {
+      "key": "ca",
+      "question": "Why does mafenide cause non-anion-gap metabolic acidosis?",
+      "answer": "Carbonic anhydrase inhibition and bicarbonate loss."
+    },
+    {
+      "key": "ear",
+      "question": "Which topical agent is classically used for deep ear burns?",
+      "answer": "Mafenide acetate."
+    },
+    {
+      "key": "wbc",
+      "question": "Which topical agent causes transient leukopenia?",
+      "answer": "Silver sulfadiazine."
+    },
+    {
+      "key": "g6pd",
+      "question": "Which topical agent may cause hemolysis in G6PD deficiency?",
+      "answer": "Silver sulfadiazine."
+    }
+  ],
+  "references": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090658/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1471990/",
+    "https://academic.oup.com/burnstrauma/article/doi/10.1186/s41038-017-0096-6/5680341"
+  ],
+  "related": [
+    "h-pylori-therapy",
+    "liver-abscesses"
+  ],
+  "parent": null,
+  "video": "",
+  "reviewed": "",
+  "note": "Classic examination associations; topical agent selection varies by burn depth, location and burn-center protocol.",
+  "visual_status": "Approved mnemonic concepts redrawn as locally hosted vector teaching cards; illustrations are schematics, not clinical images.",
+  "source_status": "Approved chat guide and active recall, transcribed into native Atlas records; external photo previews replaced by original local teaching illustrations."
+}
