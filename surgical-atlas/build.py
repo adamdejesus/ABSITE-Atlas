@@ -26,9 +26,15 @@ for f in (ROOT/'content/topics').glob('*.json'):
  p['related']=[str(x) for x in p.get('related',[]) or []];p['parent']=p.get('parent') or None;p['note']=p.get('note') or '';p['reviewed']=p.get('reviewed') or ''
  p['references']=[safe_url(x) for x in p.get('references',[]) or []];p['video']=safe_url(p['video']) if p.get('video') else ''
  pages.append(p)
-# original order, followed by new ID strings; preserve IDs rather than array indexes
+# Permanent mnemonic numbers come from the append-only published sequence.
+# Unlisted new records remain visible at the end; append their IDs in publication order.
 order=json.loads((ROOT/'content/chat_sequence.json').read_text())['order']
-pages.sort(key=lambda p:(order.index(p['id']) if p['id'] in order else len(order),p['id']))
+assert len(order)==len(set(order)), 'Duplicate ID in mnemonic index'
+known=set(order)
+full_order=order+sorted(p['id'] for p in pages if p['id'] not in known)
+number_by_id={pid:i+1 for i,pid in enumerate(full_order)}
+for p in pages:p['mnemonicNumber']=number_by_id[p['id']]
+pages.sort(key=lambda p:p['mnemonicNumber'])
 ids={p['id'] for p in pages};assert len(ids)==len(pages)
 for p in pages:
  assert all(x in ids for x in p['related']),f'Missing related topic: {p["id"]}'
