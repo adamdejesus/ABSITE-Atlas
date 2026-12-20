@@ -1,0 +1,187 @@
+{
+  "id": "merkel-urkel",
+  "title": "Merkel cell carcinoma — Old, malignant Urkel",
+  "cat": "Oncology",
+  "cue": "Old, malignant Urkel: “Did I do that, again?”",
+  "body": "## The one-minute whiteboard memory palace\n\n**URKEL = MERKEL.** Draw a 70-year-old smiling stick figure with large glasses, a red-purple ear nodule, two red leaking suspenders and tight high-waisted pants. Add the sun, genius brain, Red Bull can, RT machine, PET dog, CT cap and recurrence calendar. Each object retrieves a fact without needing an arbitrary acronym.\n\n## Diagnosis and clinical recognition\n\nAEIOU describes the classic clinical profile: asymptomatic (painless), expanding rapidly, immune suppressed, older than 50 and UV-exposed fair skin. MCC is a rare, aggressive cutaneous neuroendocrine malignancy. Both Merkel cell polyomavirus-associated and UV-associated tumors occur.\n\n@T|Marker|Merkel cell carcinoma|Small cell lung carcinoma\nCK20|Usually positive; perinuclear dot-like pattern|Usually negative\nTTF-1|Usually negative|Usually positive\nSynaptophysin|Positive|Positive\nChromogranin and NSE|Often positive; NSE is nonspecific|May be positive\n@end\n\n## Stage the PET wearing a CT CAP\n\nAfter diagnostic skin biopsy, assess the skin and draining nodal basins. Whole-body FDG PET/CT is preferred when available; contrast-enhanced CT chest/abdomen/pelvis is an alternative, with CT neck for a head/neck primary. Confirm suspicious nodes by needle biopsy. The dog and cap are memory objects, not diagnostic tests for the original skin lesion.\n\n## Management: map, margin, radiate\n\n@T|Clinical situation|Management\nBiopsy-proven, clinically N0 M0|SLNB before or concurrent with WLE; aim for 1–2 cm clinical margins where feasible\nPositive SLNB|Regional nodal radiotherapy and/or completion lymphadenectomy after multidisciplinary discussion\nNegative SLNB|Nodal surveillance; consider nodal RT for profound immunosuppression or unreliable/false-negative SLNB\nClinically suspicious nodes|Needle biopsy; if confirmed, regional nodal dissection with RT or definitive RT if inoperable\nUnresectable or distant metastatic|PD-1/PD-L1 immunotherapy for appropriate patients\n@end\n\nSLNB is recommended in suitable clinically node-negative, nonmetastatic patients regardless of tumor diameter. Do not perform WLE first if this would disrupt lymphatic mapping. Narrower margins may be reasonable in anatomically constrained sites when combined with RT.\n\n## Five reasons to use adjuvant radiation\n\nRecall Urkel from head to waist:\n\n@T|Whiteboard clue|High-risk feature\nBig purple ear nodule|Primary tumor ≥1 cm\nHead and neck|Head/neck primary\nCracked glasses|Immunosuppression\nLeaking suspenders|Lymphovascular invasion\nTight pants|Microscopically positive or limited surgical margins\n@end\n\nAdjuvant radiation improves locoregional control and is recommended for tumors ≥1 cm and/or adverse prognostic features in the ESMO–EURACAN guideline. Exception: selected very-low-risk tumors may be observed after specialist review. RT is treatment; the sun is an etiologic risk cue. The suspenders symbolize lymphatic spread, not the actual lymphatic drainage of the ear.\n\n## “Did I do that, again?”\n\nThe calendar refers to an older surgical review reporting that 96% of recurrences arose within five years. A 2022 cohort reported approximately 95% of recurrences within three years and a five-year cumulative recurrence risk of 40%. These are recurrence statistics, not mortality; absolute risk varies by disease stage.\n\n## ABSITE example\n\nA 70-year-old with a painless 1.5 cm red-purple ear nodule, biopsy confirmed as MCC and no regional or distant metastases on staging: SLNB before or at WLE with 1–2 cm margins as anatomy permits, then adjuvant primary-site radiation. Manage the nodal basin based on SLNB findings.\n\n## TNM staging companion\n\n@SOLIDLINK|solid-merkel\n",
+  "primaryRows": [
+    {
+      "cue": "Old malignant Urkel (70 y/o)",
+      "meaning": "Merkel cell carcinoma: aggressive cutaneous neuroendocrine carcinoma, commonly presenting in older adults."
+    },
+    {
+      "cue": "Sun on his ear + smile",
+      "meaning": "UV-exposed head/neck; painless red-to-violaceous nodule."
+    },
+    {
+      "cue": "RED BULL + speed lines",
+      "meaning": "Red/blue-purple nodule that expands rapidly."
+    },
+    {
+      "cue": "Genius brain · NSE+",
+      "meaning": "Neuroendocrine differentiation: NSE often positive; synaptophysin and chromogranin support the diagnosis."
+    },
+    {
+      "cue": "CYTO-VISION 20/20",
+      "meaning": "CK20 positive, usually perinuclear dot-like pattern; TTF-1 usually negative."
+    },
+    {
+      "cue": "Cracked glasses",
+      "meaning": "Immunosuppression increases risk and is an adverse prognostic feature."
+    },
+    {
+      "cue": "Two suspenders numbered 1 and 2",
+      "meaning": "Wide local excision (WLE) with 1–2 cm clinical margins when feasible."
+    },
+    {
+      "cue": "Green nodes on suspenders",
+      "meaning": "Occult regional lymphatic spread; sentinel lymph node biopsy (SLNB) for clinically node-negative, nonmetastatic disease."
+    },
+    {
+      "cue": "Purple leaks + tight pants",
+      "meaning": "Lymphovascular invasion and limited/positive margins: high-risk features favoring adjuvant radiation."
+    },
+    {
+      "cue": "Ear nodule ≥1 cm + RT machine",
+      "meaning": "Tumor ≥1 cm and head/neck location favor adjuvant radiation."
+    },
+    {
+      "cue": "PET dog + CT CAP hat",
+      "meaning": "Whole-body FDG PET/CT or contrast CT chest/abdomen/pelvis; include neck for head/neck primary."
+    },
+    {
+      "cue": "“Did I do that, AGAIN?” + 5-year calendar",
+      "meaning": "High recurrence risk; an older review reports 96% of recurrences within five years, not a 96% mortality rate."
+    }
+  ],
+  "primaryImage": "merkel-urkel-whiteboard.webp",
+  "primaryImageCaption": "Approved one-minute stick-figure whiteboard mnemonic. *96% of recurrences by five years describes timing in an older review, not mortality.",
+  "photos": [
+    "merkel-urkel-whiteboard.webp"
+  ],
+  "qa": [
+    {
+      "key": "recognition",
+      "question": "What skin malignancy typically presents as a rapidly enlarging painless violaceous nodule on the sun-exposed skin of an older adult?",
+      "answer": "Merkel cell carcinoma."
+    },
+    {
+      "key": "age",
+      "question": "What is the typical age at Merkel cell carcinoma diagnosis?",
+      "answer": "About 70 years (older adults)."
+    },
+    {
+      "key": "histology",
+      "question": "What broad histologic class is Merkel cell carcinoma?",
+      "answer": "Poorly differentiated cutaneous neuroendocrine carcinoma (small round blue cells)."
+    },
+    {
+      "key": "ck20",
+      "question": "What is the classic CK20 staining pattern in Merkel cell carcinoma?",
+      "answer": "Positive perinuclear dot-like staining."
+    },
+    {
+      "key": "ttf1",
+      "question": "What immunostains differentiate Merkel cell from small cell lung carcinoma?",
+      "answer": "Merkel typically CK20+/TTF-1−; small cell lung typically CK20−/TTF-1+."
+    },
+    {
+      "key": "nse",
+      "question": "What other classic neuroendocrine marker is recalled by Urkel’s genius brain?",
+      "answer": "Neuron-specific enolase (NSE), often positive but nonspecific."
+    },
+    {
+      "key": "virus",
+      "question": "What virus is associated with Merkel cell carcinoma?",
+      "answer": "Merkel cell polyomavirus (MCPyV)."
+    },
+    {
+      "key": "aeiou",
+      "question": "What clinical features make up AEIOU?",
+      "answer": "Asymptomatic, Expanding rapidly, Immune suppression, Older age (>50), UV-exposed fair skin."
+    },
+    {
+      "key": "stage-imaging",
+      "question": "What staging imaging is appropriate for Merkel cell carcinoma?",
+      "answer": "Whole-body FDG PET/CT preferred when available, or contrast CT chest/abdomen/pelvis (include neck for head/neck primary)."
+    },
+    {
+      "key": "wle-margin",
+      "question": "What surgical margins are generally targeted for Merkel cell carcinoma?",
+      "answer": "1–2 cm when anatomically feasible."
+    },
+    {
+      "key": "slnb-size",
+      "question": "What primary tumor size threshold is required for SLNB in clinically N0 M0 Merkel cell carcinoma?",
+      "answer": "None; even small tumors may harbor occult nodal metastasis."
+    },
+    {
+      "key": "slnb-timing",
+      "question": "When should SLNB be performed relative to WLE?",
+      "answer": "Before or concurrently with definitive excision."
+    },
+    {
+      "key": "rt-threshold",
+      "question": "What primary Merkel cell tumor diameter is a classic indication for adjuvant radiotherapy?",
+      "answer": "≥1 cm (or adverse prognostic factors)."
+    },
+    {
+      "key": "rt-features",
+      "question": "What five high-risk features favor adjuvant primary-site RT in the exam algorithm?",
+      "answer": "Tumor ≥1 cm, close/positive margins, lymphovascular invasion, head/neck site and immunosuppression."
+    },
+    {
+      "key": "slnb-positive",
+      "question": "How is a positive sentinel node managed in Merkel cell carcinoma?",
+      "answer": "Nodal RT and/or completion lymph node dissection after multidisciplinary evaluation."
+    },
+    {
+      "key": "slnb-negative",
+      "question": "How is a negative sentinel node usually managed?",
+      "answer": "Nodal surveillance; consider elective nodal RT in high false-negative risk or profound immunosuppression."
+    },
+    {
+      "key": "palpable-node",
+      "question": "What is the next step for clinically suspicious regional nodes?",
+      "answer": "Confirm with needle biopsy and stage; if node-positive, treat the regional basin rather than doing SLNB."
+    },
+    {
+      "key": "metastatic",
+      "question": "What systemic therapy is preferred for eligible patients with advanced/unresectable Merkel cell carcinoma?",
+      "answer": "PD-1/PD-L1 immune checkpoint inhibition."
+    },
+    {
+      "key": "recurrence-96",
+      "question": "What does Urkel’s 96% by 5 years calendar represent?",
+      "answer": "In an older review, 96% of recurrences occurred within 5 years; NOT 96% mortality or absolute recurrence risk."
+    },
+    {
+      "key": "recurrence-95",
+      "question": "When do approximately 95% of MCC recurrences occur, according to a 2022 cohort?",
+      "answer": "Within 3 years of diagnosis."
+    },
+    {
+      "key": "case",
+      "question": "A painless 1.5 cm ear MCC, clinically N0 M0: treatment?",
+      "answer": "SLNB before/concurrent with WLE (1–2 cm as feasible), followed by adjuvant primary-site RT; nodal management depends on SLNB."
+    }
+  ],
+  "references": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11145756/",
+    "https://www.cancer.gov/types/skin/hp/merkel-cell-treatment-pdq",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3570924/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8867389/",
+    "https://www.oncotarget.com/article/4500/text/"
+  ],
+  "related": [
+    "solid-merkel",
+    "solid-melanoma",
+    "solid-cscc"
+  ],
+  "parent": null,
+  "video": "",
+  "reviewed": "2026-12-19",
+  "note": "Educational mnemonic, not a clinical staging calculator. The 96% statistic is the timing of recurrence in an older review; it is not five-year mortality. CT neck is added for head/neck primaries. Independent clinical editorial review remains outstanding.",
+  "visual_status": "Owner-approved original stick-figure memory palace, locally hosted in WebP. No third-party question-bank image or artwork copied.",
+  "source_status": "Owner-approved whiteboard mnemonic and clinical teaching explanation adapted from the December 17 conversation; treatment and recurrence caveats checked against cited references."
+}
