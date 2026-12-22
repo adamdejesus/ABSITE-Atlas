@@ -23,7 +23,7 @@ for f in (ROOT/'content/topics').glob('*.json'):
  for ln in p['body'].splitlines():
   if ln.startswith('@SOLIDIMAGE|'): assert ln.split('|',1)[1] in photos,f'Missing inline image: {f}'
  assert isinstance(p.get('primaryRows'),list) and p['primaryRows'] and all(isinstance(r.get(k),str) and r[k].strip() for r in p['primaryRows'] for k in ('cue','meaning')),f'Invalid visual rows: {f}'
- p['related']=[str(x) for x in p.get('related',[]) or []];p['parent']=p.get('parent') or None;p['note']=p.get('note') or '';p['reviewed']=p.get('reviewed') or ''
+ p['related']=list(dict.fromkeys('liver-plumber' if x=='liver-abscesses' else str(x) for x in p.get('related',[]) or []));p['parent']=p.get('parent') or None;p['note']=p.get('note') or '';p['reviewed']=p.get('reviewed') or ''
  p['references']=[safe_url(x) for x in p.get('references',[]) or []];p['video']=safe_url(p['video']) if p.get('video') else ''
  pages.append(p)
 # Permanent mnemonic numbers come from the append-only published sequence.
