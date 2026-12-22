@@ -1,0 +1,458 @@
+{
+  "id": "liver-plumber",
+  "title": "The Liver Plumber — Pyogenic, amebic and hydatid disease",
+  "cat": "GI / HPB",
+  "cue": "Pus? Drain it! Paste? Train it! Puppies? Contain it!",
+  "body": "## One plunger, three house calls\nDraw a bent pipe, a train with two stops and a balloon full of puppies. Hand someone the marker. Ask which job needs the plunger before you name any of the infections.\n## 1. Pus in the pipe? Drain it!\nAn older plumber with diabetes finds a stone lodged in a green bile pipe on the right side of the house. Eddie Coli and Klebsiella are swimming in the overflow. He grabs his antibiotics and plunger. As he pumps, Klebsiella splashes him in the eye.\n**The eye is the emergency.** Invasive Klebsiella can spread through blood to the eye. New visual symptoms warrant urgent assessment for endogenous endophthalmitis.\n**Fix both problems.** Obtain blood cultures if this will not delay treatment. Start antibiotics covering enteric gram-negative rods, streptococci and anaerobes. Ceftriaxone plus metronidazole is one option for low-risk community-acquired infection. Adjust to cultures and local resistance.\nDrain significant accessible collections under image guidance and culture the aspirate. In obstructive cholangitis, relieve the obstruction, usually with ERCP. Selected stable patients with small collections, often under 3 cm, may respond to antibiotics alone. Persistent sepsis warrants repeat imaging and a source control review. Free rupture with peritonitis calls for urgent surgical assessment.\n## 2. Anchovy paste? Train it!\nA traveler spills reddish-brown anchovy paste on the right side of the METRO. The plumber raises his plunger. The conductor shouts, “Don’t drain the train! Two stops!” Draw a parrot on a toilet at the second stop.\n**The parasite travels from colon to liver. Treatment runs the other way.** Swallowed cysts lead to invasive trophozoites that reach the liver via portal blood. The paste represents liquefied liver tissue. Trophozoites tend to sit near the advancing edge.\n@T|Stop|Drug|Purpose\n1. Liver|METROnidazole, e.g. 750 mg orally every 8 hours for 7–10 days in adults|Treat invasive disease\n2. Colon|PAROt on the potty. Paromomycin 25–30 mg/kg/day orally in three divided doses for 7 days|Clear intestinal carriage even if stool microscopy is negative\n@end\nExposure to contaminated food or water in endemic regions such as India or Mexico matters. Diarrhea may be absent. Serum antibodies are detectable in about 95% of extraintestinal infections. Repeat early negative serology in 7–10 days if suspicion remains high. Prior exposure can leave persistent antibodies.\n**What if the train turns left?** Draw a heart over the left lobe. A large left-lobe abscess may rupture into the pericardium. Consider drainage for threatened rupture, diagnostic uncertainty, suspected bacterial superinfection or failure to improve after roughly four days. Uncomplicated cases usually respond to drugs alone.\n@GUIDEIMAGE|liver-amebic-steps.svg|The two treatment stops for invasive amebiasis.\n## 3. Puppies inside? Contain it!\nA sheepdog brings the plumber a double-walled balloon full of puppies. Farmer AL BEN yells, “Don’t pop my puppies!” Sketch three tiny bubbles inside one big bubble. The puppies are daughter cysts. AL BEN brings albendazole.\nDogs carry adult worms. Sheep ingest eggs and develop larval cysts. Dogs complete the cycle by eating infected viscera. Humans accidentally ingest eggs from fecal contamination and develop larval cysts, most commonly in the liver or lungs.\n@GUIDEIMAGE|liver-hydatid-cycle.svg|Follow the eggs from dog to intermediate host.\n**Two consequences of a spill.** Immediate anaphylaxis requires epinephrine. Later, viable material may seed secondary peritoneal cysts. WHO suggests adding praziquantel to albendazole after suspected or actual procedural spillage.\n**Containment allows planned intervention.** Avoid casual aspiration. Stage with ultrasound and look for biliary communication. Standard PAIR is contraindicated if a cyst communicates with the biliary tree because injected agents can injure ducts.\n@GUIDEIMAGE|liver-hydatid-pair.svg|PAIR means puncture, aspiration, injection and reaspiration in selected cysts at experienced centers.\n## WHO 2025 treatment by stage\nThese conditional recommendations apply to uncomplicated hepatic cystic echinococcosis. Evidence is often very limited. Complicated cysts require specialist assessment and usually surgery.\n@T|Ultrasound pattern|Size|Suggested treatment\nCE1 single fluid cavity or CE3a floating membrane|Under 5 cm|Albendazole\nCE1 or CE3a|5–10 cm|PAIR plus albendazole if no biliary communication\nCE1 or CE3a|Over 10 cm|Percutaneous treatment plus albendazole. Favor PAIR when suitable\nCE2 fluid with daughters or CE3b daughters in a solid matrix|Up to and including 5 cm|Initially albendazole\nCE2 or CE3b|Over 5 cm|Surgery plus albendazole\nCE4 or CE5 inactive, asymptomatic|Any size|Imaging surveillance\n@end\nA detached membrane gives the water-lily sign. Focal calcification alone cannot establish inactivity.\n@GUIDEIMAGE|liver-hydatid-who-stages.svg|Stage the entire cyst before choosing a treatment.\n## Three lesions, each 7 cm\n@T|Case|Decision|Why\nFever after cholangitis, accessible bacterial collection|Antibiotics and catheter drainage|Check for ongoing biliary obstruction\nStable traveler, uncomplicated amebic abscess|Metronidazole then paromomycin|Treat both tissue and bowel\nUncomplicated CE1 without biliary communication|PAIR plus albendazole|A single fluid cavity is suitable for controlled evacuation\nChange only the ultrasound to CE2|Surgery plus albendazole|Multiple daughter cysts change the treatment\n@end\n## Teach it back\nErase the diagnoses. Ask which patient needs source control, which needs two drug stops and which needs ultrasound staging before any puncture. Both abscesses favor the right lobe and can show rim enhancement. Neither clue alone distinguishes them.\n@GUIDEIMAGE|liver-plumber-notes.webp|Original teaching notes. Use the corrections below for treatment decisions.\n**Whiteboard updates.** Both abscesses favor the right lobe. Exact percentages and mortality vary. Do not assume pregnancy protects against invasive disease. Exposure is more useful than ethnicity. Follow tissue therapy with a luminal agent. For anaphylaxis, give epinephrine promptly. Steroids cannot replace it.",
+  "primaryRows": [
+    {
+      "cue": "Pus",
+      "meaning": "Pyogenic liver abscess. Antibiotics and source control."
+    },
+    {
+      "cue": "Paste",
+      "meaning": "Amebic liver abscess. The METRO stops at the liver, then the colon."
+    },
+    {
+      "cue": "Puppies",
+      "meaning": "Echinococcal hydatid cyst. Protect the daughter cysts from spillage and stage before intervention."
+    }
+  ],
+  "primaryImage": "liver-plumber.webp",
+  "primaryImageCaption": "One plumber, three house calls. Which one needs a plunger?",
+  "photos": [
+    "liver-plumber.webp",
+    "liver-plumber-notes.webp",
+    "liver-abscess-whiteboard.webp",
+    "liver-abscess-master.svg",
+    "liver-amebic-steps.svg",
+    "liver-hydatid-cycle.svg",
+    "liver-hydatid-pair.svg",
+    "liver-hydatid-who-stages.svg"
+  ],
+  "related": [
+    "liver-abscesses"
+  ],
+  "qa": [
+    {
+      "key": "pyogenic1",
+      "question": "What hepatic infection fits fever, rigors and a new fluid collection after cholangitis?",
+      "answer": "Pyogenic liver abscess."
+    },
+    {
+      "key": "pyogenic2",
+      "question": "What is the most common identifiable source of a pyogenic liver abscess in many adult series?",
+      "answer": "Biliary tract disease, especially obstruction with infection."
+    },
+    {
+      "key": "pyogenic3",
+      "question": "How can diverticulitis seed a liver abscess?",
+      "answer": "Infected venous blood travels through the portal system."
+    },
+    {
+      "key": "pyogenic4",
+      "question": "How can endocarditis seed a liver abscess?",
+      "answer": "Hematogenous spread via the hepatic artery."
+    },
+    {
+      "key": "pyogenic5",
+      "question": "Which lobe most often contains a pyogenic liver abscess?",
+      "answer": "The right lobe. This also holds for amebic abscesses."
+    },
+    {
+      "key": "pyogenic6",
+      "question": "What age group more often develops a biliary pyogenic abscess than a classic amebic abscess?",
+      "answer": "Older adults."
+    },
+    {
+      "key": "pyogenic7",
+      "question": "Which metabolic disease increases risk for Klebsiella liver abscess?",
+      "answer": "Diabetes mellitus."
+    },
+    {
+      "key": "pyogenic8",
+      "question": "Which two enteric gram-negative rods should come to mind in pyogenic liver abscess?",
+      "answer": "E. coli and Klebsiella pneumoniae. Their relative frequency varies by region."
+    },
+    {
+      "key": "pyogenic9",
+      "question": "What does a polymicrobial hepatic aspirate suggest about the source?",
+      "answer": "Look for a biliary or intestinal source."
+    },
+    {
+      "key": "pyogenic10",
+      "question": "Which organism classically causes a cryptogenic liver abscess with metastatic eye infection?",
+      "answer": "Hypervirulent Klebsiella pneumoniae."
+    },
+    {
+      "key": "pyogenic11",
+      "question": "What complication demands urgent ophthalmology review for new blurry vision during Klebsiella liver abscess?",
+      "answer": "Endogenous endophthalmitis."
+    },
+    {
+      "key": "pyogenic12",
+      "question": "Does absence of jaundice exclude a pyogenic liver abscess?",
+      "answer": "No. The full fever, RUQ pain and jaundice triad is uncommon."
+    },
+    {
+      "key": "pyogenic13",
+      "question": "Which imaging study best maps a suspected pyogenic liver abscess and its abdominal source in a stable adult?",
+      "answer": "Contrast-enhanced abdominal CT."
+    },
+    {
+      "key": "pyogenic14",
+      "question": "What can gas inside an uninstrumented hepatic collection suggest in a septic patient?",
+      "answer": "A gas-forming pyogenic abscess."
+    },
+    {
+      "key": "pyogenic15",
+      "question": "Does rim enhancement reliably separate pyogenic from amebic liver abscess?",
+      "answer": "No. Either can have an enhancing rim."
+    },
+    {
+      "key": "pyogenic16",
+      "question": "What microbiology sample should be obtained before antibiotics in suspected septic liver abscess if this causes no delay?",
+      "answer": "Blood cultures."
+    },
+    {
+      "key": "pyogenic17",
+      "question": "What cultures should be sent when draining a bacterial liver abscess?",
+      "answer": "Aerobic and anaerobic cultures of the aspirate."
+    },
+    {
+      "key": "pyogenic18",
+      "question": "What should initial antibacterial treatment of a community-acquired pyogenic liver abscess cover?",
+      "answer": "Enteric gram-negative rods, streptococci and anaerobes."
+    },
+    {
+      "key": "pyogenic19",
+      "question": "What is one empiric regimen for a community-acquired pyogenic abscess with low resistance risk?",
+      "answer": "Ceftriaxone plus metronidazole, adjusted to local susceptibility and cultures."
+    },
+    {
+      "key": "pyogenic20",
+      "question": "What is first-line source control for a drainable 7 cm pyogenic liver abscess?",
+      "answer": "Image-guided percutaneous catheter drainage alongside antibiotics."
+    },
+    {
+      "key": "pyogenic21",
+      "question": "When might antibiotics alone suffice for a pyogenic liver abscess?",
+      "answer": "A stable patient with a small, uncomplicated collection, often under 3 cm, and close follow-up."
+    },
+    {
+      "key": "pyogenic22",
+      "question": "Why might drainage of a hepatic abscess alone fail in obstructive cholangitis?",
+      "answer": "The obstructed bile duct remains infected and needs decompression, usually by ERCP."
+    },
+    {
+      "key": "pyogenic23",
+      "question": "What should persistent sepsis after pyogenic abscess drainage prompt?",
+      "answer": "Repeat imaging to check drain position, residual loculations and ongoing infection."
+    },
+    {
+      "key": "pyogenic24",
+      "question": "When should operative source control be considered for pyogenic liver abscess?",
+      "answer": "Free rupture with peritonitis, failed percutaneous control or a source requiring surgery."
+    },
+    {
+      "key": "pyogenic25",
+      "question": "What determines antibiotic duration for a pyogenic liver abscess?",
+      "answer": "Adequacy of drainage and clinical response. Treatment often lasts several weeks."
+    },
+    {
+      "key": "amebic26",
+      "question": "Which pathogen causes amebic liver abscess?",
+      "answer": "Entamoeba histolytica."
+    },
+    {
+      "key": "amebic27",
+      "question": "Which form of E. histolytica is ingested in contaminated food or water?",
+      "answer": "The mature cyst."
+    },
+    {
+      "key": "amebic28",
+      "question": "Which form of E. histolytica invades the colonic wall?",
+      "answer": "The trophozoite."
+    },
+    {
+      "key": "amebic29",
+      "question": "How does invasive E. histolytica travel from colon to liver?",
+      "answer": "Through the portal venous circulation."
+    },
+    {
+      "key": "amebic30",
+      "question": "What travel history supports amebic abscess in a patient with fever and RUQ pain?",
+      "answer": "Exposure to contaminated food or water in an endemic region, including India or Mexico."
+    },
+    {
+      "key": "amebic31",
+      "question": "Which demographic pattern is classic for amebic liver abscess?",
+      "answer": "Young to middle-aged adults with marked male predominance. Exposure matters more than ethnicity."
+    },
+    {
+      "key": "amebic32",
+      "question": "Does absence of diarrhea exclude an amebic liver abscess?",
+      "answer": "No. Many patients lack concurrent intestinal symptoms."
+    },
+    {
+      "key": "amebic33",
+      "question": "What is the classic distribution of an amebic liver abscess?",
+      "answer": "A solitary right-lobe lesion, although other patterns occur."
+    },
+    {
+      "key": "amebic34",
+      "question": "What does the classic amebic liver aspirate look like?",
+      "answer": "Odorless reddish-brown anchovy paste."
+    },
+    {
+      "key": "amebic35",
+      "question": "What produces the anchovy-paste appearance of an amebic abscess?",
+      "answer": "Liquefied necrotic liver tissue mixed with blood products."
+    },
+    {
+      "key": "amebic36",
+      "question": "Where are trophozoites most likely in an amebic liver abscess?",
+      "answer": "At the advancing edge, making central aspirate microscopy insensitive."
+    },
+    {
+      "key": "amebic37",
+      "question": "Why can stool testing be negative in amebic liver abscess?",
+      "answer": "Active intestinal shedding may be absent in extraintestinal disease."
+    },
+    {
+      "key": "amebic38",
+      "question": "What blood test supports amebic liver abscess in a returned traveler?",
+      "answer": "Serum E. histolytica antibody by enzyme immunoassay."
+    },
+    {
+      "key": "amebic39",
+      "question": "Roughly how often does the CDC describe antibody detection in extraintestinal amebiasis?",
+      "answer": "About 95%. Early disease can be seronegative."
+    },
+    {
+      "key": "amebic40",
+      "question": "When should initially negative amebic serology be repeated if suspicion remains high?",
+      "answer": "In 7–10 days."
+    },
+    {
+      "key": "amebic41",
+      "question": "Why is a positive E. histolytica antibody less specific for active infection in endemic areas?",
+      "answer": "Antibodies may persist for years after prior exposure."
+    },
+    {
+      "key": "amebic42",
+      "question": "What is a standard adult metronidazole regimen for amebic liver abscess?",
+      "answer": "750 mg orally every 8 hours for 7–10 days."
+    },
+    {
+      "key": "amebic43",
+      "question": "What is an alternative tissue-active drug to metronidazole for amebic liver abscess?",
+      "answer": "Tinidazole."
+    },
+    {
+      "key": "amebic44",
+      "question": "What drug commonly follows metronidazole for amebic liver abscess?",
+      "answer": "Oral paromomycin, a luminal amebicide."
+    },
+    {
+      "key": "amebic45",
+      "question": "Why give a luminal amebicide after symptoms of hepatic amebiasis resolve?",
+      "answer": "Tissue therapy may leave intestinal carriage even if stool microscopy is negative."
+    },
+    {
+      "key": "amebic46",
+      "question": "Does a stable patient with a typical uncomplicated amebic abscess need routine drainage?",
+      "answer": "No. Start tissue therapy and follow it with luminal treatment."
+    },
+    {
+      "key": "amebic47",
+      "question": "What should persistent fever after about four days of adequate amebic abscess therapy prompt?",
+      "answer": "Reassess the diagnosis and possible bacterial superinfection. Consider drainage."
+    },
+    {
+      "key": "amebic48",
+      "question": "Why does a large left-lobe amebic abscess merit early drainage assessment?",
+      "answer": "Rupture into the pericardium can cause tamponade."
+    },
+    {
+      "key": "amebic49",
+      "question": "What does a thin residual liver rim around a superficial amebic abscess suggest?",
+      "answer": "Higher risk of rupture and a need for urgent drainage assessment."
+    },
+    {
+      "key": "amebic50",
+      "question": "Does a residual amebic cavity on imaging after clinical improvement prove treatment failure?",
+      "answer": "No. Radiographic resolution can lag well behind clinical recovery."
+    },
+    {
+      "key": "hydatid51",
+      "question": "Which tapeworm complex causes classic cystic hydatid disease?",
+      "answer": "Echinococcus granulosus sensu lato."
+    },
+    {
+      "key": "hydatid52",
+      "question": "What is the definitive host in the classic cystic echinococcosis cycle?",
+      "answer": "The dog, which carries the adult intestinal worm."
+    },
+    {
+      "key": "hydatid53",
+      "question": "What is the usual livestock intermediate host in the dog–sheep hydatid cycle?",
+      "answer": "Sheep."
+    },
+    {
+      "key": "hydatid54",
+      "question": "How does a dog acquire adult Echinococcus in the sheep cycle?",
+      "answer": "By eating infected viscera containing viable larval cysts."
+    },
+    {
+      "key": "hydatid55",
+      "question": "How do humans acquire cystic echinococcosis?",
+      "answer": "By swallowing eggs from dog fecal contamination of hands, food or water."
+    },
+    {
+      "key": "hydatid56",
+      "question": "What role do humans play in the hydatid life cycle?",
+      "answer": "Accidental intermediate hosts with larval cysts."
+    },
+    {
+      "key": "hydatid57",
+      "question": "Which two organs most often harbor cystic echinococcosis?",
+      "answer": "Liver first, then lungs."
+    },
+    {
+      "key": "hydatid58",
+      "question": "Why can a hepatic hydatid cyst go unnoticed for years?",
+      "answer": "Slow growth often causes no symptoms until mass effect or a complication develops."
+    },
+    {
+      "key": "hydatid59",
+      "question": "What diagnosis does a cyst containing multiple daughter cysts suggest in a sheep farmer?",
+      "answer": "Cystic echinococcosis."
+    },
+    {
+      "key": "hydatid60",
+      "question": "What is the first-line test for staging hepatic hydatid cysts?",
+      "answer": "Ultrasound using the WHO CE classification."
+    },
+    {
+      "key": "hydatid61",
+      "question": "Does negative Echinococcus serology exclude a typical hepatic hydatid cyst?",
+      "answer": "No. Sensitivity varies by cyst stage and site."
+    },
+    {
+      "key": "hydatid62",
+      "question": "What is the classic ultrasound appearance of CE1 hydatid disease?",
+      "answer": "A unilocular fluid cyst with a double wall, sometimes with hydatid sand."
+    },
+    {
+      "key": "hydatid63",
+      "question": "What creates the water-lily sign of CE3a disease?",
+      "answer": "A detached floating inner membrane."
+    },
+    {
+      "key": "hydatid64",
+      "question": "Which hydatid stage has daughter vesicles in a fluid-filled honeycomb pattern?",
+      "answer": "CE2."
+    },
+    {
+      "key": "hydatid65",
+      "question": "Which hydatid stage has daughter vesicles embedded in a partly solid matrix?",
+      "answer": "CE3b."
+    },
+    {
+      "key": "hydatid66",
+      "question": "Can focal wall calcification alone establish hydatid cyst inactivity?",
+      "answer": "No. Assess the complete ultrasound morphology."
+    },
+    {
+      "key": "hydatid67",
+      "question": "What immediate systemic emergency can follow hydatid fluid spillage?",
+      "answer": "Anaphylaxis."
+    },
+    {
+      "key": "hydatid68",
+      "question": "What delayed parasitic complication can follow intraperitoneal hydatid spillage?",
+      "answer": "Secondary peritoneal echinococcosis."
+    },
+    {
+      "key": "hydatid69",
+      "question": "What is the first-line drug for anaphylaxis after hydatid rupture?",
+      "answer": "Intramuscular epinephrine for initial treatment outside a monitored anesthetic setting."
+    },
+    {
+      "key": "hydatid70",
+      "question": "What does PAIR mean in hydatid treatment?",
+      "answer": "Puncture, aspiration, injection of a protoscolicidal agent and reaspiration."
+    },
+    {
+      "key": "hydatid71",
+      "question": "What anatomic finding rules out standard PAIR for a hepatic hydatid cyst?",
+      "answer": "Communication with the biliary tree. Injected agents can injure bile ducts."
+    },
+    {
+      "key": "hydatid72",
+      "question": "What does WHO suggest for an uncomplicated 4 cm hepatic CE1 or CE3a cyst?",
+      "answer": "Albendazole alone."
+    },
+    {
+      "key": "hydatid73",
+      "question": "What does WHO suggest for an uncomplicated 7 cm hepatic CE1 or CE3a cyst without biliary communication?",
+      "answer": "PAIR plus albendazole at an experienced center."
+    },
+    {
+      "key": "hydatid74",
+      "question": "What does WHO suggest for an uncomplicated 12 cm hepatic CE1 cyst without biliary communication?",
+      "answer": "Percutaneous treatment plus albendazole, with PAIR preferred when appropriate."
+    },
+    {
+      "key": "hydatid75",
+      "question": "What does WHO suggest initially for uncomplicated hepatic CE2 or CE3b cysts up to 5 cm?",
+      "answer": "Albendazole alone with reassessment."
+    },
+    {
+      "key": "hydatid76",
+      "question": "What does WHO suggest for an uncomplicated 7 cm hepatic CE2 or CE3b cyst?",
+      "answer": "Surgery plus albendazole."
+    },
+    {
+      "key": "hydatid77",
+      "question": "How are asymptomatic, uncomplicated inactive CE4 or CE5 liver cysts usually managed?",
+      "answer": "Watch and wait with imaging follow-up."
+    },
+    {
+      "key": "hydatid78",
+      "question": "What is the usual treatment approach to complicated hepatic hydatid disease such as infected or ruptured cysts?",
+      "answer": "Urgent specialist evaluation, usually for surgery."
+    },
+    {
+      "key": "hydatid79",
+      "question": "What does WHO suggest adding to albendazole after known or suspected procedural hydatid spillage?",
+      "answer": "Praziquantel."
+    },
+    {
+      "key": "hydatid80",
+      "question": "What complication should jaundice and cholangitis in hepatic hydatid disease suggest?",
+      "answer": "Intrabiliary rupture or cyst–biliary communication."
+    }
+  ],
+  "references": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5369710/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13854464/",
+    "https://www.cdc.gov/dpdx/amebiasis/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6490646/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10989314/",
+    "https://www.cdc.gov/dpdx/echinococcosis/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK616284/table/fm-ch1.tab1/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK616291/table/ch1.tab1/",
+    "https://www.who.int/publications/i/item/9789240110472",
+    "https://www.resus.org.uk/sites/default/files/2021-04/Anaphylaxis%20algorithm%202021.pdf",
+    "https://program.absurgery.org/xfer/GS-ITE.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8040501/"
+  ],
+  "parent": null,
+  "video": "",
+  "reviewed": "",
+  "note": "Original study questions for surgical review. The first two lesions are abscesses. The third is a parasitic cyst.",
+  "visual_status": "Whiteboard mnemonic. The puppies represent daughter cysts.",
+  "source_status": "Adapted from the original chalk talk and 80-card workbook."
+}

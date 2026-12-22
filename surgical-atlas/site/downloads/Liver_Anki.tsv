@@ -1,0 +1,85 @@
+#separator:tab
+#html:false
+#notetype:Basic
+#tags column:3
+#columns:Front	Back	Tags
+What hepatic infection fits fever, rigors and a new fluid collection after cholangitis?	Pyogenic liver abscess.	Liver::Pyogenic
+What is the most common identifiable source of a pyogenic liver abscess in many adult series?	Biliary tract disease, especially obstruction with infection.	Liver::Pyogenic
+How can diverticulitis seed a liver abscess?	Infected venous blood travels through the portal system.	Liver::Pyogenic
+How can endocarditis seed a liver abscess?	Hematogenous spread via the hepatic artery.	Liver::Pyogenic
+Which lobe most often contains a pyogenic liver abscess?	The right lobe. This also holds for amebic abscesses.	Liver::Pyogenic
+What age group more often develops a biliary pyogenic abscess than a classic amebic abscess?	Older adults.	Liver::Pyogenic
+Which metabolic disease increases risk for Klebsiella liver abscess?	Diabetes mellitus.	Liver::Pyogenic
+Which two enteric gram-negative rods should come to mind in pyogenic liver abscess?	E. coli and Klebsiella pneumoniae. Their relative frequency varies by region.	Liver::Pyogenic
+What does a polymicrobial hepatic aspirate suggest about the source?	Look for a biliary or intestinal source.	Liver::Pyogenic
+Which organism classically causes a cryptogenic liver abscess with metastatic eye infection?	Hypervirulent Klebsiella pneumoniae.	Liver::Pyogenic
+What complication demands urgent ophthalmology review for new blurry vision during Klebsiella liver abscess?	Endogenous endophthalmitis.	Liver::Pyogenic
+Does absence of jaundice exclude a pyogenic liver abscess?	No. The full fever, RUQ pain and jaundice triad is uncommon.	Liver::Pyogenic
+Which imaging study best maps a suspected pyogenic liver abscess and its abdominal source in a stable adult?	Contrast-enhanced abdominal CT.	Liver::Pyogenic
+What can gas inside an uninstrumented hepatic collection suggest in a septic patient?	A gas-forming pyogenic abscess.	Liver::Pyogenic
+Does rim enhancement reliably separate pyogenic from amebic liver abscess?	No. Either can have an enhancing rim.	Liver::Pyogenic
+What microbiology sample should be obtained before antibiotics in suspected septic liver abscess if this causes no delay?	Blood cultures.	Liver::Pyogenic
+What cultures should be sent when draining a bacterial liver abscess?	Aerobic and anaerobic cultures of the aspirate.	Liver::Pyogenic
+What should initial antibacterial treatment of a community-acquired pyogenic liver abscess cover?	Enteric gram-negative rods, streptococci and anaerobes.	Liver::Pyogenic
+What is one empiric regimen for a community-acquired pyogenic abscess with low resistance risk?	Ceftriaxone plus metronidazole, adjusted to local susceptibility and cultures.	Liver::Pyogenic
+What is first-line source control for a drainable 7 cm pyogenic liver abscess?	Image-guided percutaneous catheter drainage alongside antibiotics.	Liver::Pyogenic
+When might antibiotics alone suffice for a pyogenic liver abscess?	A stable patient with a small, uncomplicated collection, often under 3 cm, and close follow-up.	Liver::Pyogenic
+Why might drainage of a hepatic abscess alone fail in obstructive cholangitis?	The obstructed bile duct remains infected and needs decompression, usually by ERCP.	Liver::Pyogenic
+What should persistent sepsis after pyogenic abscess drainage prompt?	Repeat imaging to check drain position, residual loculations and ongoing infection.	Liver::Pyogenic
+When should operative source control be considered for pyogenic liver abscess?	Free rupture with peritonitis, failed percutaneous control or a source requiring surgery.	Liver::Pyogenic
+What determines antibiotic duration for a pyogenic liver abscess?	Adequacy of drainage and clinical response. Treatment often lasts several weeks.	Liver::Pyogenic
+Which pathogen causes amebic liver abscess?	Entamoeba histolytica.	Liver::Amebic
+Which form of E. histolytica is ingested in contaminated food or water?	The mature cyst.	Liver::Amebic
+Which form of E. histolytica invades the colonic wall?	The trophozoite.	Liver::Amebic
+How does invasive E. histolytica travel from colon to liver?	Through the portal venous circulation.	Liver::Amebic
+What travel history supports amebic abscess in a patient with fever and RUQ pain?	Exposure to contaminated food or water in an endemic region, including India or Mexico.	Liver::Amebic
+Which demographic pattern is classic for amebic liver abscess?	Young to middle-aged adults with marked male predominance. Exposure matters more than ethnicity.	Liver::Amebic
+Does absence of diarrhea exclude an amebic liver abscess?	No. Many patients lack concurrent intestinal symptoms.	Liver::Amebic
+What is the classic distribution of an amebic liver abscess?	A solitary right-lobe lesion, although other patterns occur.	Liver::Amebic
+What does the classic amebic liver aspirate look like?	Odorless reddish-brown anchovy paste.	Liver::Amebic
+What produces the anchovy-paste appearance of an amebic abscess?	Liquefied necrotic liver tissue mixed with blood products.	Liver::Amebic
+Where are trophozoites most likely in an amebic liver abscess?	At the advancing edge, making central aspirate microscopy insensitive.	Liver::Amebic
+Why can stool testing be negative in amebic liver abscess?	Active intestinal shedding may be absent in extraintestinal disease.	Liver::Amebic
+What blood test supports amebic liver abscess in a returned traveler?	Serum E. histolytica antibody by enzyme immunoassay.	Liver::Amebic
+Roughly how often does the CDC describe antibody detection in extraintestinal amebiasis?	About 95%. Early disease can be seronegative.	Liver::Amebic
+When should initially negative amebic serology be repeated if suspicion remains high?	In 7–10 days.	Liver::Amebic
+Why is a positive E. histolytica antibody less specific for active infection in endemic areas?	Antibodies may persist for years after prior exposure.	Liver::Amebic
+What is a standard adult metronidazole regimen for amebic liver abscess?	750 mg orally every 8 hours for 7–10 days.	Liver::Amebic
+What is an alternative tissue-active drug to metronidazole for amebic liver abscess?	Tinidazole.	Liver::Amebic
+What drug commonly follows metronidazole for amebic liver abscess?	Oral paromomycin, a luminal amebicide.	Liver::Amebic
+Why give a luminal amebicide after symptoms of hepatic amebiasis resolve?	Tissue therapy may leave intestinal carriage even if stool microscopy is negative.	Liver::Amebic
+Does a stable patient with a typical uncomplicated amebic abscess need routine drainage?	No. Start tissue therapy and follow it with luminal treatment.	Liver::Amebic
+What should persistent fever after about four days of adequate amebic abscess therapy prompt?	Reassess the diagnosis and possible bacterial superinfection. Consider drainage.	Liver::Amebic
+Why does a large left-lobe amebic abscess merit early drainage assessment?	Rupture into the pericardium can cause tamponade.	Liver::Amebic
+What does a thin residual liver rim around a superficial amebic abscess suggest?	Higher risk of rupture and a need for urgent drainage assessment.	Liver::Amebic
+Does a residual amebic cavity on imaging after clinical improvement prove treatment failure?	No. Radiographic resolution can lag well behind clinical recovery.	Liver::Amebic
+Which tapeworm complex causes classic cystic hydatid disease?	Echinococcus granulosus sensu lato.	Liver::Hydatid
+What is the definitive host in the classic cystic echinococcosis cycle?	The dog, which carries the adult intestinal worm.	Liver::Hydatid
+What is the usual livestock intermediate host in the dog–sheep hydatid cycle?	Sheep.	Liver::Hydatid
+How does a dog acquire adult Echinococcus in the sheep cycle?	By eating infected viscera containing viable larval cysts.	Liver::Hydatid
+How do humans acquire cystic echinococcosis?	By swallowing eggs from dog fecal contamination of hands, food or water.	Liver::Hydatid
+What role do humans play in the hydatid life cycle?	Accidental intermediate hosts with larval cysts.	Liver::Hydatid
+Which two organs most often harbor cystic echinococcosis?	Liver first, then lungs.	Liver::Hydatid
+Why can a hepatic hydatid cyst go unnoticed for years?	Slow growth often causes no symptoms until mass effect or a complication develops.	Liver::Hydatid
+What diagnosis does a cyst containing multiple daughter cysts suggest in a sheep farmer?	Cystic echinococcosis.	Liver::Hydatid
+What is the first-line test for staging hepatic hydatid cysts?	Ultrasound using the WHO CE classification.	Liver::Hydatid
+Does negative Echinococcus serology exclude a typical hepatic hydatid cyst?	No. Sensitivity varies by cyst stage and site.	Liver::Hydatid
+What is the classic ultrasound appearance of CE1 hydatid disease?	A unilocular fluid cyst with a double wall, sometimes with hydatid sand.	Liver::Hydatid
+What creates the water-lily sign of CE3a disease?	A detached floating inner membrane.	Liver::Hydatid
+Which hydatid stage has daughter vesicles in a fluid-filled honeycomb pattern?	CE2.	Liver::Hydatid
+Which hydatid stage has daughter vesicles embedded in a partly solid matrix?	CE3b.	Liver::Hydatid
+Can focal wall calcification alone establish hydatid cyst inactivity?	No. Assess the complete ultrasound morphology.	Liver::Hydatid
+What immediate systemic emergency can follow hydatid fluid spillage?	Anaphylaxis.	Liver::Hydatid
+What delayed parasitic complication can follow intraperitoneal hydatid spillage?	Secondary peritoneal echinococcosis.	Liver::Hydatid
+What is the first-line drug for anaphylaxis after hydatid rupture?	Intramuscular epinephrine for initial treatment outside a monitored anesthetic setting.	Liver::Hydatid
+What does PAIR mean in hydatid treatment?	Puncture, aspiration, injection of a protoscolicidal agent and reaspiration.	Liver::Hydatid
+What anatomic finding rules out standard PAIR for a hepatic hydatid cyst?	Communication with the biliary tree. Injected agents can injure bile ducts.	Liver::Hydatid
+What does WHO suggest for an uncomplicated 4 cm hepatic CE1 or CE3a cyst?	Albendazole alone.	Liver::Hydatid
+What does WHO suggest for an uncomplicated 7 cm hepatic CE1 or CE3a cyst without biliary communication?	PAIR plus albendazole at an experienced center.	Liver::Hydatid
+What does WHO suggest for an uncomplicated 12 cm hepatic CE1 cyst without biliary communication?	Percutaneous treatment plus albendazole, with PAIR preferred when appropriate.	Liver::Hydatid
+What does WHO suggest initially for uncomplicated hepatic CE2 or CE3b cysts up to 5 cm?	Albendazole alone with reassessment.	Liver::Hydatid
+What does WHO suggest for an uncomplicated 7 cm hepatic CE2 or CE3b cyst?	Surgery plus albendazole.	Liver::Hydatid
+How are asymptomatic, uncomplicated inactive CE4 or CE5 liver cysts usually managed?	Watch and wait with imaging follow-up.	Liver::Hydatid
+What is the usual treatment approach to complicated hepatic hydatid disease such as infected or ruptured cysts?	Urgent specialist evaluation, usually for surgery.	Liver::Hydatid
+What does WHO suggest adding to albendazole after known or suspected procedural hydatid spillage?	Praziquantel.	Liver::Hydatid
+What complication should jaundice and cholangitis in hepatic hydatid disease suggest?	Intrabiliary rupture or cyst–biliary communication.	Liver::Hydatid
