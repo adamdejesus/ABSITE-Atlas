@@ -1,0 +1,7 @@
+    match /users/{uid}/absiteProgress/{shard} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && shard.matches('([0-9]|[12][0-9]|3[01])')
+        && request.resource.data.keys().hasOnly(['rows'])
+        && request.resource.data.rows is map;
+    }

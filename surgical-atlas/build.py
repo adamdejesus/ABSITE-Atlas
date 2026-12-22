@@ -76,12 +76,15 @@ for p in (ROOT/'src').iterdir():shutil.copy2(p,OUT/p.name)
 # cannot intercept a new URL from a newly published index.html.
 index=OUT/'index.html'
 html=index.read_text()
-for name in ('style.css','study-data.js','app.js'):
+for name in ('style.css','study-data.js','app.js','atlas-sync.js'):
  asset=OUT/name
  digest=hashlib.sha256(asset.read_bytes()).hexdigest()[:16]
  fingerprinted=f'{asset.stem}.{digest}{asset.suffix}'
  shutil.copy2(asset,OUT/fingerprinted)
  html=html.replace(f'"{name}"',f'"{fingerprinted}"')
+ if name=='atlas-sync.js':
+  lab=OUT/'concept-lab.html'
+  lab.write_text(lab.read_text().replace('"atlas-sync.js"',f'"{fingerprinted}"'))
 index.write_text(html)
 # Cache only public study assets; never cache CMS or authentication. Version based on content hash.
 files=sorted(p for p in OUT.rglob('*') if p.is_file() and 'admin' not in p.relative_to(OUT).parts)
