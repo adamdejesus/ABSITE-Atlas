@@ -1,0 +1,141 @@
+{
+  "id": "gallbladder-checkpoint",
+  "title": "Gallbladder polyps — The Gallbladder Checkpoint: You Shall Not PASS!",
+  "cat": "GI / HPB",
+  "cue": "PASS pushes a polyp one management level higher: no follow-up → ultrasound → cholecystectomy.",
+  "body": "## Draw the gatekeeper\nDraw a stick-figure guard holding a PASS shield next to a gallbladder and three size checkpoints: ≤5 mm, 6–9 mm, and ≥10 mm. The gatekeeper escalates management when any PASS risk factor is present. Draw a calendar marked 6, 12, 24 months.\n## Polyp versus stone\nStart with transabdominal right upper quadrant ultrasound. A polyp is a wall-attached protrusion into the gallbladder lumen that is typically nonmobile and does not produce posterior acoustic shadowing. A typical gallstone is mobile with posterior acoustic shadowing; exceptions occur (e.g., an impacted or very small stone). Cholesterol polyps are the common benign pseudopolyp pattern. A definite pseudopolyp with comet-tail artifact is outside the European polyp surveillance algorithm.\n## The PASS shield\n@T|Letter|Risk factor\nP|Primary sclerosing cholangitis (PSC)\nA|Asian ethnicity\nS|Sessile morphology, including focal gallbladder wall thickening >4 mm\nS|Senior: age >60 years\n@end\nOne or more of these risk factors makes the gatekeeper escalate management.\n## The three size checkpoints\nThe following is the 2022 ESGAR/EAES/EFISDS/ESGE joint European guideline algorithm for an asymptomatic polypoid gallbladder lesion.\n@T|Polyp size|No PASS risk factors|Any PASS risk factor\n≤5 mm|No follow-up|Surveillance ultrasound\n6–9 mm|Surveillance ultrasound|Cholecystectomy\n≥10 mm|Cholecystectomy|Cholecystectomy\n@end\n**Calendar:** Surveillance ultrasound at 6, 12 and 24 months; discontinue after 2 years in the absence of growth. If the lesion disappears, surveillance may stop.\n**Growth warning:** Growth by ≥2 mm during the 2-year surveillance period prompts reassessment using the current size and patient risk factors; it is not an automatic indication for surgery. Reaching ≥10 mm is an indication for cholecystectomy if the patient is an appropriate surgical candidate.\n## ABSITE pitfalls\n- A 7 mm polyp without risk factors is followed by ultrasound; with a PASS risk factor, cholecystectomy is recommended.\n- A 4 mm polyp with a PASS risk factor receives surveillance, rather than automatic cholecystectomy under this algorithm.\n- A patient with symptoms potentially attributable to the gallbladder may be considered for cholecystectomy if no alternative cause is found. Counsel regarding persistent symptoms.\n- Surgery recommendations assume the patient is fit for and accepts surgery. Other societies use different thresholds and risk frameworks; apply the relevant guideline and clinical context in practice.\n## Teach it back\nDraw the guard, the four letters on the shield, the three size checkpoints and the calendar from memory. Then give the management of a 4 mm, 7 mm and 10 mm polyp, first without and then with PASS.",
+  "primaryRows": [
+    {
+      "cue": "Gatekeeper's PASS shield",
+      "meaning": "PSC, Asian ethnicity, Sessile morphology (including focal wall thickening >4 mm), Senior age >60."
+    },
+    {
+      "cue": "Three size checkpoints: ≤5, 6–9, ≥10 mm",
+      "meaning": "No-risk small lesions need no follow-up; intermediate lesions are monitored without risk or resected with risk; ≥10 mm lesions are generally resected."
+    },
+    {
+      "cue": "Green arrows",
+      "meaning": "No follow-up or ultrasound surveillance, depending on size and risk factors."
+    },
+    {
+      "cue": "Red arrows",
+      "meaning": "Cholecystectomy when indicated and patient is fit and accepts surgery."
+    },
+    {
+      "cue": "Calendar: 6, 12, 24 months",
+      "meaning": "Ultrasound surveillance schedule; stop after 2 years without growth."
+    },
+    {
+      "cue": "Growth ≥2 mm",
+      "meaning": "Reassess if growth occurs within 2 years; incorporate current size and risk factors rather than operating automatically."
+    },
+    {
+      "cue": "Wall-attached polyp vs mobile stone with shadow",
+      "meaning": "Typical ultrasound distinction; a polyp is fixed and usually nonshadowing."
+    }
+  ],
+  "primaryImage": "gallbladder-checkpoint.webp",
+  "primaryImageCaption": "Owner-approved stick-figure whiteboard mnemonic for the 2022 European joint gallbladder polyp guideline. PASS indicates at least one of the four risk factors. Growth ≥2 mm means within the two-year surveillance period.",
+  "photos": [
+    "gallbladder-checkpoint.webp"
+  ],
+  "qa": [
+    {
+      "key": "us",
+      "question": "What is the first-line imaging study for a suspected gallbladder polyp?",
+      "answer": "Transabdominal right upper quadrant ultrasound."
+    },
+    {
+      "key": "polyp",
+      "question": "What classic ultrasound features distinguish a gallbladder polyp from a gallstone?",
+      "answer": "A wall-attached, nonmobile protrusion that typically does not shadow."
+    },
+    {
+      "key": "cholesterol",
+      "question": "What is a common benign gallbladder pseudopolyp type?",
+      "answer": "Cholesterol polyp."
+    },
+    {
+      "key": "pass-p",
+      "question": "What does P in the gallbladder polyp PASS mnemonic represent?",
+      "answer": "Primary sclerosing cholangitis."
+    },
+    {
+      "key": "pass-a",
+      "question": "What does A in PASS represent?",
+      "answer": "Asian ethnicity."
+    },
+    {
+      "key": "pass-s1",
+      "question": "What does the first S in PASS represent?",
+      "answer": "Sessile morphology, including focal wall thickening >4 mm."
+    },
+    {
+      "key": "pass-s2",
+      "question": "What age threshold is a PASS risk factor in the 2022 European guidelines?",
+      "answer": "Age >60 years."
+    },
+    {
+      "key": "small-low",
+      "question": "Under the 2022 European guidance, what follow-up is needed for an asymptomatic 4 mm gallbladder polyp without risk factors?",
+      "answer": "None."
+    },
+    {
+      "key": "small-high",
+      "question": "Under the 2022 European guidance, how is an asymptomatic 4 mm gallbladder polyp with a PASS risk factor managed?",
+      "answer": "Ultrasound surveillance."
+    },
+    {
+      "key": "intermediate-low",
+      "question": "Under the 2022 European guidance, how is an asymptomatic 7 mm gallbladder polyp without risk factors managed?",
+      "answer": "Ultrasound surveillance."
+    },
+    {
+      "key": "intermediate-high",
+      "question": "Under the 2022 European guidance, how is an asymptomatic 7 mm sessile gallbladder polyp managed in a fit consenting patient?",
+      "answer": "Cholecystectomy."
+    },
+    {
+      "key": "large",
+      "question": "What size alone generally warrants cholecystectomy for a gallbladder polyp under the 2022 European guideline?",
+      "answer": "≥10 mm."
+    },
+    {
+      "key": "surveillance",
+      "question": "At what intervals is ultrasound surveillance performed under the 2022 European gallbladder polyp guideline?",
+      "answer": "6, 12 and 24 months."
+    },
+    {
+      "key": "stop",
+      "question": "When can stable gallbladder polyp surveillance be discontinued under the European guidelines?",
+      "answer": "After 2 years without growth."
+    },
+    {
+      "key": "growth",
+      "question": "What growth during the two-year surveillance period prompts reassessment rather than automatic surgery?",
+      "answer": "Growth ≥2 mm."
+    },
+    {
+      "key": "disappear",
+      "question": "What should happen to surveillance if the gallbladder polyp disappears?",
+      "answer": "Discontinue surveillance."
+    },
+    {
+      "key": "symptoms",
+      "question": "When may symptoms justify cholecystectomy for a gallbladder polyp regardless of size?",
+      "answer": "When symptoms are plausibly gallbladder-related and no alternative cause is identified, if fit and consenting."
+    }
+  ],
+  "references": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9038818/"
+  ],
+  "related": [
+    "1-gallbladder"
+  ],
+  "parent": null,
+  "video": "",
+  "reviewed": "2026-12-22",
+  "note": "Educational memory aid for the 2022 European joint guideline, not a universal treatment rule or patient-specific recommendation. Distinguish true polyps from definite pseudopolyps; consider symptoms and surgical suitability. Independent clinical editorial review remains outstanding.",
+  "visual_status": "Owner-approved original stick-figure whiteboard illustration, locally hosted in lossless WebP.",
+  "source_status": "Medical thresholds and surveillance details verified against Foley et al., European Radiology (2022), DOI 10.1007/s00330-021-08384-w."
+}
