@@ -1,0 +1,665 @@
+{
+  "id": "liver-party",
+  "title": "The Liver Party — Benign and malignant liver masses",
+  "cat": "GI / HPB",
+  "cue": "Water won't glow; blood fills slow; FNH stays aglow; adenomas grow and blow; HCC goes in and out; mets bring targets from all about.",
+  "body": "## The story: six guests, six behaviors\nDraw the guests in order and say the rhyme aloud. Water won't glow; blood fills slow; FNH stays aglow; adenomas grow and blow; HCC goes in and out; mets bring targets from all about.\n**Water → Blood → Functioning liver → Abnormal hepatocytes → Malignant hepatocytes → Foreign cancer.**\nOne physiological property changes with each step. The first three usually stay; the fourth may need to go; the final two require oncologic evaluation.\n## Imaging master table\n@T|Lesion|Ultrasound|Arterial phase|Portal / delayed vascular phase|Eovist HBP\nSimple cyst|Anechoic; posterior acoustic enhancement|None|None|Dark\nHemangioma|Usually hyperechoic|Peripheral discontinuous nodules|Progressive centripetal fill-in; matches blood pool|Dark\nFNH|Variable; possible spoke-wheel vessels|Usually homogeneous hyperenhancement|Often blends into liver; scar may enhance later with conventional contrast|Usually iso/bright\nAdenoma|Variable|Often hyperenhancing, heterogeneous|Variable; possible washout|Usually dark; exceptions\nHCC|Variable|Nonrim arterial hyperenhancement|Nonperipheral washout ± enhancing capsule|Usually dark; exceptions\nMetastases|Variable; possible target|Variable; may have rim enhancement|Often hypovascular|Usually dark\n@end\n@GUIDEIMAGE|liver-party-phases.svg|Schematic phase patterns, not actual patient scans. Patterns overlap and are not diagnostic in isolation.\n## Eovist: the admission ticket\nGadoxetate disodium first behaves as a vascular and extracellular agent, then is taken up by hepatocytes through OATP transporters and excreted into bile. The hepatobiliary phase (HBP) is usually obtained about 20 minutes after injection.\nWith conventional extracellular CT or MR contrast, the delayed phase reflects distribution and retention in extracellular space. Eovist adds a separate test of hepatocyte function. FNH typically preserves uptake; a cyst, hemangioma or metastasis lacks functioning hepatocytes. Adenomas and HCC are usually HBP dark, but some beta-catenin-activated adenomas, inflammatory adenomas and HCCs retain uptake. Brightness alone does not prove FNH.\n**Important:** With gadoxetate MRI, assess LI-RADS washout in the portal venous phase, not the transitional or hepatobiliary phase. Washout means a relative decrease in enhancement compared with liver, not simply loss of contrast.\n## 1. Simple hepatic cyst — the water balloon\n**No glow.** The lesion contains clear fluid, not perfused tissue. Simple cysts arise from aberrant biliary structures and usually do not communicate with the biliary tree. They are round or oval, thin-walled, anechoic with posterior enhancement on ultrasound, near-water attenuation on CT, T1 dark and T2 bright on MRI. No internal contrast enhancement.\n@T|Scenario|Management\nUnequivocally simple and asymptomatic, regardless of size|Observe without routine surveillance\nSymptomatic simple cyst|Laparoscopic fenestration or aspiration with sclerotherapy\nAspiration alone|High recurrence because the secretory lining remains\nSeptations, mural nodules, thick wall, calcification or daughter cysts|Further CT/MRI characterization; consider complex cystic neoplasm or infection\nSuspected mucinous cystic neoplasm of liver|Complete surgical excision if appropriate; do not simply fenestrate\n@end\n**Pearl:** An asymptomatic 12 cm unequivocally simple cyst does not require surgery just because of size. Link to The Liver Plumber for pyogenic, amebic and hydatid disease.\n## 2. Hemangioma — the blood sponge\n**Slow glow.** The most common benign solid liver tumor contains dilated blood-filled vascular spaces. Usually hyperechoic on ultrasound; markedly T2 bright on MRI. Peripheral discontinuous nodular arterial enhancement progresses centripetally and follows blood pool enhancement.\nA small flash-filling hemangioma may enhance homogeneously in the arterial phase; later phases help distinguish it from HCC. Some large lesions fill incompletely due to thrombosis or fibrosis. A hemangioma may appear relatively dark on Eovist transitional/HBP imaging, which is not diagnostic washout.\n**Management:** Observe confidently diagnosed, asymptomatic hemangiomas without routine follow-up in most patients. Size alone is not an operative indication. Avoid routine biopsy due to bleeding risk. Rare symptomatic compression, rupture, hemorrhage or consumptive coagulopathy may justify specialist-directed intervention. Patients already in HCC surveillance still need appropriate surveillance and diagnostic confidence.\n## 3. Focal nodular hyperplasia — the functioning host\n**FNH = Functioning Normal Hepatocytes** (memory expansion; actual name is focal nodular hyperplasia). Hyperplastic tissue responds to altered arterial perfusion. Common in younger women. A spoke-wheel vascular pattern and stellate central scar may occur. Strong, usually homogeneous arterial enhancement, then isointensity relative to liver. The scar may be T2 bright and enhance on delayed extracellular contrast imaging. A visible scar is not required.\nEovist is the host's ticket: typically iso- or hyperintense HBP. MRI with hepatobiliary-specific contrast is preferred to help separate FNH from adenoma.\n**Management:** No routine follow-up or surgery once diagnosis is secure; no established malignant transformation risk. No routine need to stop oral contraceptives.\n**Trap:** Fibrolamellar HCC can also have a scar, often T2 dark, and occurs in younger patients without cirrhosis. It is usually HBP dark. Evaluate the whole lesion and clinical background.\n## 4. Hepatic adenoma — the steroid bodybuilder\n**Grows and blows.** The three H's are Hormones, Hemorrhage, HCC. A benign hepatocellular neoplasm associated with estrogen, anabolic androgens, obesity/metabolic syndrome and glycogen storage disease (especially type I). Usually arterial hyperenhancing, often heterogeneous due to fat or hemorrhage. Later phases vary; most are HBP dark, but some retain Eovist.\n@T|Subtype|Clue\nHNF1A-inactivated|Intracellular fat; opposed-phase signal loss\nInflammatory|Obesity/metabolic syndrome; T2 hyperintensity, possible atoll sign, persistent enhancement\nBeta-catenin-activated|Malignant transformation risk, especially exon 3; may retain Eovist\nSonic hedgehog|Increased hemorrhage risk\n@end\n**Man, Mutation, Mass** — three reasons to consider resection.\n@T|Setting|Management\nMan|Resection if feasible regardless of size\nMutation|Confirmed beta-catenin-mutated adenoma warrants resection regardless of size, especially high-risk exon 3\nMass|Persistent lesion at least 5 cm in a woman after lifestyle/hormonal modification, or continued growth: consider resection\nStable woman with uncomplicated adenoma under 5 cm|Stop exogenous hormones, address excess weight when applicable; imaging every 6 months for 2 years, then annually (ACG 2024)\nStable woman with large adenoma|If clinically appropriate, reassess after roughly 6–12 months of risk modification; resect if persistent high-risk size or growing\nHemorrhage or rupture|Resuscitate; urgent hemostasis, generally transarterial embolization when feasible. Reassess residual lesion\nNot a resection candidate|Consider embolization or ablation for lesions requiring treatment\n@end\n## 5. HCC — the thief\n**In fast, out fast.** The thief rushes through the arterial entrance, then becomes darker relative to normal liver. Typical HCC increasingly relies on arterial supply and loses portal supply. Classic CT/MRI findings: nonrim arterial phase hyperenhancement, nonperipheral washout and possible enhancing capsule. Cirrhosis is a major risk factor; chronic hepatitis B may predispose without cirrhosis. AFP is supportive, not diagnostic. Noninvasive diagnosis requires an eligible at-risk population and size-specific LI-RADS criteria; otherwise pathology may be necessary.\nAASLD surveillance: ultrasound plus AFP approximately every 6 months in eligible patients; a suspicious lesion at least 1 cm triggers diagnostic multiphasic CT or MRI. Subcentimeter surveillance findings generally receive repeat ultrasound and AFP in 3–6 months. AFP elevation or rise can also trigger diagnostic imaging.\n@T|Clinical setting|Typical treatment consideration\nLocalized tumor, preserved function and adequate future liver remnant|Resection in suitable patients; absence of clinically significant portal hypertension favors resection in cirrhosis\nTransplant-eligible HCC with compromised liver function|Liver transplantation\nSmall early-stage HCC unsuitable for resection|Thermal ablation (particularly up to 3 cm)\nSelected intermediate-stage multinodular disease|TACE or other appropriate locoregional treatment\nAdvanced disease|Systemic therapy chosen by liver function, tumor extent and contraindications\n@end\n**Milan criteria:** One HCC up to 5 cm OR up to three tumors, each up to 3 cm, without macrovascular invasion or extrahepatic spread. Selected patients outside Milan may be eligible following successful downstaging and transplant-center evaluation.\n@GUIDEIMAGE|liver-party-milan.svg|One up to five; three up to three. The lesions must also lack macrovascular invasion and extrahepatic spread.\n## 6. Metastases — the foreign visitors\n**Targets from out of town.** Metastatic malignancy is the most common malignant liver mass category overall; HCC is the most common primary hepatic malignancy. GI cancers commonly spread via portal drainage. Metastases are often multiple but may be solitary. Hypovascular colorectal metastases are conspicuous on portal venous CT and typically dark on HBP. Rim enhancement or targetoid appearance suggests non-HCC malignancy but is not specific. Diffusion-weighted MRI and HBP imaging improve detection.\nHypervascular visitors: neuroendocrine tumors, renal cell carcinoma, melanoma and thyroid carcinoma. Think endocrine, renal and pigment-producing tumors.\nFor colorectal metastases, determine if all treatable disease can be cleared while preserving enough functioning liver. Bilobar or multiple metastases are not absolute contraindications to resection. Portal vein embolization can increase a small future remnant. ASCO supports potentially curative surgery with or without perioperative chemotherapy in appropriate patients.\n## Bonus guest: intrahepatic cholangiocarcinoma — the scarred guest\n**Fibrosis fills slowly.** The second most common primary liver malignancy arises from biliary epithelium. Arterial rim enhancement with progressive central delayed enhancement reflects desmoplastic stroma; capsular retraction and upstream duct dilation may occur. CA 19-9 may be elevated. Surgical resection is the main potentially curative treatment for localized resectable disease.\nHemangioma fills with blood; cholangiocarcinoma enhances through fibrous tissue. Rim APHE or targetoid appearance is not the classic nonrim HCC pattern; consider LR-M in a LI-RADS-eligible patient.\n## Thirty-second surgical decision table\n@T|Mass|Mnemonic management\nCyst|Leave it; unroof or sclerotherapy if symptomatic\nHemangioma|Leave it; avoid unnecessary biopsy\nFNH|Leave it\nAdenoma|Man, Mutation, Mass\nHCC|Resect, transplant or ablate when appropriate; stage and assess liver reserve\nMetastases|Identify the primary and assess resectability\nCholangiocarcinoma|Resect if feasible; stage and plan oncologic care\n@end\n## Teach it back\nDraw a balloon, a sponge, a host with an Eovist ticket, a bodybuilder, a thief, then bullseyes. Ask the group what the lesions contain, how they enhance, and which benign mass may need resection.\nCover the diagnostic labels. Ask: Which lesion stays aglow on hepatobiliary imaging? Which 2 cm benign lesion in a man merits resection? Which bright arterial mass has no true washout because its enhancement follows blood pool? Which malignancy washes out relative to liver? Which fibrous guest enhances centrally on delayed imaging?\nThe 120 original active recall questions are grouped by the six core lesions. Download the tagged TSV or Excel workbook from the page actions. The bonus cholangiocarcinoma has its own companion staging page.",
+  "primaryRows": [
+    {
+      "cue": "No glow — water balloon",
+      "meaning": "Simple hepatic cyst: avascular fluid; no contrast enhancement."
+    },
+    {
+      "cue": "Slow glow — blood sponge",
+      "meaning": "Hemangioma: nodular peripheral enhancement fills toward the center."
+    },
+    {
+      "cue": "Stays aglow — functioning host",
+      "meaning": "FNH: arterial enhancement, blends in later, usually retains Eovist uptake."
+    },
+    {
+      "cue": "Grows and blows — steroid bodybuilder",
+      "meaning": "Adenoma: hormone-sensitive growth, risk of hemorrhage and malignant transformation."
+    },
+    {
+      "cue": "In fast, out fast — thief",
+      "meaning": "HCC: nonrim arterial hyperenhancement with relative nonperipheral washout."
+    },
+    {
+      "cue": "Targets from out of town — foreign visitors",
+      "meaning": "Metastases: often multiple, targetoid and hypovascular; hypervascular exceptions."
+    }
+  ],
+  "primaryImage": "liver-party.webp",
+  "primaryImageCaption": "The original six-guest whiteboard mnemonic. Draw it, then explain the imaging phase and surgical decision.",
+  "photos": [
+    "liver-party.webp",
+    "liver-party-phases.svg",
+    "liver-party-milan.svg"
+  ],
+  "related": [
+    "5",
+    "liver-plumber",
+    "solid-hcc",
+    "solid-icc"
+  ],
+  "qa": [
+    {
+      "key": "cyst1",
+      "question": "What is a simple hepatic cyst filled with?",
+      "answer": "Clear, serous fluid."
+    },
+    {
+      "key": "cyst2",
+      "question": "What is the usual embryologic origin of a simple hepatic cyst?",
+      "answer": "Aberrant bile duct structures."
+    },
+    {
+      "key": "cyst3",
+      "question": "Do simple hepatic cysts usually communicate with the biliary tree?",
+      "answer": "No."
+    },
+    {
+      "key": "cyst4",
+      "question": "What is the expected ultrasound echogenicity of a simple hepatic cyst?",
+      "answer": "Anechoic."
+    },
+    {
+      "key": "cyst5",
+      "question": "What acoustic phenomenon occurs deep to a simple hepatic cyst?",
+      "answer": "Posterior acoustic enhancement."
+    },
+    {
+      "key": "cyst6",
+      "question": "What does the wall of a simple hepatic cyst look like?",
+      "answer": "Thin and smooth."
+    },
+    {
+      "key": "cyst7",
+      "question": "What is the expected CT attenuation of a simple hepatic cyst?",
+      "answer": "Near water attenuation."
+    },
+    {
+      "key": "cyst8",
+      "question": "Does a simple hepatic cyst enhance after IV contrast?",
+      "answer": "No."
+    },
+    {
+      "key": "cyst9",
+      "question": "What is the T1 MRI signal of a simple hepatic cyst?",
+      "answer": "Low."
+    },
+    {
+      "key": "cyst10",
+      "question": "What is the T2 MRI signal of a simple hepatic cyst?",
+      "answer": "High."
+    },
+    {
+      "key": "cyst11",
+      "question": "Is a simple hepatic cyst bright or dark on the Eovist hepatobiliary phase?",
+      "answer": "Dark."
+    },
+    {
+      "key": "cyst12",
+      "question": "How should an incidental asymptomatic simple hepatic cyst be managed?",
+      "answer": "Observation without routine follow-up, regardless of size."
+    },
+    {
+      "key": "cyst13",
+      "question": "A 12-cm unequivocally simple hepatic cyst is asymptomatic. Is size alone an indication for intervention?",
+      "answer": "No."
+    },
+    {
+      "key": "cyst14",
+      "question": "What minimally invasive surgical procedure treats a symptomatic simple hepatic cyst?",
+      "answer": "Laparoscopic fenestration (deroofing)."
+    },
+    {
+      "key": "cyst15",
+      "question": "What percutaneous option treats a symptomatic simple hepatic cyst?",
+      "answer": "Aspiration with sclerotherapy."
+    },
+    {
+      "key": "cyst16",
+      "question": "Why is aspiration alone usually inadequate for a simple hepatic cyst?",
+      "answer": "High recurrence from continued fluid secretion."
+    },
+    {
+      "key": "cyst17",
+      "question": "A hepatic cyst has enhancing septa or mural nodules. What should you do next?",
+      "answer": "Characterize with contrast MRI or CT; investigate a complex lesion."
+    },
+    {
+      "key": "cyst18",
+      "question": "What cystic hepatic neoplasm should be suspected in a woman with a multilocular lesion without bile duct communication?",
+      "answer": "Mucinous cystic neoplasm of the liver."
+    },
+    {
+      "key": "cyst19",
+      "question": "What is definitive treatment for a suspected hepatic mucinous cystic neoplasm in a suitable patient?",
+      "answer": "Complete excision, not simple fenestration."
+    },
+    {
+      "key": "cyst20",
+      "question": "Which parasitic cyst classically contains daughter cysts?",
+      "answer": "Hydatid (echinococcal) cyst."
+    },
+    {
+      "key": "hemangioma1",
+      "question": "What is the most common benign solid hepatic tumor?",
+      "answer": "Hemangioma."
+    },
+    {
+      "key": "hemangioma2",
+      "question": "What structures make up a cavernous hepatic hemangioma?",
+      "answer": "Dilated, blood-filled vascular spaces."
+    },
+    {
+      "key": "hemangioma3",
+      "question": "What is the usual sonographic echogenicity of a hepatic hemangioma?",
+      "answer": "Hyperechoic."
+    },
+    {
+      "key": "hemangioma4",
+      "question": "What is the classic arterial-phase enhancement of a hemangioma?",
+      "answer": "Peripheral discontinuous nodular enhancement."
+    },
+    {
+      "key": "hemangioma5",
+      "question": "In which direction does a typical hemangioma fill on delayed imaging?",
+      "answer": "Centripetally (outside to center)."
+    },
+    {
+      "key": "hemangioma6",
+      "question": "What does the enhancement intensity of a hemangioma tend to match?",
+      "answer": "Blood pool on corresponding phases."
+    },
+    {
+      "key": "hemangioma7",
+      "question": "What is the characteristic T2 signal of a typical hemangioma?",
+      "answer": "Markedly hyperintense."
+    },
+    {
+      "key": "hemangioma8",
+      "question": "What is the usual T1 signal of a hemangioma?",
+      "answer": "Hypointense."
+    },
+    {
+      "key": "hemangioma9",
+      "question": "Does a hemangioma contain functioning hepatocytes?",
+      "answer": "No."
+    },
+    {
+      "key": "hemangioma10",
+      "question": "How does a typical hemangioma appear on Eovist hepatobiliary-phase imaging?",
+      "answer": "Hypointense."
+    },
+    {
+      "key": "hemangioma11",
+      "question": "How should a confirmed asymptomatic hepatic hemangioma be managed?",
+      "answer": "Observation; no routine follow-up in most patients."
+    },
+    {
+      "key": "hemangioma12",
+      "question": "Is size alone an indication to resect an asymptomatic confirmed hemangioma?",
+      "answer": "No."
+    },
+    {
+      "key": "hemangioma13",
+      "question": "Why should routine biopsy of a suspected hemangioma be avoided?",
+      "answer": "Risk of bleeding."
+    },
+    {
+      "key": "hemangioma14",
+      "question": "What rare consumptive coagulopathy is classically associated with large hepatic hemangiomas?",
+      "answer": "Kasabach-Merritt-type phenomenon."
+    },
+    {
+      "key": "hemangioma15",
+      "question": "What can an unusually small flash-filling hemangioma look like in the arterial phase?",
+      "answer": "Homogeneously hyperenhancing."
+    },
+    {
+      "key": "hemangioma16",
+      "question": "How can a flash-filling hemangioma be distinguished from an HCC on dynamic contrast imaging?",
+      "answer": "It tends to follow the blood pool rather than exhibit true washout."
+    },
+    {
+      "key": "hemangioma17",
+      "question": "Why can a hemangioma seem to wash out on gadoxetate transitional imaging?",
+      "answer": "Surrounding hepatocytes take up contrast, making it relatively dark."
+    },
+    {
+      "key": "hemangioma18",
+      "question": "What enhancement feature helps distinguish a hemangioma from rim-enhancing metastasis?",
+      "answer": "Discontinuous globular peripheral nodules that fill inward."
+    },
+    {
+      "key": "hemangioma19",
+      "question": "A suspected hemangioma occurs in a patient undergoing HCC surveillance. Is immediate discharge from surveillance appropriate?",
+      "answer": "No; ensure diagnostic confidence and continue appropriate surveillance."
+    },
+    {
+      "key": "hemangioma20",
+      "question": "What unusual complications may justify intervention for a hepatic hemangioma?",
+      "answer": "Rupture, hemorrhage, clinically important compression, or consumptive coagulopathy."
+    },
+    {
+      "key": "fnh1",
+      "question": "What does FNH stand for?",
+      "answer": "Focal nodular hyperplasia."
+    },
+    {
+      "key": "fnh2",
+      "question": "What is the underlying mechanism of FNH?",
+      "answer": "Hyperplastic hepatocyte response to altered local vascular supply."
+    },
+    {
+      "key": "fnh3",
+      "question": "Is FNH a true neoplasm?",
+      "answer": "No; it is a hyperplastic lesion."
+    },
+    {
+      "key": "fnh4",
+      "question": "What is the classic demographic for FNH?",
+      "answer": "Young to middle-aged women."
+    },
+    {
+      "key": "fnh5",
+      "question": "What type of arterial enhancement is typical of FNH?",
+      "answer": "Strong, usually homogeneous arterial hyperenhancement."
+    },
+    {
+      "key": "fnh6",
+      "question": "How does FNH typically appear relative to liver in the portal venous phase?",
+      "answer": "Isoenhancing or nearly isoenhancing."
+    },
+    {
+      "key": "fnh7",
+      "question": "What characteristic vascular pattern may appear on Doppler ultrasound in FNH?",
+      "answer": "Spoke-wheel arterial pattern."
+    },
+    {
+      "key": "fnh8",
+      "question": "What is the classic gross central feature of FNH?",
+      "answer": "A stellate fibrous scar."
+    },
+    {
+      "key": "fnh9",
+      "question": "What is the typical T2 signal of the FNH central scar?",
+      "answer": "Hyperintense."
+    },
+    {
+      "key": "fnh10",
+      "question": "How may the FNH scar behave on delayed extracellular contrast imaging?",
+      "answer": "Delayed enhancement."
+    },
+    {
+      "key": "fnh11",
+      "question": "Does every FNH have a visible central scar?",
+      "answer": "No."
+    },
+    {
+      "key": "fnh12",
+      "question": "What is the typical Eovist hepatobiliary-phase signal of FNH?",
+      "answer": "Isointense or hyperintense relative to liver."
+    },
+    {
+      "key": "fnh13",
+      "question": "Why does FNH take up Eovist?",
+      "answer": "Preserved hepatocyte uptake transporters and functional hepatocellular tissue."
+    },
+    {
+      "key": "fnh14",
+      "question": "Which imaging study is preferred to distinguish FNH from hepatic adenoma?",
+      "answer": "Multiphase MRI with hepatobiliary-specific contrast."
+    },
+    {
+      "key": "fnh15",
+      "question": "What is the expected malignant transformation risk of unequivocal FNH?",
+      "answer": "No established malignant transformation risk."
+    },
+    {
+      "key": "fnh16",
+      "question": "Is hemorrhage a typical complication of FNH?",
+      "answer": "No."
+    },
+    {
+      "key": "fnh17",
+      "question": "Does a patient with unequivocal FNH require routine surveillance?",
+      "answer": "Generally no."
+    },
+    {
+      "key": "fnh18",
+      "question": "Should oral contraceptives routinely be stopped for unequivocal FNH?",
+      "answer": "No."
+    },
+    {
+      "key": "fnh19",
+      "question": "How can FNH be distinguished from a typical hepatic adenoma on Eovist MRI?",
+      "answer": "FNH is usually iso/bright on hepatobiliary phase; adenoma usually dark."
+    },
+    {
+      "key": "fnh20",
+      "question": "A young patient without cirrhosis has a large scar-containing liver mass that is dark on hepatobiliary imaging. Which malignant mimic of FNH should be considered?",
+      "answer": "Fibrolamellar HCC."
+    },
+    {
+      "key": "adenoma1",
+      "question": "What is a hepatocellular adenoma?",
+      "answer": "A benign neoplasm of hepatocytes."
+    },
+    {
+      "key": "adenoma2",
+      "question": "What two exogenous hormonal exposures are associated with hepatic adenoma?",
+      "answer": "Estrogens and anabolic androgens."
+    },
+    {
+      "key": "adenoma3",
+      "question": "What metabolic disease is classically associated with multiple hepatic adenomas?",
+      "answer": "Glycogen storage disease (especially type I)."
+    },
+    {
+      "key": "adenoma4",
+      "question": "What two complications make hepatic adenoma clinically important?",
+      "answer": "Hemorrhage and malignant transformation."
+    },
+    {
+      "key": "adenoma5",
+      "question": "What is the typical arterial enhancement of hepatic adenoma?",
+      "answer": "Hyperenhancement, often heterogeneous."
+    },
+    {
+      "key": "adenoma6",
+      "question": "How does most hepatic adenoma appear on Eovist hepatobiliary-phase imaging?",
+      "answer": "Hypointense; some subtypes can be iso/bright."
+    },
+    {
+      "key": "adenoma7",
+      "question": "Which adenoma molecular subtype is particularly associated with malignant transformation?",
+      "answer": "Beta-catenin-activated (especially exon 3)."
+    },
+    {
+      "key": "adenoma8",
+      "question": "Which adenoma subtype often contains diffuse intracellular fat?",
+      "answer": "HNF1A-inactivated."
+    },
+    {
+      "key": "adenoma9",
+      "question": "How does MRI demonstrate intracellular fat in hepatic adenoma?",
+      "answer": "Signal loss on opposed-phase relative to in-phase imaging."
+    },
+    {
+      "key": "adenoma10",
+      "question": "Which hepatic adenoma subtype often shows T2 hyperintensity and persistent enhancement?",
+      "answer": "Inflammatory adenoma."
+    },
+    {
+      "key": "adenoma11",
+      "question": "Which adenoma subtype may retain gadoxetate and mimic FNH?",
+      "answer": "Beta-catenin-activated adenoma."
+    },
+    {
+      "key": "adenoma12",
+      "question": "What is the classic size threshold for considering resection of persistent hepatic adenoma in women?",
+      "answer": "5 cm."
+    },
+    {
+      "key": "adenoma13",
+      "question": "How should a stable woman with a 3-cm uncomplicated adenoma initially be managed?",
+      "answer": "Stop exogenous hormones, address weight if applicable, and surveil."
+    },
+    {
+      "key": "adenoma14",
+      "question": "How frequently should women with adenomas under 5 cm undergo imaging per ACG 2024?",
+      "answer": "Every 6 months for 2 years, then annually."
+    },
+    {
+      "key": "adenoma15",
+      "question": "How long is a stable large adenoma in a woman often observed after lifestyle changes before deciding on resection?",
+      "answer": "Approximately 6–12 months if appropriate; resect if it persists at high-risk size or grows."
+    },
+    {
+      "key": "adenoma16",
+      "question": "How should hepatic adenoma in a male patient be managed?",
+      "answer": "Resection regardless of size if feasible."
+    },
+    {
+      "key": "adenoma17",
+      "question": "How is a confirmed beta-catenin-mutated adenoma generally managed?",
+      "answer": "Resection regardless of size."
+    },
+    {
+      "key": "adenoma18",
+      "question": "A patient with known hepatic adenoma presents in hemorrhagic shock. What is the next approach after initial resuscitation?",
+      "answer": "Urgent hemostasis, generally transarterial embolization when feasible."
+    },
+    {
+      "key": "adenoma19",
+      "question": "Can a hepatic adenoma be managed with embolization or ablation if indicated but resection is unsuitable?",
+      "answer": "Yes."
+    },
+    {
+      "key": "adenoma20",
+      "question": "What is hepatic adenomatosis?",
+      "answer": "Ten or more hepatic adenomas."
+    },
+    {
+      "key": "hcc1",
+      "question": "What is the most common primary hepatic malignancy?",
+      "answer": "Hepatocellular carcinoma (HCC)."
+    },
+    {
+      "key": "hcc2",
+      "question": "What is the strongest general clinical background risk factor for HCC?",
+      "answer": "Cirrhosis."
+    },
+    {
+      "key": "hcc3",
+      "question": "Which viral infection can predispose to HCC even without cirrhosis?",
+      "answer": "Chronic hepatitis B."
+    },
+    {
+      "key": "hcc4",
+      "question": "What happens to the vascular supply during typical HCC progression?",
+      "answer": "Arterial supply increases and portal venous supply decreases."
+    },
+    {
+      "key": "hcc5",
+      "question": "What arterial enhancement pattern supports typical HCC on CT/MRI?",
+      "answer": "Nonrim arterial-phase hyperenhancement."
+    },
+    {
+      "key": "hcc6",
+      "question": "What later dynamic imaging feature supports classic HCC?",
+      "answer": "Nonperipheral washout relative to liver."
+    },
+    {
+      "key": "hcc7",
+      "question": "What additional major CT/MRI LI-RADS feature is characteristic of HCC?",
+      "answer": "Enhancing capsule."
+    },
+    {
+      "key": "hcc8",
+      "question": "On which phase may washout be assessed for CT/MRI LI-RADS with gadoxetate?",
+      "answer": "Portal venous phase only."
+    },
+    {
+      "key": "hcc9",
+      "question": "Is low Eovist hepatobiliary-phase signal alone diagnostic of HCC?",
+      "answer": "No."
+    },
+    {
+      "key": "hcc10",
+      "question": "What is the usual hepatobiliary-phase appearance of HCC?",
+      "answer": "Hypointense, with occasional uptake-retaining tumors."
+    },
+    {
+      "key": "hcc11",
+      "question": "In which populations can HCC be diagnosed noninvasively using CT/MRI LI-RADS?",
+      "answer": "Eligible high-risk patients, such as those with cirrhosis or at-risk chronic HBV."
+    },
+    {
+      "key": "hcc12",
+      "question": "Can AFP alone establish an HCC diagnosis?",
+      "answer": "No."
+    },
+    {
+      "key": "hcc13",
+      "question": "What is the standard AASLD HCC surveillance strategy?",
+      "answer": "Liver ultrasound plus AFP approximately every 6 months."
+    },
+    {
+      "key": "hcc14",
+      "question": "What should follow an at-risk surveillance ultrasound showing a suspicious lesion at least 1 cm?",
+      "answer": "Diagnostic multiphasic CT or MRI."
+    },
+    {
+      "key": "hcc15",
+      "question": "How is a subcentimeter lesion found on HCC surveillance ultrasound generally followed?",
+      "answer": "Repeat ultrasound and AFP in 3–6 months."
+    },
+    {
+      "key": "hcc16",
+      "question": "What patient with localized HCC is a classic candidate for hepatic resection?",
+      "answer": "Adequate future liver remnant and preserved liver function, without clinically significant portal hypertension (or no cirrhosis)."
+    },
+    {
+      "key": "hcc17",
+      "question": "What are the classic Milan tumor size and number criteria?",
+      "answer": "One lesion ≤5 cm or up to three lesions each ≤3 cm, without macrovascular invasion or extrahepatic spread."
+    },
+    {
+      "key": "hcc18",
+      "question": "Why is transplant especially valuable in eligible HCC patients with decompensated cirrhosis?",
+      "answer": "It treats both the malignancy and diseased liver."
+    },
+    {
+      "key": "hcc19",
+      "question": "What local curative therapy is commonly used for early HCC ≤3 cm when resection is unsuitable?",
+      "answer": "Thermal ablation."
+    },
+    {
+      "key": "hcc20",
+      "question": "What arterial locoregional treatment is classically used for selected intermediate-stage HCC?",
+      "answer": "Transarterial chemoembolization (TACE)."
+    },
+    {
+      "key": "metastases1",
+      "question": "What is the most common category of malignant liver mass overall?",
+      "answer": "Metastatic malignancy."
+    },
+    {
+      "key": "metastases2",
+      "question": "Why do gastrointestinal cancers commonly metastasize to the liver?",
+      "answer": "Portal venous drainage from the gastrointestinal tract."
+    },
+    {
+      "key": "metastases3",
+      "question": "Which common GI malignancy frequently produces potentially resectable liver metastases?",
+      "answer": "Colorectal cancer."
+    },
+    {
+      "key": "metastases4",
+      "question": "What multiplicity pattern suggests liver metastases?",
+      "answer": "Multiple lesions, though metastases may be solitary."
+    },
+    {
+      "key": "metastases5",
+      "question": "What is the usual vascularity of colorectal liver metastases?",
+      "answer": "Hypovascular relative to liver."
+    },
+    {
+      "key": "metastases6",
+      "question": "In which dynamic phase are many hypovascular metastases most conspicuous on CT?",
+      "answer": "Portal venous phase."
+    },
+    {
+      "key": "metastases7",
+      "question": "What enhancement shape may suggest metastasis rather than classic HCC?",
+      "answer": "Peripheral rim enhancement or targetoid appearance."
+    },
+    {
+      "key": "metastases8",
+      "question": "Why are metastases usually dark on Eovist hepatobiliary-phase MRI?",
+      "answer": "They lack functioning hepatocytes."
+    },
+    {
+      "key": "metastases9",
+      "question": "Does a hepatobiliary-phase defect necessarily indicate metastasis?",
+      "answer": "No; many benign and malignant lesions are dark."
+    },
+    {
+      "key": "metastases10",
+      "question": "Which GI-related metastatic tumor often enhances strongly during the arterial phase?",
+      "answer": "Neuroendocrine tumor."
+    },
+    {
+      "key": "metastases11",
+      "question": "Which renal primary commonly produces hypervascular liver metastases?",
+      "answer": "Renal cell carcinoma."
+    },
+    {
+      "key": "metastases12",
+      "question": "What other non-GI tumor classically produces hypervascular liver metastases from melanocytes?",
+      "answer": "Melanoma."
+    },
+    {
+      "key": "metastases13",
+      "question": "What other endocrine primary can cause hypervascular hepatic metastases?",
+      "answer": "Thyroid carcinoma."
+    },
+    {
+      "key": "metastases14",
+      "question": "What MRI technique in addition to hepatobiliary-phase imaging improves small metastasis detection?",
+      "answer": "Diffusion-weighted imaging."
+    },
+    {
+      "key": "metastases15",
+      "question": "What tumor marker is often followed in colorectal cancer with hepatic metastases?",
+      "answer": "CEA."
+    },
+    {
+      "key": "metastases16",
+      "question": "Can selected colorectal liver metastases be treated with potentially curative resection?",
+      "answer": "Yes."
+    },
+    {
+      "key": "metastases17",
+      "question": "What is the key anatomic/functional principle of resectability for colorectal liver metastases?",
+      "answer": "Clear all disease amenable to local treatment while preserving an adequate functioning future liver remnant."
+    },
+    {
+      "key": "metastases18",
+      "question": "Does bilateral distribution of colorectal liver metastases automatically prohibit resection?",
+      "answer": "No."
+    },
+    {
+      "key": "metastases19",
+      "question": "What procedure can increase a small future liver remnant before major hepatectomy?",
+      "answer": "Portal vein embolization."
+    },
+    {
+      "key": "metastases20",
+      "question": "What is the role of perioperative systemic therapy for resectable colorectal liver metastases?",
+      "answer": "Individualized; surgery with or without perioperative chemotherapy is appropriate."
+    }
+  ],
+  "parent": null,
+  "reviewed": "2026-12-21",
+  "visual_status": "Original approved mnemonic illustration, with supplemental original teaching schematics.",
+  "source_status": "Adapted from the approved Liver Party mnemonic in chat; all 120 approved Anki questions retained.",
+  "note": "Characteristic patterns have exceptions; interpret multiphasic imaging in clinical context. The schematics are teaching drawings rather than patient scans.",
+  "references": [
+    "https://gi.org/wp-content/uploads/2025/04/GuidelineHighlight_FLL.pdf",
+    "https://www.guidelinecentral.com/guideline/13300/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11229941/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11524743/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11759479/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7446010/",
+    "https://radssupport.acr.org/support/solutions/articles/11000079469-imaging-features",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070310/",
+    "https://ascopubs.org/doi/full/10.1200/JCO.22.01690"
+  ]
+}

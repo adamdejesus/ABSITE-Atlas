@@ -1,0 +1,125 @@
+#separator:tab
+#html:false
+#notetype:Basic
+#tags column:3
+#columns:Front	Back	Tags
+What is a simple hepatic cyst filled with?	Clear, serous fluid.	Liver::Cyst
+What is the usual embryologic origin of a simple hepatic cyst?	Aberrant bile duct structures.	Liver::Cyst
+Do simple hepatic cysts usually communicate with the biliary tree?	No.	Liver::Cyst
+What is the expected ultrasound echogenicity of a simple hepatic cyst?	Anechoic.	Liver::Cyst
+What acoustic phenomenon occurs deep to a simple hepatic cyst?	Posterior acoustic enhancement.	Liver::Cyst
+What does the wall of a simple hepatic cyst look like?	Thin and smooth.	Liver::Cyst
+What is the expected CT attenuation of a simple hepatic cyst?	Near water attenuation.	Liver::Cyst
+Does a simple hepatic cyst enhance after IV contrast?	No.	Liver::Cyst
+What is the T1 MRI signal of a simple hepatic cyst?	Low.	Liver::Cyst
+What is the T2 MRI signal of a simple hepatic cyst?	High.	Liver::Cyst
+Is a simple hepatic cyst bright or dark on the Eovist hepatobiliary phase?	Dark.	Liver::Cyst
+How should an incidental asymptomatic simple hepatic cyst be managed?	Observation without routine follow-up, regardless of size.	Liver::Cyst
+A 12-cm unequivocally simple hepatic cyst is asymptomatic. Is size alone an indication for intervention?	No.	Liver::Cyst
+What minimally invasive surgical procedure treats a symptomatic simple hepatic cyst?	Laparoscopic fenestration (deroofing).	Liver::Cyst
+What percutaneous option treats a symptomatic simple hepatic cyst?	Aspiration with sclerotherapy.	Liver::Cyst
+Why is aspiration alone usually inadequate for a simple hepatic cyst?	High recurrence from continued fluid secretion.	Liver::Cyst
+A hepatic cyst has enhancing septa or mural nodules. What should you do next?	Characterize with contrast MRI or CT; investigate a complex lesion.	Liver::Cyst
+What cystic hepatic neoplasm should be suspected in a woman with a multilocular lesion without bile duct communication?	Mucinous cystic neoplasm of the liver.	Liver::Cyst
+What is definitive treatment for a suspected hepatic mucinous cystic neoplasm in a suitable patient?	Complete excision, not simple fenestration.	Liver::Cyst
+Which parasitic cyst classically contains daughter cysts?	Hydatid (echinococcal) cyst.	Liver::Cyst
+What is the most common benign solid hepatic tumor?	Hemangioma.	Liver::Hemangioma
+What structures make up a cavernous hepatic hemangioma?	Dilated, blood-filled vascular spaces.	Liver::Hemangioma
+What is the usual sonographic echogenicity of a hepatic hemangioma?	Hyperechoic.	Liver::Hemangioma
+What is the classic arterial-phase enhancement of a hemangioma?	Peripheral discontinuous nodular enhancement.	Liver::Hemangioma
+In which direction does a typical hemangioma fill on delayed imaging?	Centripetally (outside to center).	Liver::Hemangioma
+What does the enhancement intensity of a hemangioma tend to match?	Blood pool on corresponding phases.	Liver::Hemangioma
+What is the characteristic T2 signal of a typical hemangioma?	Markedly hyperintense.	Liver::Hemangioma
+What is the usual T1 signal of a hemangioma?	Hypointense.	Liver::Hemangioma
+Does a hemangioma contain functioning hepatocytes?	No.	Liver::Hemangioma
+How does a typical hemangioma appear on Eovist hepatobiliary-phase imaging?	Hypointense.	Liver::Hemangioma
+How should a confirmed asymptomatic hepatic hemangioma be managed?	Observation; no routine follow-up in most patients.	Liver::Hemangioma
+Is size alone an indication to resect an asymptomatic confirmed hemangioma?	No.	Liver::Hemangioma
+Why should routine biopsy of a suspected hemangioma be avoided?	Risk of bleeding.	Liver::Hemangioma
+What rare consumptive coagulopathy is classically associated with large hepatic hemangiomas?	Kasabach-Merritt-type phenomenon.	Liver::Hemangioma
+What can an unusually small flash-filling hemangioma look like in the arterial phase?	Homogeneously hyperenhancing.	Liver::Hemangioma
+How can a flash-filling hemangioma be distinguished from an HCC on dynamic contrast imaging?	It tends to follow the blood pool rather than exhibit true washout.	Liver::Hemangioma
+Why can a hemangioma seem to wash out on gadoxetate transitional imaging?	Surrounding hepatocytes take up contrast, making it relatively dark.	Liver::Hemangioma
+What enhancement feature helps distinguish a hemangioma from rim-enhancing metastasis?	Discontinuous globular peripheral nodules that fill inward.	Liver::Hemangioma
+A suspected hemangioma occurs in a patient undergoing HCC surveillance. Is immediate discharge from surveillance appropriate?	No; ensure diagnostic confidence and continue appropriate surveillance.	Liver::Hemangioma
+What unusual complications may justify intervention for a hepatic hemangioma?	Rupture, hemorrhage, clinically important compression, or consumptive coagulopathy.	Liver::Hemangioma
+What does FNH stand for?	Focal nodular hyperplasia.	Liver::FNH
+What is the underlying mechanism of FNH?	Hyperplastic hepatocyte response to altered local vascular supply.	Liver::FNH
+Is FNH a true neoplasm?	No; it is a hyperplastic lesion.	Liver::FNH
+What is the classic demographic for FNH?	Young to middle-aged women.	Liver::FNH
+What type of arterial enhancement is typical of FNH?	Strong, usually homogeneous arterial hyperenhancement.	Liver::FNH
+How does FNH typically appear relative to liver in the portal venous phase?	Isoenhancing or nearly isoenhancing.	Liver::FNH
+What characteristic vascular pattern may appear on Doppler ultrasound in FNH?	Spoke-wheel arterial pattern.	Liver::FNH
+What is the classic gross central feature of FNH?	A stellate fibrous scar.	Liver::FNH
+What is the typical T2 signal of the FNH central scar?	Hyperintense.	Liver::FNH
+How may the FNH scar behave on delayed extracellular contrast imaging?	Delayed enhancement.	Liver::FNH
+Does every FNH have a visible central scar?	No.	Liver::FNH
+What is the typical Eovist hepatobiliary-phase signal of FNH?	Isointense or hyperintense relative to liver.	Liver::FNH
+Why does FNH take up Eovist?	Preserved hepatocyte uptake transporters and functional hepatocellular tissue.	Liver::FNH
+Which imaging study is preferred to distinguish FNH from hepatic adenoma?	Multiphase MRI with hepatobiliary-specific contrast.	Liver::FNH
+What is the expected malignant transformation risk of unequivocal FNH?	No established malignant transformation risk.	Liver::FNH
+Is hemorrhage a typical complication of FNH?	No.	Liver::FNH
+Does a patient with unequivocal FNH require routine surveillance?	Generally no.	Liver::FNH
+Should oral contraceptives routinely be stopped for unequivocal FNH?	No.	Liver::FNH
+How can FNH be distinguished from a typical hepatic adenoma on Eovist MRI?	FNH is usually iso/bright on hepatobiliary phase; adenoma usually dark.	Liver::FNH
+A young patient without cirrhosis has a large scar-containing liver mass that is dark on hepatobiliary imaging. Which malignant mimic of FNH should be considered?	Fibrolamellar HCC.	Liver::FNH
+What is a hepatocellular adenoma?	A benign neoplasm of hepatocytes.	Liver::Adenoma
+What two exogenous hormonal exposures are associated with hepatic adenoma?	Estrogens and anabolic androgens.	Liver::Adenoma
+What metabolic disease is classically associated with multiple hepatic adenomas?	Glycogen storage disease (especially type I).	Liver::Adenoma
+What two complications make hepatic adenoma clinically important?	Hemorrhage and malignant transformation.	Liver::Adenoma
+What is the typical arterial enhancement of hepatic adenoma?	Hyperenhancement, often heterogeneous.	Liver::Adenoma
+How does most hepatic adenoma appear on Eovist hepatobiliary-phase imaging?	Hypointense; some subtypes can be iso/bright.	Liver::Adenoma
+Which adenoma molecular subtype is particularly associated with malignant transformation?	Beta-catenin-activated (especially exon 3).	Liver::Adenoma
+Which adenoma subtype often contains diffuse intracellular fat?	HNF1A-inactivated.	Liver::Adenoma
+How does MRI demonstrate intracellular fat in hepatic adenoma?	Signal loss on opposed-phase relative to in-phase imaging.	Liver::Adenoma
+Which hepatic adenoma subtype often shows T2 hyperintensity and persistent enhancement?	Inflammatory adenoma.	Liver::Adenoma
+Which adenoma subtype may retain gadoxetate and mimic FNH?	Beta-catenin-activated adenoma.	Liver::Adenoma
+What is the classic size threshold for considering resection of persistent hepatic adenoma in women?	5 cm.	Liver::Adenoma
+How should a stable woman with a 3-cm uncomplicated adenoma initially be managed?	Stop exogenous hormones, address weight if applicable, and surveil.	Liver::Adenoma
+How frequently should women with adenomas under 5 cm undergo imaging per ACG 2024?	Every 6 months for 2 years, then annually.	Liver::Adenoma
+How long is a stable large adenoma in a woman often observed after lifestyle changes before deciding on resection?	Approximately 6–12 months if appropriate; resect if it persists at high-risk size or grows.	Liver::Adenoma
+How should hepatic adenoma in a male patient be managed?	Resection regardless of size if feasible.	Liver::Adenoma
+How is a confirmed beta-catenin-mutated adenoma generally managed?	Resection regardless of size.	Liver::Adenoma
+A patient with known hepatic adenoma presents in hemorrhagic shock. What is the next approach after initial resuscitation?	Urgent hemostasis, generally transarterial embolization when feasible.	Liver::Adenoma
+Can a hepatic adenoma be managed with embolization or ablation if indicated but resection is unsuitable?	Yes.	Liver::Adenoma
+What is hepatic adenomatosis?	Ten or more hepatic adenomas.	Liver::Adenoma
+What is the most common primary hepatic malignancy?	Hepatocellular carcinoma (HCC).	Liver::HCC
+What is the strongest general clinical background risk factor for HCC?	Cirrhosis.	Liver::HCC
+Which viral infection can predispose to HCC even without cirrhosis?	Chronic hepatitis B.	Liver::HCC
+What happens to the vascular supply during typical HCC progression?	Arterial supply increases and portal venous supply decreases.	Liver::HCC
+What arterial enhancement pattern supports typical HCC on CT/MRI?	Nonrim arterial-phase hyperenhancement.	Liver::HCC
+What later dynamic imaging feature supports classic HCC?	Nonperipheral washout relative to liver.	Liver::HCC
+What additional major CT/MRI LI-RADS feature is characteristic of HCC?	Enhancing capsule.	Liver::HCC
+On which phase may washout be assessed for CT/MRI LI-RADS with gadoxetate?	Portal venous phase only.	Liver::HCC
+Is low Eovist hepatobiliary-phase signal alone diagnostic of HCC?	No.	Liver::HCC
+What is the usual hepatobiliary-phase appearance of HCC?	Hypointense, with occasional uptake-retaining tumors.	Liver::HCC
+In which populations can HCC be diagnosed noninvasively using CT/MRI LI-RADS?	Eligible high-risk patients, such as those with cirrhosis or at-risk chronic HBV.	Liver::HCC
+Can AFP alone establish an HCC diagnosis?	No.	Liver::HCC
+What is the standard AASLD HCC surveillance strategy?	Liver ultrasound plus AFP approximately every 6 months.	Liver::HCC
+What should follow an at-risk surveillance ultrasound showing a suspicious lesion at least 1 cm?	Diagnostic multiphasic CT or MRI.	Liver::HCC
+How is a subcentimeter lesion found on HCC surveillance ultrasound generally followed?	Repeat ultrasound and AFP in 3–6 months.	Liver::HCC
+What patient with localized HCC is a classic candidate for hepatic resection?	Adequate future liver remnant and preserved liver function, without clinically significant portal hypertension (or no cirrhosis).	Liver::HCC
+What are the classic Milan tumor size and number criteria?	One lesion ≤5 cm or up to three lesions each ≤3 cm, without macrovascular invasion or extrahepatic spread.	Liver::HCC
+Why is transplant especially valuable in eligible HCC patients with decompensated cirrhosis?	It treats both the malignancy and diseased liver.	Liver::HCC
+What local curative therapy is commonly used for early HCC ≤3 cm when resection is unsuitable?	Thermal ablation.	Liver::HCC
+What arterial locoregional treatment is classically used for selected intermediate-stage HCC?	Transarterial chemoembolization (TACE).	Liver::HCC
+What is the most common category of malignant liver mass overall?	Metastatic malignancy.	Liver::Metastases
+Why do gastrointestinal cancers commonly metastasize to the liver?	Portal venous drainage from the gastrointestinal tract.	Liver::Metastases
+Which common GI malignancy frequently produces potentially resectable liver metastases?	Colorectal cancer.	Liver::Metastases
+What multiplicity pattern suggests liver metastases?	Multiple lesions, though metastases may be solitary.	Liver::Metastases
+What is the usual vascularity of colorectal liver metastases?	Hypovascular relative to liver.	Liver::Metastases
+In which dynamic phase are many hypovascular metastases most conspicuous on CT?	Portal venous phase.	Liver::Metastases
+What enhancement shape may suggest metastasis rather than classic HCC?	Peripheral rim enhancement or targetoid appearance.	Liver::Metastases
+Why are metastases usually dark on Eovist hepatobiliary-phase MRI?	They lack functioning hepatocytes.	Liver::Metastases
+Does a hepatobiliary-phase defect necessarily indicate metastasis?	No; many benign and malignant lesions are dark.	Liver::Metastases
+Which GI-related metastatic tumor often enhances strongly during the arterial phase?	Neuroendocrine tumor.	Liver::Metastases
+Which renal primary commonly produces hypervascular liver metastases?	Renal cell carcinoma.	Liver::Metastases
+What other non-GI tumor classically produces hypervascular liver metastases from melanocytes?	Melanoma.	Liver::Metastases
+What other endocrine primary can cause hypervascular hepatic metastases?	Thyroid carcinoma.	Liver::Metastases
+What MRI technique in addition to hepatobiliary-phase imaging improves small metastasis detection?	Diffusion-weighted imaging.	Liver::Metastases
+What tumor marker is often followed in colorectal cancer with hepatic metastases?	CEA.	Liver::Metastases
+Can selected colorectal liver metastases be treated with potentially curative resection?	Yes.	Liver::Metastases
+What is the key anatomic/functional principle of resectability for colorectal liver metastases?	Clear all disease amenable to local treatment while preserving an adequate functioning future liver remnant.	Liver::Metastases
+Does bilateral distribution of colorectal liver metastases automatically prohibit resection?	No.	Liver::Metastases
+What procedure can increase a small future liver remnant before major hepatectomy?	Portal vein embolization.	Liver::Metastases
+What is the role of perioperative systemic therapy for resectable colorectal liver metastases?	Individualized; surgery with or without perioperative chemotherapy is appropriate.	Liver::Metastases
