@@ -24,3 +24,7 @@
   for = "/index.html"
   [headers.values]
     Cache-Control = "no-cache, must-revalidate"
+
+[build.environment]
+  # Firebase web client identifier is public by design; keep all other secret scanning active.
+  SECRETS_SCAN_SMART_DETECTION_OMIT_VALUES = "AIzaSyDvd5j1lJJrXCEpjFM2Xe8LjrlfklPT-V4"
