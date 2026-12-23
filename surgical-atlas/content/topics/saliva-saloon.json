@@ -1,0 +1,172 @@
+{
+  "id": "saliva-saloon",
+  "title": "Salivary gland tumors — Saliva Saloon",
+  "cat": "Oncology",
+  "cue": "The blob reaches out, the twins light up, the cow drips low, the wizard follows nerves, and the old blob turns angry.",
+  "body": "## 1. Set the odds\nDraw · Draw three shrinking circles. Write 20, 50, 80. Draw a bar with two seats on the left and three on the right.\nMost salivary tumors arise in the parotid, but only about 20% of parotid tumors are malignant. Move under the jaw to the submandibular gland and it’s about half. Move under the tongue and it’s about 80%.\nWhat is the denominator?\nAll tumors arising in that gland. These are approximate proportions. Minor glands are a separate group, around 50% malignant overall in the ESMO summary, with variation by site.\n## 2. Play-Doh Morph · Pleomorphic adenoma\nDraw · Make a soft blob. Give it three fingers. Put a dotted line outside every fingertip.\nPlay-Doh can take many shapes. That’s pleomorphic. This benign mixed tumor combines epithelial and myoepithelial elements in variable stroma that can look like cartilage or myxoid tissue. The fingers are microscopic projections.\nWhy draw the dotted line last?\nTrace the capsule alone and you may leave a finger behind. Excise intact with an appropriate cuff where feasible. For a typical superficial parotid lesion, superficial parotidectomy with CN VII preservation is a classic answer. Selected lesions suit extracapsular dissection. Avoid simple enucleation.\n## 3. War Twins · Warthin tumor\nDraw · Draw one old veteran smoking. Copy him. Put a hot thermometer between them.\nWAR starts Warthin. Smoking is the exposure. Twins mean bilateral or multifocal disease is possible. Point to the bottom of your ear for the parotid tail.\nWhat does the heat mean?\nClassic uptake on technetium-99m pertechnetate scintigraphy. This is a historical clue, neither specific nor a routine first test. Histology shows papillary cystic spaces, bilayered oncocytic epithelium and lymphoid stroma.\n## 4. Muco-Cow · Mucoepidermoid carcinoma\nDraw · Cross to the malignant side. Sketch a cow, then place a mucus drop low and skin scales high.\nMoo gives you muco. Skin gives you epidermoid. The tumor mixes mucous, intermediate and epidermoid cells. This is the most common primary malignant salivary tumor overall.\nCan you grade it from one cell type?\nNo. Low-grade lesions tend to be cystic and mucin-rich. High-grade lesions tend to be solid and squamoid, sometimes mimicking SCC. Atypia, mitoses, necrosis and invasion also matter. Low grade is still cancer.\n## 5. Cystic Mystic · Adenoid cystic carcinoma\nDraw · Give a wizard a perforated disk. Trace a yellow nerve. Draw a clock beside lungs.\nThe holes are cribriform architecture. The nerve explains pain or numbness even when growth is slow. The clock beside the lungs means distant relapse can occur years later.\nWhat if the holes fill in?\nA larger solid component generally carries worse prognosis. Tubular, cribriform and solid patterns occur. Suspected perineural spread warrants contrast MRI along the nerve toward the skull base. Offer postoperative radiation after resection even with clear margins.\n## 6. Angry EX · Carcinoma ex pleomorphic adenoma\nDraw · Copy the first blob at the far right. Add red spikes and a scowl. Connect the original to its EX.\nEx means arising from. A patient had the same quiet lump for years. Now it enlarges over weeks and the smile is asymmetric. The change in tempo is the clue.\nWhy connect only these two characters?\nThe carcinoma arises within a preexisting pleomorphic adenoma. Transformation is possible, never inevitable. New pain, fixation, rapid growth or CN VII dysfunction warrants evaluation for malignancy.\n## Two routes of spread\nThe yellow line represents local perineural spread. Late pulmonary metastases occur through the bloodstream.",
+  "primaryRows": [
+    {
+      "cue": "Set the odds",
+      "meaning": "Most salivary tumors arise in the parotid, but only about 20% of parotid tumors are malignant. Move under the jaw to the submandibular gland and it’s about half. Move under the tongue and it’s about 80%."
+    },
+    {
+      "cue": "Play-Doh Morph · Pleomorphic adenoma",
+      "meaning": "Play-Doh can take many shapes. That’s pleomorphic. This benign mixed tumor combines epithelial and myoepithelial elements in variable stroma that can look like cartilage or myxoid tissue. The fingers are microscopic projections."
+    },
+    {
+      "cue": "War Twins · Warthin tumor",
+      "meaning": "WAR starts Warthin. Smoking is the exposure. Twins mean bilateral or multifocal disease is possible. Point to the bottom of your ear for the parotid tail."
+    },
+    {
+      "cue": "Muco-Cow · Mucoepidermoid carcinoma",
+      "meaning": "Moo gives you muco. Skin gives you epidermoid. The tumor mixes mucous, intermediate and epidermoid cells. This is the most common primary malignant salivary tumor overall."
+    },
+    {
+      "cue": "Cystic Mystic · Adenoid cystic carcinoma",
+      "meaning": "The holes are cribriform architecture. The nerve explains pain or numbness even when growth is slow. The clock beside the lungs means distant relapse can occur years later."
+    },
+    {
+      "cue": "Angry EX · Carcinoma ex pleomorphic adenoma",
+      "meaning": "Ex means arising from. A patient had the same quiet lump for years. Now it enlarges over weeks and the smile is asymmetric. The change in tempo is the clue."
+    }
+  ],
+  "primaryImage": "saliva-saloon.webp",
+  "primaryImageCaption": "Saliva Saloon • Two benign and three malignant diagnoses",
+  "photos": [
+    "saliva-saloon.webp"
+  ],
+  "qa": [
+    {
+      "key": "case1",
+      "question": "A 42-year-old has a mobile, painless preauricular mass enlarging over four years. Cytology shows myoepithelial cells and chondromyxoid matrix. Diagnosis?",
+      "answer": "Pleomorphic adenoma. The matrix makes this more specific than a painless lump alone."
+    },
+    {
+      "key": "case2",
+      "question": "A superficial parotid mass recurs as several nodules years after it was shelled out. What likely went wrong?",
+      "answer": "Residual pseudopods, satellite nodules or spillage after capsule disruption can produce multifocal recurrence."
+    },
+    {
+      "key": "case3",
+      "question": "A 71-year-old smoker has painless masses at both mandibular angles. FNA shows granular eosinophilic cells and abundant lymphocytes. Diagnosis?",
+      "answer": "Warthin tumor. Parotid tail location, oncocytes and lymphoid stroma fit the twins."
+    },
+    {
+      "key": "case4",
+      "question": "A teenager has a cystic parotid lesion containing mucous, intermediate and squamoid cells. What is it?",
+      "answer": "Mucoepidermoid carcinoma. A cystic appearance and young age do not establish benign disease."
+    },
+    {
+      "key": "case5",
+      "question": "A parotid aspirate looks like SCC, but the resection also contains mucocytes and intermediate cells. Which primary salivary cancer is the mimic?",
+      "answer": "High-grade mucoepidermoid carcinoma. Also consider metastatic cutaneous SCC in a real parotid SCC workup."
+    },
+    {
+      "key": "case6",
+      "question": "A slow-growing hard-palate mass causes burning pain and numbness. Biopsy shows nests with punched-out spaces. Diagnosis?",
+      "answer": "Adenoid cystic carcinoma of a minor salivary gland. Cribriform architecture plus neuropathic symptoms is the key combination."
+    },
+    {
+      "key": "case7",
+      "question": "The same patient develops progressive V2 numbness. Which study maps the extent of disease?",
+      "answer": "Contrast-enhanced MRI covering the nerve course through the skull base. Look for perineural spread."
+    },
+    {
+      "key": "case8",
+      "question": "A patient treated for a cribriform salivary cancer 12 years ago now has multiple lung nodules and no cervical adenopathy. What pattern fits?",
+      "answer": "Late hematogenous spread of adenoid cystic carcinoma. A quiet neck does not exclude distant disease."
+    },
+    {
+      "key": "case9",
+      "question": "A mobile parotid lump was stable for 15 years. Over two months it doubles in size and the patient cannot close one eye. What diagnosis jumps up the list?",
+      "answer": "Carcinoma ex pleomorphic adenoma. The sudden acceleration suggests transformation. New CN VII dysfunction raises concern for invasion."
+    },
+    {
+      "key": "case10",
+      "question": "An adult has a solid parotid mass and normal facial movement. What is a standard initial tissue test?",
+      "answer": "Ultrasound-guided FNA. If inadequate, repeat with image guidance or obtain a core biopsy. Avoid routine open biopsy of a major gland mass."
+    },
+    {
+      "key": "case11",
+      "question": "A parotid cancer extends into the deep lobe. Facial function is normal and a plane separates tumor from CN VII. Sacrifice the nerve?",
+      "answer": "Preserve it. A total parotidectomy can spare CN VII. Grossly invaded or encased branches in confirmed cancer may require resection."
+    },
+    {
+      "key": "case12",
+      "question": "A T3 high-grade parotid carcinoma has a clinically negative neck. Is observation the preferred default?",
+      "answer": "Offer elective neck treatment because occult risk is high. Options include elective neck dissection or irradiation. Clinically positive nodes generally warrant therapeutic neck dissection in operable disease."
+    },
+    {
+      "key": "case13",
+      "question": "A small adenoid cystic carcinoma has negative margins and no reported perineural invasion. What adjuvant treatment should be offered?",
+      "answer": "Postoperative radiotherapy. ASCO recommends offering it to all patients with resected adenoid cystic carcinoma."
+    },
+    {
+      "key": "case14",
+      "question": "A floor-of-mouth tumor causes numbness over the anterior tongue. Which nerve is threatened? What if the tongue deviates toward the lesion on protrusion?",
+      "answer": "General sensation implicates the lingual nerve, V3. Ipsilateral tongue weakness suggests hypoglossal nerve, XII."
+    },
+    {
+      "key": "cue1",
+      "question": "Draw the circles from largest to smallest. Which number belongs under each?",
+      "answer": "Parotid 20%, submandibular 50%, sublingual 80% malignant, approximately."
+    },
+    {
+      "key": "cue2",
+      "question": "Where does the benign side end?",
+      "answer": "After the War Twins. The cow is malignant even when the drop is low."
+    },
+    {
+      "key": "cue3",
+      "question": "What two different facts do the Play-Doh texture and fingers encode?",
+      "answer": "Variable mixed histology and microscopic pseudopods, respectively."
+    },
+    {
+      "key": "cue4",
+      "question": "Where should the dotted line pass?",
+      "answer": "Around the fingertips. Excise intact to reduce recurrence."
+    },
+    {
+      "key": "cue5",
+      "question": "Why are the veterans smoking in duplicate?",
+      "answer": "Smoking is associated with Warthin tumor, which can be bilateral or multifocal."
+    },
+    {
+      "key": "cue6",
+      "question": "What does the thermometer measure in this story?",
+      "answer": "Tracer uptake on an older technetium scan. It does not mean infection."
+    },
+    {
+      "key": "cue7",
+      "question": "Rebuild the cow from bottom to top. Which cell population is missing from the drawing?",
+      "answer": "Mucous cells low, epidermoid cells high. Remember intermediate cells too."
+    },
+    {
+      "key": "cue8",
+      "question": "What do the wizard’s holes and yellow line each mean?",
+      "answer": "Cribriform architecture and perineural invasion."
+    },
+    {
+      "key": "cue9",
+      "question": "Why put the clock by the lungs? Does the nerve carry tumor there?",
+      "answer": "Late lung metastases occur through blood. The nerve represents a separate route of local spread."
+    },
+    {
+      "key": "cue10",
+      "question": "Erase the long arrow. What diagnostic information did you lose?",
+      "answer": "The malignant EX arose in a preexisting benign mixed tumor. A recent change in a longstanding lump restores the arrow."
+    }
+  ],
+  "references": [
+    "https://doi.org/10.1016/j.esmoop.2022.100602",
+    "https://doi.org/10.1200/JCO.21.00449",
+    "https://www.cancer.gov/types/head-and-neck/hp/adult/salivary-gland-treatment-pdq",
+    "https://pubmed.ncbi.nlm.nih.gov/17252593/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10063718/"
+  ],
+  "related": [],
+  "parent": null,
+  "video": "",
+  "reviewed": "2026-12-22",
+  "note": "Approximate malignancy proportions vary by series."
+}
