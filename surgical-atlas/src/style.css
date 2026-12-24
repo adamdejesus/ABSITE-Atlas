@@ -24,3 +24,14 @@
 
 /* Complete numbered mnemonic index */
 .mnemonic-index-panel{padding:0;overflow:hidden;margin-top:12px}.mnemonic-index-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.9rem}.mnemonic-index-table th,.mnemonic-index-table td{padding:12px 15px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.mnemonic-index-table th{background:var(--soft);color:var(--ink);font-size:.78rem}.mnemonic-index-table th:first-child{width:72px}.mnemonic-index-table th:last-child{width:23%}.mnemonic-index-table tr:last-child td{border-bottom:0}.mnemonic-index-number{font-variant-numeric:tabular-nums;font-weight:750;color:var(--teal)}.mnemonic-index-title{font-weight:700}.mnemonic-index-cue{display:block;color:var(--muted);font-size:.83rem;margin-top:3px;line-height:1.45}.mnemonic-index-category{font-size:.8rem;color:var(--muted)}.mnemonic-index-table tbody tr:hover{background:var(--bg)}#mnemonic-index-empty[hidden]{display:none}@media(max-width:600px){.mnemonic-index-table th,.mnemonic-index-table td{padding:10px 8px}.mnemonic-index-table th:first-child{width:46px}.mnemonic-index-table th:last-child{width:25%}.mnemonic-index-table{font-size:.83rem}.mnemonic-index-category,.mnemonic-index-cue{font-size:.73rem}}
+
+/* GI High Five video and practice */
+.tabs:has([data-tab="high-five"]),#hfPractice,#hfPractice + #quizMount{scroll-margin-top:82px}
+.hf-study h2{margin:4px 0 8px}
+.hf-study p{margin:8px 0 14px}
+.hf-study p:last-child{margin-bottom:0}
+.hf-study video{display:block;width:100%;max-height:65vh;aspect-ratio:16/9;background:#102b39;margin:18px 0 12px;border-radius:10px}
+.hf-study details{margin-top:14px;font-size:.94rem}
+.hf-study .controls>*{white-space:normal;max-width:100%}
+.hf-result{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:14px}
+@media(max-width:480px){.hf-study .controls>*{flex:1 1 42%;font-size:.82rem;justify-content:center;text-align:center;padding:8px 5px}.hf-study video{margin:14px -12px;width:calc(100% + 24px);max-width:none}}
