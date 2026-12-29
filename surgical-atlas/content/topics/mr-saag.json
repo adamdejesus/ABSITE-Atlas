@@ -1,0 +1,169 @@
+{
+  "id": "mr-saag",
+  "title": "Mr. SAAG — Ascites and portal hypertension",
+  "cat": "GI / HPB",
+  "cue": "One point one, the pressure’s on! Clot, scar, clot, heart. High-high heart, high-low liver. Below the belt… Crabs cough, pancreases piss.",
+  "body": "## 1. One point one, the pressure’s on!\nSAAG = serum albumin − ascitic albumin. Use paired samples from the same day. Both are albumin. Save ascitic total protein for the arms.\nWrite 1.1 on the buckle. At or above 1.1 g/dL, portal hypertension likely contributes. A larger albumin gap reflects the effect of elevated hydrostatic pressure on fluid formation. Below 1.1, look for a different mechanism.\n## 2. Clot, scar, clot, heart.\nDraw a vertical inferior vena cava (IVC) ending at the right heart. Put the liver on his right, your left. Trace the route from the bottom of the liver upward.\nClot in. The portal vein (PV) carries blood into the liver. A clot here can cause varices. Isolated portal vein thrombosis rarely produces much ascites.\nScar within. Cirrhosis raises resistance through the sinusoids. Schistosomiasis can obstruct flow earlier, in the portal tracts.\nClot out. The hepatic veins (HV) empty into the IVC. An HV clot is classic Budd–Chiari syndrome. Obstruction of the IVC at or above the hepatic vein outlets can also impede drainage. The two dots mark alternative sites.\nHeart. Right heart failure or constrictive pericarditis can transmit pressure backward through the IVC to the liver.\n## 3. High-high heart, high-low liver.\nFirst word = SAAG. Second word = ascitic total protein. Compare the arms once SAAG is high.\nStrong arm by the heart. The 2.5 lb curl cues ≥2.5 g/dL. In cardiac congestion the sinusoids remain relatively permeable. Protein-rich lymph can spill into the abdomen.\nSkinny arm by the scar. Below 2.5 g/dL favors cirrhosis. Fibrosis makes sinusoidal walls less permeable, so less protein reaches the fluid.\n## 4. Crabs cough, pancreases piss.\nCrabs. Cancer’s zodiac symbol recalls peritoneal carcinomatosis. Tumor deposits increase permeability and interfere with lymphatic drainage.\nCough. The coughing crab in the chant recalls tuberculous peritonitis. In both conditions, protein-rich fluid can narrow the albumin gap. Pulmonary symptoms are optional.\nPancreases. A disrupted pancreatic duct leaks enzyme-rich fluid into the abdomen. Check ascitic amylase.\nPiss. Think of protein lost through the kidneys in nephrotic syndrome. Severe hypoalbuminemia lowers plasma oncotic pressure. Check urine protein.\n## 5. Move one clue.\nImagine moving the crab from the belly lining into the liver. Massive metastatic infiltration can raise portal pressure and produce a high SAAG. The location of the tumor changes the mechanism.\nStart the 60-second redraw. Say the subtraction, draw both clot sites, explain the curl, then name the four low-SAAG causes. Finish with the exception to high-high heart.",
+  "primaryRows": [
+    {
+      "cue": "1.1 belt",
+      "meaning": "Serum albumin minus ascitic albumin. At or above 1.1 g/dL, think portal hypertension."
+    },
+    {
+      "cue": "Clot • scar • clot • heart",
+      "meaning": "Portal vein thrombosis → cirrhosis → hepatic vein thrombosis (Budd–Chiari) → right heart congestion. Each marks a different possible obstruction."
+    },
+    {
+      "cue": "Thin arm by the liver",
+      "meaning": "High SAAG with ascitic total protein <2.5 g/dL favors cirrhosis."
+    },
+    {
+      "cue": "2.5 lb curl by the heart",
+      "meaning": "High SAAG with ascitic total protein ≥2.5 g/dL suggests cardiac congestion. Early Budd–Chiari can look similar."
+    },
+    {
+      "cue": "CC PP below the belt",
+      "meaning": "Crabs cough, pancreases piss. Peritoneal carcinomatosis, tuberculous peritonitis, pancreatic duct leak and nephrotic syndrome."
+    }
+  ],
+  "clinicalBackground": "## What makes the belly fill?\nAscites is free fluid in the peritoneal cavity. Fluid normally moves out of small vessels and returns through lymphatics. Ascites develops when more fluid enters the cavity than the lymphatics can clear. The first question after a tap is whether high pressure in the portal circulation helped drive that fluid out.\nThe serum–ascites albumin gradient (SAAG) compares the concentration of albumin in the blood with its concentration in the ascites. When elevated sinusoidal pressure drives fluid out of the hepatic circulation, more albumin generally stays behind in the blood, widening the gap. If the peritoneum is inflamed or infiltrated by tumor, albumin can enter the fluid more readily, narrowing the gap. A very low serum albumin can also leave little room for a gradient. [3]\n## Use the belt first, then the arms.\nSubtract ascitic albumin from serum albumin measured the same day. A gradient ≥1.1 g/dL supports a portal pressure component. A gradient <1.1 g/dL points toward another mechanism. SAAG cannot quantify portal pressure or tell you how severe the disease is.\n## Two taps, one gradient\nBoth patients have serum albumin of 3.2 and ascitic albumin of 1.4. Both have a SAAG of 1.8 g/dL. What changes when you compare ascitic total protein?\n## Patient A · 1.7 g/dL total protein\nThe thin arm fits cirrhosis. Scar tissue raises resistance to portal flow and makes the sinusoidal lining less permeable to large proteins. Splanchnic vasodilation also reduces effective arterial filling. The kidneys respond by retaining sodium and water, sustaining the ascites.\n## Patient B · 3.6 g/dL total protein\nThe curling arm suggests cardiac congestion. Elevated right atrial pressure travels backward through the IVC and hepatic veins. Relatively permeable sinusoids allow protein-rich lymph to form. Once lymphatic drainage is overwhelmed, that lymph reaches the peritoneal cavity. Look for elevated jugular venous pressure, edema or tricuspid regurgitation. [1]\nAlbumin is just one of the proteins in ascitic fluid. That is why the second patient's total protein can be high while the albumin gradient is also high. At exactly 2.5 g/dL, use the high-protein branch. The patterns overlap.\n## High SAAG · Where is flow obstructed?\nBefore the liver. Portal vein thrombosis raises pressure upstream. Isolated prehepatic obstruction can produce dramatic varices with little ascites because the hepatic sinusoids are relatively spared. Substantial ascites should prompt a search for coexisting liver disease or another cause. [5]\nWithin the liver. Cirrhosis is the classic sinusoidal cause. Severe alcohol-associated hepatitis or extensive metastatic infiltration can also increase resistance. Schistosomiasis produces predominantly presinusoidal obstruction, so varices may be more prominent than ascites. [4]\nAt the exit. Rapid ascites with painful hepatomegaly in a patient prone to thrombosis suggests hepatic venous outflow obstruction (Budd–Chiari syndrome). A hepatic vein clot is the classic example. Early congestion can mimic the cardiac high-protein pattern. Later fibrosis may lower fluid protein while the gradient stays high. [3]\nBeyond the liver. Obstruction of the IVC at or above the hepatic vein outlets, right-sided heart failure and constrictive pericarditis all impede hepatic drainage. The heart and the exit clot can produce similar fluid results. Neck veins, cardiac imaging and hepatic Doppler findings help localize the problem. [4]\n## Low SAAG · What does CC PP tell you to check?\nCancer → peritoneal carcinomatosis. Peritoneal implants promote leakage and impair lymphatic clearance. Omental nodules and weight loss support this possibility. Send fluid for cytology when suspected. Yield varies by tumor, so a negative result cannot exclude malignancy. Contrast this with extensive liver metastases, which can cause a high gradient through portal hypertension.\nCough → tuberculous peritonitis. Think of subacute fever, weight loss, TB exposure and lymphocyte-predominant fluid. A cough can be absent. Ascitic adenosine deaminase can support the suspicion. Mycobacterial studies or peritoneal biopsy may be needed for confirmation.\nPancreas → duct disruption. After pancreatitis, an injured duct or leaking pseudocyst can fill the abdomen with enzyme-rich fluid. A strikingly elevated ascitic amylase supports a pancreatic source. [2]\nPiss → nephrotic syndrome. Heavy urinary protein loss lowers serum albumin and plasma oncotic pressure. Look for generalized edema and quantify urine protein. This is the low-SAAG example in which ascitic total protein may also be low. Severe protein-losing enteropathy can produce a similar pattern. [3]\n## When the shortcut breaks down\nTwo causes can coexist. A patient with cirrhosis can also develop peritoneal cancer or cardiac congestion. If a low gradient conflicts with convincing portal hypertension, verify the paired measurements and consider repeating the tap while evaluating other causes. [3]\nCheck infection separately. New ascites warrants diagnostic paracentesis. Obtain fluid albumin, total protein and a cell count with differential, paired with serum albumin. If infection is suspected, inoculate blood culture bottles at the bedside. In cirrhosis, an ascitic neutrophil count ≥250 cells/mm³ warrants prompt empiric treatment for suspected bacterial peritonitis while considering a secondary intra-abdominal source. A reassuring-looking gradient cannot exclude infection. [2]",
+  "primaryImage": "mr-saag.jpg",
+  "primaryImageCaption": "Mr. SAAG • The belt separates high and low gradients. The arms compare ascitic total protein.",
+  "photos": [
+    "mr-saag.jpg"
+  ],
+  "qa": [
+    {
+      "key": "recall1",
+      "question": "Say the belt rhyme. What happens at equality?",
+      "answer": "One point one, the pressure’s on. SAAG ≥1.1 suggests portal hypertension."
+    },
+    {
+      "key": "recall2",
+      "question": "What two measurements go into the buckle calculation, in order?",
+      "answer": "Serum albumin minus ascitic albumin. Total protein belongs to the arms."
+    },
+    {
+      "key": "recall3",
+      "question": "Starting at the inflow dot, recite the four beats.",
+      "answer": "Clot, scar, clot, heart. Portal vein thrombosis, cirrhosis, hepatic vein thrombosis, right heart congestion."
+    },
+    {
+      "key": "recall4",
+      "question": "The dot immediately after the liver disappeared. What do you redraw?",
+      "answer": "A clot in the hepatic vein before it joins the IVC. Think Budd–Chiari."
+    },
+    {
+      "key": "recall5",
+      "question": "What is the spine and where does it end?",
+      "answer": "The IVC carries hepatic venous return to the right atrium."
+    },
+    {
+      "key": "recall6",
+      "question": "Which arm is thin and what fluid result does it predict?",
+      "answer": "His right arm, beside the scarred liver. With high SAAG, ascitic protein below 2.5 favors cirrhosis."
+    },
+    {
+      "key": "recall7",
+      "question": "Draw the gym prop. What are the real lab units?",
+      "answer": "A 2.5 lb dumbbell beside the heart cues ascitic total protein ≥2.5 g/dL in high-SAAG cardiac ascites."
+    },
+    {
+      "key": "recall8",
+      "question": "Recite the four words hidden in CC PP.",
+      "answer": "Crabs cough, pancreases piss. Nouns and verbs each carry a diagnosis."
+    },
+    {
+      "key": "recall9",
+      "question": "What two conditions live in the crab and its puff?",
+      "answer": "Cancer’s crab recalls peritoneal carcinomatosis. Its cough cues peritoneal tuberculosis."
+    },
+    {
+      "key": "recall10",
+      "question": "Which two specimens separate the pancreas from the last P?",
+      "answer": "Ascitic fluid for amylase with pancreatic duct leakage. Urine for protein with nephrotic syndrome."
+    },
+    {
+      "key": "case1",
+      "question": "A patient with new ascites has serum albumin 3.4, ascitic albumin 2.3 and ascitic total protein 3.1. Which interpretation is most accurate? A. Low SAAG, low protein  B. High SAAG, high protein  C. Low SAAG, high protein  D. High SAAG, low protein",
+      "answer": "B. High SAAG, high protein. 3.4 − 2.3 = 1.1. Equality counts as high. Protein is 3.1, above 2.5. Subtracting total protein would incorrectly produce 0.3."
+    },
+    {
+      "key": "case2",
+      "question": "A 62-year-old with jaundice, splenomegaly and a nodular liver has serum albumin 2.8, fluid albumin 0.8 and fluid protein 1.2. Which mechanism best explains the low fluid protein? A. Pancreatic duct disruption  B. Increased peritoneal permeability  C. Fibrotic capillarization of hepatic sinusoids  D. Obstruction of peritoneal lymphatics by tumor",
+      "answer": "C. Fibrotic capillarization of hepatic sinusoids. SAAG is 2.0. Scarred sinusoids impede passage of protein. Tumor deposits and pancreatic leaks typically yield protein-rich fluid with a lower gradient."
+    },
+    {
+      "key": "case3",
+      "question": "A patient with severe tricuspid regurgitation has a pulsatile liver and elevated jugular venous pressure. Serum albumin is 3.6. Which pair best fits uncomplicated cardiac ascites? A. Fluid albumin 1.5, protein 3.4  B. Fluid albumin 1.5, protein 1.9  C. Fluid albumin 2.9, protein 3.8  D. Fluid albumin 2.7, protein 3.1",
+      "answer": "A. Fluid albumin 1.5, protein 3.4. Only the first pair gives both high SAAG (2.1) and high protein. Congested but relatively permeable sinusoids produce protein-rich lymph."
+    },
+    {
+      "key": "case4",
+      "question": "A 34-year-old with polycythemia vera develops abrupt right upper quadrant pain, ascites and tender hepatomegaly. SAAG is 1.7 and fluid protein 3.6. Echocardiography is normal. Which finding is most likely? A. Isolated splenic vein thrombosis  B. Omental caking  C. Pancreatic duct disruption  D. Thrombosed hepatic veins",
+      "answer": "D. Thrombosed hepatic veins. A prothrombotic disorder plus painful hepatic congestion suggests acute Budd–Chiari. High protein also occurs in early hepatic outflow obstruction."
+    },
+    {
+      "key": "case5",
+      "question": "After years of hepatic venous outflow obstruction, a patient develops biopsy-proven cirrhosis and persistent portal hypertension. Fluid protein was initially 3.5. What change is most plausible? A. SAAG falls below 1.1 while protein rises  B. SAAG stays high while protein falls below 2.5  C. SAAG and protein must both rise  D. Both measurements must fall below 1.1",
+      "answer": "B. SAAG stays high while protein falls below 2.5. The outflow problem still raises portal pressure. Superimposed fibrosis can lower protein passage, so the fluid may now resemble other cirrhotic ascites."
+    },
+    {
+      "key": "case6",
+      "question": "A patient without cirrhosis has cavernous transformation of the portal vein, splenomegaly and bleeding esophageal varices. There is almost no ascites. Why? A. Varices rule out portal hypertension  B. The hepatic veins are occluded  C. The block is upstream of the hepatic sinusoids  D. The peritoneum is infiltrated by cancer",
+      "answer": "C. The block is upstream of the hepatic sinusoids. Isolated portal vein obstruction can markedly elevate upstream pressure without the sinusoidal congestion that drives substantial ascites."
+    },
+    {
+      "key": "case7",
+      "question": "A patient with ovarian cancer develops ascites, omental nodules and a smooth liver. SAAG is 0.6. Which additional fluid study most directly assesses the suspected cause? A. Cytology  B. Amylase  C. Triglycerides  D. Adenosine deaminase",
+      "answer": "A. Cytology. Peritoneal spread is likely. Cytology looks for malignant cells. Sensitivity varies, so a negative result does not exclude malignancy."
+    },
+    {
+      "key": "case8",
+      "question": "A patient with colorectal cancer has diffuse replacement of the liver by metastases, new varices and no peritoneal implants on CT. SAAG is 1.8. Which mechanism best fits? A. Peritoneal carcinomatosis alone  B. Urinary protein loss  C. Pancreatic fluid leakage  D. Increased intrahepatic resistance from tumor infiltration",
+      "answer": "D. Increased intrahepatic resistance from tumor infiltration. Extensive hepatic involvement can cause portal hypertension. It is the location and effect of the tumor that explain the high gradient."
+    },
+    {
+      "key": "case9",
+      "question": "A patient with prior TB exposure has night sweats, weight loss and lymphocyte-predominant ascites. SAAG is 0.5 and protein 4.1. Which fluid marker would support the leading diagnosis? A. Triglycerides  B. Adenosine deaminase  C. Amylase  D. Bilirubin",
+      "answer": "B. Adenosine deaminase. Peritoneal tuberculosis can produce lymphocyte-rich low-SAAG ascites. Elevated ADA supports the diagnosis. Microbiologic or tissue confirmation may be needed."
+    },
+    {
+      "key": "case10",
+      "question": "A patient with chronic pancreatitis and a shrinking pseudocyst develops rapidly increasing ascites. SAAG is 0.4 and fluid protein 4.0. Which additional result most strongly supports a duct leak? A. Urine protein 6 g/day  B. Fluid ADA elevation  C. Ascitic amylase 9,000 U/L  D. Positive ascitic cytology",
+      "answer": "C. Ascitic amylase 9,000 U/L. Markedly elevated ascitic amylase in this setting suggests leakage of pancreatic juice. Urinary protein loss points to a different low-SAAG mechanism."
+    },
+    {
+      "key": "case11",
+      "question": "A patient has generalized edema, foamy urine and 8 g/day of proteinuria. Serum albumin is 1.4, fluid albumin 0.8 and fluid protein 1.1. What drives the ascites? A. Reduced plasma oncotic pressure  B. Hepatic outflow obstruction  C. Increased right atrial pressure  D. Peritoneal tumor implants",
+      "answer": "A. Reduced plasma oncotic pressure. SAAG is 0.6. Severe renal protein loss lowers plasma oncotic pressure. Low fluid protein alone is insufficient to diagnose cirrhosis."
+    },
+    {
+      "key": "case12",
+      "question": "A patient with prior mediastinal radiation has edema, ascites, elevated jugular venous pressure and a calcified pericardium. SAAG is 1.6 and fluid protein exactly 2.5. Which diagnosis fits best? A. Cirrhosis alone  B. Tuberculous peritonitis  C. Isolated portal vein thrombosis  D. Constrictive pericarditis",
+      "answer": "D. Constrictive pericarditis. At 2.5 the protein counts as high. Restricted cardiac filling transmits pressure back through the IVC, explaining the hepatic congestion."
+    },
+    {
+      "key": "case13",
+      "question": "A stable patient presents with first-onset ascites of unclear cause. Which initial evaluation both classifies the fluid and screens for neutrocytic ascites? A. Serum albumin and CT alone  B. Diagnostic paracentesis with cell count and differential, albumin and total protein plus same-day serum albumin  C. Ascitic total protein and cytology alone  D. Ascitic albumin and serum total protein alone",
+      "answer": "B. Diagnostic paracentesis with cell count and differential, albumin and total protein plus same-day serum albumin. The paired albumins provide SAAG, fluid protein refines the differential, and the neutrophil count screens for infection. Obtain appropriate cultures when infection is suspected."
+    },
+    {
+      "key": "case14",
+      "question": "A febrile patient with cirrhosis and diffuse abdominal discomfort has SAAG 1.9, fluid protein 1.0 and 800 ascitic leukocytes/mm³ with 50% neutrophils. No surgical source is apparent. Cultures are pending. What is the next step? A. Wait for the culture before treating  B. Repeat SAAG tomorrow  C. Start empiric antibiotics promptly for suspected spontaneous bacterial peritonitis  D. Treat only with diuresis",
+      "answer": "C. Start empiric antibiotics promptly for suspected spontaneous bacterial peritonitis. 800 × 0.50 = 400 neutrophils/mm³, above the 250 threshold. A typical cirrhotic fluid profile does not exclude infection. Treat promptly and assess for a secondary source if clinically indicated."
+    }
+  ],
+  "references": [
+    "https://www.aasld.org/liver-fellow-network/core-series/why-series/why-timing-matters-paracentesis-admission-cirrhosis",
+    "https://gut.bmj.com/content/70/1/9",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6490258/",
+    "https://www.msdmanuals.com/professional/multimedia/table/most-common-causes-of-portal-hypertension",
+    "https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/vascular-disorders-of-the-liver/portal-vein-thrombosis"
+  ],
+  "related": [],
+  "parent": null,
+  "video": "",
+  "reviewed": "2026-12-29",
+  "note": "SAAG suggests a mechanism. Check the ascitic neutrophil count separately for infection."
+}
