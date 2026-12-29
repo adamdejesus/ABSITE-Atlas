@@ -1,0 +1,594 @@
+[
+ [
+  [
+   "A cyclist with left lower rib fractures develops left shoulder pain and LUQ guarding. Shoulder films are normal. What links the findings?",
+   [
+    "Blood irritating the left diaphragm",
+    "Occult shoulder dislocation"
+   ],
+   0,
+   "<p><b>Blood irritating the left diaphragm.</b> Referred pain follows diaphragmatic irritation. A shoulder lesion would not explain the abdomen.<br><b>Change the answer</b> · Focal deformity with abnormal shoulder imaging favors direct injury.<br>Evidence <a href=\"#trauma/spleen/caveats/ref5\">[5]</a></p>"
+  ],
+  [
+   "Five days after observed splenic trauma a patient briefly faints, is now normotensive and has a new Hb drop. What should be excluded urgently?",
+   [
+    "Delayed splenic vascular bleeding",
+    "Uncomplicated rib pain"
+   ],
+   0,
+   "<p><b>Delayed splenic vascular bleeding.</b> Syncope plus anemia suggests renewed blood loss, even after initial stability.<br><b>Change the answer</b> · Persistent shock changes investigation to immediate hemorrhage control.<br>Evidence <a href=\"#trauma/spleen/caveats/ref6\">[6]</a></p>"
+  ],
+  [
+   "CT shows only a capsular tear and 8% surface hematoma at the same site. Grade?",
+   [
+    "I",
+    "II"
+   ],
+   0,
+   "<p><b>I.</b> One wound meets only superficial criteria. Two descriptors do not advance grade.<br><b>Change the answer</b> · 10% surface reaches II.<br>Evidence <a href=\"#trauma/spleen/caveats/ref2\">[2]</a></p>"
+  ],
+  [
+   "One cut is 3.0 cm deep under a 50% surface clot. No vascular finding. Grade?",
+   [
+    "II",
+    "III"
+   ],
+   0,
+   "<p><b>II.</b> Both endpoints belong to II. Neither exceeds its upper boundary.<br><b>Change the answer</b> · 3.1 cm reaches III.<br>Evidence <a href=\"#trauma/spleen/caveats/ref2\">[2]</a></p>"
+  ],
+  [
+   "A solitary intraparenchymal hematoma measures exactly 5 cm. Grade?",
+   [
+    "II",
+    "III"
+   ],
+   1,
+   "<p><b>III.</b> Internal diameter uses ≥5. Surface percentages do not apply.<br><b>Change the answer</b> · 4.9 cm is II.<br>Evidence <a href=\"#trauma/spleen/caveats/ref2\">[2]</a></p>"
+  ],
+  [
+   "A ruptured subcapsular hematoma covers just 15%. No active contrast leak. Grade?",
+   [
+    "III",
+    "V"
+   ],
+   0,
+   "<p><b>III.</b> Rupture raises the grade but does not show active arterial escape.<br><b>Change the answer</b> · Active peritoneal contrast from the spleen makes V.<br>Evidence <a href=\"#trauma/spleen/caveats/ref2\">[2]</a></p>"
+  ],
+  [
+   "Two separate 1.2 cm splenic cuts, no other lesion. Final grade?",
+   [
+    "II",
+    "III"
+   ],
+   1,
+   "<p><b>III.</b> Each is II. Multiplicity advances once.<br><b>Change the answer</b> · One isolated cut is II. Two grade III cuts remain III.<br>Evidence <a href=\"#trauma/spleen/caveats/ref2\">[2]</a></p>"
+  ],
+  [
+   "A 6 mm cut has a round arterial focus that follows blood pool and fades on delayed images. Grade?",
+   [
+    "I",
+    "IV"
+   ],
+   1,
+   "<p><b>IV.</b> A pseudoaneurysm overrides depth. The focus does not expand like active blood.<br><b>Change the answer</b> · No vascular lesion leaves I.<br>Evidence <a href=\"#trauma/spleen/caveats/ref2\">[2]</a></p>"
+  ],
+  [
+   "A small laceration has early splenic venous opacification from a demonstrated arterial communication. Grade?",
+   [
+    "III",
+    "IV"
+   ],
+   1,
+   "<p><b>IV.</b> AV fistula is a named vascular injury even without spill. Depth alone misses it.<br><b>Change the answer</b> · Active bleeding reaching peritoneum makes V.<br>Evidence <a href=\"#trauma/spleen/caveats/ref2\">[2]</a></p>"
+  ],
+  [
+   "A hilar branch tear leaves 30% nonenhancing. No active leak. Grade?",
+   [
+    "IV",
+    "V"
+   ],
+   0,
+   "<p><b>IV.</b> More than a quarter loses flow. The entire spleen has not lost supply.<br><b>Change the answer</b> · Complete hilar devascularization at operation is V.<br>Evidence <a href=\"#trauma/spleen/caveats/ref2\">[2]</a></p>"
+  ],
+  [
+   "Contrast pools progressively beneath an intact capsule. There is old free blood in the pelvis. Grade?",
+   [
+    "IV",
+    "V"
+   ],
+   0,
+   "<p><b>IV.</b> Active contrast stays contained. Free blood cannot establish active escape.<br><b>Change the answer</b> · Growing contrast outside the capsule into the peritoneum is V.<br>Evidence <a href=\"#trauma/spleen/caveats/ref2\">[2]</a></p>"
+  ],
+  [
+   "CT shows separated fragments and destruction of normal splenic architecture. No blush. Grade?",
+   [
+    "V",
+    "IV"
+   ],
+   0,
+   "<p><b>V.</b> A shattered organ independently qualifies. A visible leak is unnecessary.<br><b>Change the answer</b> · An intact organ with isolated PSA is IV.<br>Evidence <a href=\"#trauma/spleen/caveats/ref2\">[2]</a></p>"
+  ],
+  [
+   "A stable motorcyclist has LUQ tenderness, normal initial Hb and negative FAST. Best study for suspected splenic trauma?",
+   [
+    "Contrast CT abdomen and pelvis",
+    "Discharge after FAST"
+   ],
+   0,
+   "<p><b>Contrast CT abdomen and pelvis.</b> FAST may miss limited bleeding and does not reliably stage the organ. Early Hb can lag.<br><b>Change the answer</b> · Shock and positive abdominal FAST favor OR.<br>Evidence <a href=\"#trauma/spleen/caveats/ref4\">[4]</a></p>"
+  ],
+  [
+   "A patient in shock has a negative FAST, unstable pelvic ring and no peritonitis. What now?",
+   [
+    "Treat suspected pelvic hemorrhage and reassess other sources immediately",
+    "Attribute shock to the spleen and perform isolated splenectomy"
+   ],
+   0,
+   "<p><b>Treat suspected pelvic hemorrhage and reassess other sources immediately.</b> The pelvic injury is actionable. FAST cannot localize retroperitoneal blood or exclude every abdominal source.<br><b>Change the answer</b> · New major intraperitoneal fluid in persistent shock adds urgent abdominal control.<br>Evidence <a href=\"#trauma/spleen/caveats/ref5\">[5]</a></p>"
+  ],
+  [
+   "A tiny bright focus on single-phase CT could be PSA or bleeding. The patient remains stable. Best discriminator?",
+   [
+    "Measure total free fluid",
+    "Compare arterial and later contrast phases"
+   ],
+   1,
+   "<p><b>Compare arterial and later contrast phases.</b> Change in shape and pooling distinguish leak from contained vascular enhancement. Blood volume cannot identify the lesion.<br><b>Change the answer</b> · Instability precludes waiting for more phases.<br>Evidence <a href=\"#trauma/spleen/caveats/ref2\">[2]</a></p>"
+  ],
+  [
+   "A hypotensive driver has free intraperitoneal fluid. BP improves with blood then promptly falls again. Next step?",
+   [
+    "CT during the next transient response",
+    "Resuscitate during immediate laparotomy"
+   ],
+   1,
+   "<p><b>Resuscitate during immediate laparotomy.</b> The response is not sustained. A trip to CT delays control.<br><b>Change the answer</b> · Durable normalization without peritonitis permits CT.<br>Evidence <a href=\"#trauma/spleen/caveats/ref4\">[4]</a></p>"
+  ],
+  [
+   "Stable adult with isolated 2 cm cut, no blush and reliable monitoring. Best initial strategy?",
+   [
+    "Prophylactic embolization",
+    "Observation with serial assessment"
+   ],
+   1,
+   "<p><b>Observation with serial assessment.</b> No vascular target or high-risk feature justifies routine intervention.<br><b>Change the answer</b> · An arterial blush warrants urgent IR assessment.<br>Evidence <a href=\"#trauma/spleen/caveats/ref4\">[4]</a>, <a href=\"#trauma/spleen/caveats/ref6\">[6]</a></p>"
+  ],
+  [
+   "A stable 68-year-old taking anticoagulation has a 4 cm cut without blush and needed RBCs in the ED. Best approach?",
+   [
+    "Automatic splenectomy based on age",
+    "Monitored NOM with early IR discussion and assessment of anticoagulant reversal"
+   ],
+   1,
+   "<p><b>Monitored NOM with early IR discussion and assessment of anticoagulant reversal.</b> Multiple failure risks lower the threshold for SAE. Age alone does not mandate surgery.<br><b>Change the answer</b> · Recurrent hemorrhagic shock calls for operative control.<br>Evidence <a href=\"#trauma/spleen/caveats/ref4\">[4]</a>, <a href=\"#trauma/spleen/caveats/ref6\">[6]</a></p>"
+  ],
+  [
+   "A stable grade IV adult presents to a facility without surgical rescue. Transfer is safe now. Best disposition?",
+   [
+    "Observe locally until Hb drops",
+    "Arrange monitored transfer to a trauma center now"
+   ],
+   1,
+   "<p><b>Arrange monitored transfer to a trauma center now.</b> NOM depends on rescue capability. Waiting may eliminate safe transfer.<br><b>Change the answer</b> · If unsafe to transfer, activate immediate available lifesaving control and retrieval resources.<br>Evidence <a href=\"#trauma/spleen/caveats/ref4\">[4]</a>, <a href=\"#trauma/spleen/caveats/ref5\">[5]</a></p>"
+  ],
+  [
+   "An asymptomatic grade III adult has stable Hb on day 2. Which study fits WSES surveillance?",
+   [
+    "Wait for symptoms in every patient",
+    "Contrast US or CT at 48–72 h"
+   ],
+   1,
+   "<p><b>Contrast US or CT at 48–72 h.</b> Delayed vascular lesions may be silent. Symptom-driven imaging reflects an alternative EAST approach.<br><b>Change the answer</b> · Uncomplicated I–II usually needs no routine scan.<br>Evidence <a href=\"#trauma/spleen/caveats/ref6\">[6]</a></p>"
+  ],
+  [
+   "Stable grade II adult without bleeding or competing contraindications at 20 h. WSES VTE plan?",
+   [
+    "LMWH within 24 h",
+    "Wait until radiographic healing"
+   ],
+   0,
+   "<p><b>LMWH within 24 h.</b> Low-grade stable injury permits early prophylaxis. Waiting weeks exposes the patient to thrombosis.<br><b>Change the answer</b> · Active bleeding defers LMWH.<br>Evidence <a href=\"#trauma/spleen/caveats/ref6\">[6]</a></p>"
+  ],
+  [
+   "A grade IV adult at 48 h has three stable Hb checks 8 h apart, normal perfusion and no other restriction. Activity?",
+   [
+    "Bed rest until follow-up CT shows healing",
+    "Begin supervised mobilization"
+   ],
+   1,
+   "<p><b>Begin supervised mobilization.</b> Clinical and Hb stability support mobilization. Major exertion has a longer restriction.<br><b>Change the answer</b> · Orthostasis or a new Hb drop requires reassessment first.<br>Evidence <a href=\"#trauma/spleen/caveats/ref6\">[6]</a></p>"
+  ],
+  [
+   "A warehouse worker after grade IV NOM asks about heavy lifting at 2 weeks. WSES approach?",
+   [
+    "Resume full lifting once walking comfortably",
+    "Restrict major exertion roughly 2–4 months and confirm healing before return"
+   ],
+   1,
+   "<p><b>Restrict major exertion roughly 2–4 months and confirm healing before return.</b> Walking and major loading have different risk. Timelines are consensus estimates.<br><b>Change the answer</b> · A low-grade injury generally has a shorter 3–5 week restriction.<br>Evidence <a href=\"#trauma/spleen/caveats/ref6\">[6]</a></p>"
+  ],
+  [
+   "Stable adult has arterial contrast spreading into the peritoneum. No other operative injury. IR is immediately available. WSES next step?",
+   [
+    "Urgent angiography with intent to embolize and OR backup",
+    "Mandatory splenectomy for grade V"
+   ],
+   0,
+   "<p><b>Urgent angiography with intent to embolize and OR backup.</b> Active arterial bleeding needs control. Sustained stability permits SAE in a capable center.<br><b>Change the answer</b> · Shock moves control to OR.<br>Evidence <a href=\"#trauma/spleen/caveats/ref6\">[6]</a></p>"
+  ],
+  [
+   "Stable adult with grade IV devascularization but no blush needs lengthy prone spinal fixation. What before positioning?",
+   [
+    "Discuss angiography and possible SAE",
+    "Ignore the spleen because no blush is present"
+   ],
+   0,
+   "<p><b>Discuss angiography and possible SAE.</b> High grade and restricted access during surgery increase concern. Angiography is conditional.<br><b>Change the answer</b> · Low grade without risk factors supports observation.<br>Evidence <a href=\"#trauma/spleen/caveats/ref6\">[6]</a></p>"
+  ],
+  [
+   "Angiography shows diffuse multifocal splenic arterial injury. Which approach lowers global pressure while maintaining collateral inflow?",
+   [
+    "Occlude only one distal twig",
+    "Proximal splenic artery embolization"
+   ],
+   1,
+   "<p><b>Proximal splenic artery embolization.</b> A proximal approach addresses multiple territories. A single twig leaves other sites untreated.<br><b>Change the answer</b> · One discrete accessible branch can favor selective distal treatment.<br>Evidence <a href=\"#trauma/spleen/caveats/ref9\">[9]</a></p>"
+  ],
+  [
+   "CT showed a convincing arterial blush. Angiography is negative. The adult remains stable. Best interpretation?",
+   [
+    "Possible intermittent bleeding, reassess with IR and continue close surveillance",
+    "Bleeding risk is zero and discharge is safe"
+   ],
+   0,
+   "<p><b>Possible intermittent bleeding, reassess with IR and continue close surveillance.</b> Bleeding may pause. Consider empiric SAE in selected high-risk cases. One negative study cannot clear the patient.<br><b>Change the answer</b> · Recurrent instability requires operative control.<br>Evidence <a href=\"#trauma/spleen/caveats/ref5\">[5]</a>, <a href=\"#trauma/spleen/caveats/ref6\">[6]</a></p>"
+  ],
+  [
+   "A stable patient with a small splenic tear develops diffuse rigidity and free air from a bowel perforation. Next step?",
+   [
+    "Continue isolated spleen observation",
+    "Explore and control contamination"
+   ],
+   1,
+   "<p><b>Explore and control contamination.</b> Peritonitis independently mandates exploration. A minor splenic lesion may still be preserved.<br><b>Change the answer</b> · Absence of bowel injury and peritonitis permits NOM.<br>Evidence <a href=\"#trauma/spleen/caveats/ref4\">[4]</a></p>"
+  ],
+  [
+   "After SAE the patient becomes cold and hypotensive with increasing intraperitoneal blood despite transfusion. Next step?",
+   [
+    "Immediate operative hemorrhage control",
+    "Repeat angiography first"
+   ],
+   0,
+   "<p><b>Immediate operative hemorrhage control.</b> NOM has failed physiologically. IR requires enough stability to wait.<br><b>Change the answer</b> · Stable focal rebleeding can permit repeat SAE.<br>Evidence <a href=\"#trauma/spleen/caveats/ref5\">[5]</a>, <a href=\"#trauma/spleen/caveats/ref6\">[6]</a></p>"
+  ],
+  [
+   "At laparotomy brisk LUQ blood obscures all anatomy. First maneuver?",
+   [
+    "Compress and pack while resuscitating",
+    "Blindly clamp the hilum"
+   ],
+   0,
+   "<p><b>Compress and pack while resuscitating.</b> Pressure creates exposure. Blind clamps endanger the pancreas and stomach.<br><b>Change the answer</b> · After exposure obtain controlled pedicle hemostasis.<br>Evidence <a href=\"#trauma/spleen/caveats/ref10\">[10]</a></p>"
+  ],
+  [
+   "During medial delivery of the spleen, tissue enters the hilar stapler from the pancreatic bed. What now?",
+   [
+    "Fire to expedite pedicle division",
+    "Open the jaws and dissect the tail free"
+   ],
+   1,
+   "<p><b>Open the jaws and dissect the tail free.</b> The tail lies close to the hilum. Inclusion can cause a pancreatic fistula.<br><b>Change the answer</b> · A clearly isolated pedicle can be divided.<br>Evidence <a href=\"#trauma/spleen/caveats/ref10\">[10]</a></p>"
+  ],
+  [
+   "After pedicle division the superior pole still bleeds next to the fundus. Likely source?",
+   [
+    "Short gastric vessels",
+    "Inferior mesenteric artery"
+   ],
+   0,
+   "<p><b>Short gastric vessels.</b> Gastrosplenic branches tether the upper pole. The IMA supplies a different territory.<br><b>Change the answer</b> · Central bleeding at the stump calls for pedicle inspection.<br>Evidence <a href=\"#trauma/spleen/caveats/ref10\">[10]</a></p>"
+  ],
+  [
+   "During bowel repair a stable patient has a small accessible splenic capsular ooze that stops with pressure. Best option?",
+   [
+    "Local hemostasis and reinspection",
+    "Remove the spleen because the abdomen is open"
+   ],
+   0,
+   "<p><b>Local hemostasis and reinspection.</b> Simple control preserves immune tissue. Laparotomy alone is no indication for removal.<br><b>Change the answer</b> · Uncontrolled hilar bleeding with shock favors removal.<br>Evidence <a href=\"#trauma/spleen/caveats/ref5\">[5]</a>, <a href=\"#trauma/spleen/caveats/ref10\">[10]</a></p>"
+  ],
+  [
+   "A hypothermic acidotic patient has source control after splenectomy but persistent diffuse coagulopathic ooze. Next step?",
+   [
+    "Prolong surgery for definitive closure",
+    "Pack, temporary closure, physiologic correction and planned return"
+   ],
+   1,
+   "<p><b>Pack, temporary closure, physiologic correction and planned return.</b> Physiologic exhaustion favors damage control. Closing over uncontrolled bleeding risks deterioration.<br><b>Change the answer</b> · A distinct arterial bleeder requires direct control before leaving.<br>Evidence <a href=\"#trauma/spleen/caveats/ref10\">[10]</a></p>"
+  ],
+  [
+   "After uncomplicated trauma SAE with substantial viable spleen, should an adult routinely receive asplenia vaccines?",
+   [
+    "No, per conditional EAST advice",
+    "Yes after any embolization"
+   ],
+   0,
+   "<p><b>No, per conditional EAST advice.</b> SAE often preserves immune function. Embolization alone does not establish asplenia.<br><b>Change the answer</b> · Complete splenectomy requires an asplenia plan.<br>Evidence <a href=\"#trauma/spleen/caveats/ref8\">[8]</a></p>"
+  ],
+  [
+   "An unvaccinated adult after emergency splenectomy is unlikely to return after discharge on day 6. Best plan?",
+   [
+    "Defer all vaccines indefinitely until a day-14 visit",
+    "Initiate indicated vaccines once stable before discharge and organize completion"
+   ],
+   1,
+   "<p><b>Initiate indicated vaccines once stable before discharge and organize completion.</b> Loss to follow-up outweighs the ideal timing. Cover pneumococcus, Hib, MenACWY and MenB.<br><b>Change the answer</b> · Reliable follow-up allows a planned day-14 approach.<br>Evidence <a href=\"#trauma/spleen/caveats/ref5\">[5]</a>, <a href=\"#trauma/spleen/caveats/ref11\">[11]</a></p>"
+  ],
+  [
+   "One year after splenectomy a patient has fever and rigors despite vaccination. Next step?",
+   [
+    "Immediate emergency evaluation and empiric antibiotics",
+    "Home observation until cultures turn positive"
+   ],
+   0,
+   "<p><b>Immediate emergency evaluation and empiric antibiotics.</b> Fulminant sepsis remains possible. Vaccines reduce but do not eliminate risk.<br><b>Change the answer</b> · An asymptomatic visit calls for prevention review instead.<br>Evidence <a href=\"#trauma/spleen/caveats/ref12\">[12]</a></p>"
+  ],
+  [
+   "Day 8 after SAE, fever worsens with leukocytosis and a rim-enhancing fluid collection. Stable, accessible cavity. Next step?",
+   [
+    "Antibiotics and image-guided drainage with cultures",
+    "Treat only with analgesia for expected infarction"
+   ],
+   0,
+   "<p><b>Antibiotics and image-guided drainage with cultures.</b> Persistent systemic illness and organized fluid favor abscess. Sterile infarction alone is different.<br><b>Change the answer</b> · Failed drainage or uncontrolled sepsis may require surgery.<br>Evidence <a href=\"#trauma/spleen/caveats/ref6\">[6]</a></p>"
+  ],
+  [
+   "After difficult hilar dissection, a percutaneously drained LUQ collection has very high amylase. Likely source?",
+   [
+    "Missed short gastric vessel",
+    "Pancreatic tail leak"
+   ],
+   1,
+   "<p><b>Pancreatic tail leak.</b> Enzyme-rich output implicates pancreas. Vascular bleeding produces blood.<br><b>Change the answer</b> · Fresh hemorrhage with shock requires urgent re-exploration.<br>Evidence <a href=\"#trauma/spleen/caveats/ref10\">[10]</a></p>"
+  ],
+  [
+   "After SAE an adult has mild resolving LUQ pain, low fever and a small wedge infarct without collection or instability. Best plan?",
+   [
+    "Supportive care with serial reassessment",
+    "Immediate splenectomy"
+   ],
+   0,
+   "<p><b>Supportive care with serial reassessment.</b> Limited ischemia can cause transient inflammation. There is no evidence of failed control.<br><b>Change the answer</b> · Sepsis or enlarging collection changes the plan.<br>Evidence <a href=\"#trauma/spleen/caveats/ref9\">[9]</a></p>"
+  ],
+  [
+   "A 9-year-old with blunt splenic injury and blush has normal age-adjusted vitals and no ongoing blood loss. Best treatment?",
+   [
+    "Automatic SAE according to adult criteria",
+    "Observe with pediatric trauma monitoring"
+   ],
+   1,
+   "<p><b>Observe with pediatric trauma monitoring.</b> Pediatric intervention tracks continued bleeding. A blush alone is insufficient.<br><b>Change the answer</b> · Ongoing bleeding despite transfusion while stable enough may justify SAE.<br>Evidence <a href=\"#trauma/spleen/caveats/ref7\">[7]</a></p>"
+  ],
+  [
+   "A 12-year-old with grade IV injury is normal after resuscitation, without other ICU needs. APSA disposition?",
+   [
+    "ICU solely because grade IV",
+    "Ward with appropriate observation"
+   ],
+   1,
+   "<p><b>Ward with appropriate observation.</b> Postresuscitation physiology directs bed assignment.<br><b>Change the answer</b> · Persistent abnormal vitals warrant ICU and reassessment for bleeding.<br>Evidence <a href=\"#trauma/spleen/caveats/ref7\">[7]</a></p>"
+  ],
+  [
+   "A child with Hb 9 remains poorly perfused and hypotensive despite RBC resuscitation. FAST is positive. Next step?",
+   [
+    "Wait for Hb below 7",
+    "Operative control and continued hemorrhage resuscitation"
+   ],
+   1,
+   "<p><b>Operative control and continued hemorrhage resuscitation.</b> Shock overrides the numeric transfusion trigger. Waiting can be fatal.<br><b>Change the answer</b> · Sustained stabilization permits reassessment for NOM.<br>Evidence <a href=\"#trauma/spleen/caveats/ref7\">[7]</a></p>"
+  ],
+  [
+   "A grade III child is eating, comfortable with minimal pain and normal vitals. Safe home support. Traditional APSA plan?",
+   [
+    "Hospitalize for 5 days and mandate CT before discharge",
+    "Discharge when clinically ready, restrict activity 5 weeks"
+   ],
+   1,
+   "<p><b>Discharge when clinically ready, restrict activity 5 weeks.</b> Grade plus two concerns weeks of restriction. Routine imaging is unnecessary in a well child.<br><b>Change the answer</b> · Recurrent abdominal pain warrants reassessment and possible imaging.<br>Evidence <a href=\"#trauma/spleen/caveats/ref7\">[7]</a></p>"
+  ],
+  [
+   "Stable left thoracoabdominal stab wound with a tiny splenic cut and indeterminate diaphragm on CT. No peritonitis. What needs consideration?",
+   [
+    "Diagnostic laparoscopy for occult diaphragm injury",
+    "Discharge based on splenic grade"
+   ],
+   0,
+   "<p><b>Diagnostic laparoscopy for occult diaphragm injury.</b> The track can cross the diaphragm. A small defect can be missed on CT.<br><b>Change the answer</b> · Clearly extrathoracic trajectory without diaphragm risk removes this indication.<br>Evidence <a href=\"#trauma/spleen/caveats/ref13\">[13]</a></p>"
+  ],
+  [
+   "Stable adult with apparent loss of nearly all splenic mass after embolization. How should immune care be approached?",
+   [
+    "Assume every embolized spleen functions normally",
+    "Assess functional loss and individualize asplenia prevention"
+   ],
+   1,
+   "<p><b>Assess functional loss and individualize asplenia prevention.</b> Massive tissue loss is an exception to blanket reassurance. WSES suggests tailored assessment.<br><b>Change the answer</b> · Well-preserved viable tissue supports routine EAST practice.<br>Evidence <a href=\"#trauma/spleen/caveats/ref6\">[6]</a>, <a href=\"#trauma/spleen/caveats/ref8\">[8]</a></p>"
+  ],
+  [
+   "A stable adult has increasing abdominal pain and falling Hb after NOM. No peritonitis. What comes before declaring splenectomy inevitable?",
+   [
+    "Reassess perfusion and sources urgently, obtain repeat contrast imaging if still stable",
+    "Operate solely because Hb decreased by a fixed amount"
+   ],
+   0,
+   "<p><b>Reassess perfusion and sources urgently, obtain repeat contrast imaging if still stable.</b> No single Hb change defines failure. Imaging can identify a treatable delayed PSA.<br><b>Change the answer</b> · Recurrent shock with abdominal hemorrhage calls for OR.<br>Evidence <a href=\"#trauma/spleen/caveats/ref4\">[4]</a>, <a href=\"#trauma/spleen/caveats/ref6\">[6]</a></p>"
+  ],
+  [
+   "A 7 mm isolated capsular tear. Stable adult.",
+   [],
+   -1,
+   "I. Under 1 cm deep. Observe with serial exams."
+  ],
+  [
+   "A 1 cm isolated laceration. What changed?",
+   [],
+   -1,
+   "II. The lower boundary belongs to II. Observation remains appropriate if stable."
+  ],
+  [
+   "An intact subcapsular hematoma covering 51%.",
+   [],
+   -1,
+   "III. The crescent exceeds half the surface."
+  ],
+  [
+   "A 4 cm contained intraparenchymal hematoma without active bleeding.",
+   [],
+   -1,
+   "II. The collection is below 5 cm. A 4 cm laceration would be III."
+  ],
+  [
+   "A 5 cm intraparenchymal hematoma with no vascular lesion.",
+   [],
+   -1,
+   "III. The tray reaches the threshold exactly."
+  ],
+  [
+   "Two distinct grade II injuries.",
+   [],
+   -1,
+   "III. Advance once for multiple injuries, capped at III under this rule."
+  ],
+  [
+   "A 2 cm tear plus a pseudoaneurysm.",
+   [],
+   -1,
+   "IV. The vascular finding outranks depth."
+  ],
+  [
+   "A segmental vessel laceration deprives 30% of the spleen of flow.",
+   [],
+   -1,
+   "IV. More than a quarter loses perfusion."
+  ],
+  [
+   "Contrast pools inside the capsule and grows on delayed images.",
+   [],
+   -1,
+   "IV if confined. The growing pool suggests active bleeding."
+  ],
+  [
+   "The same active leak now extends into the peritoneum.",
+   [],
+   -1,
+   "V. Active contrast has crossed the boundary."
+  ],
+  [
+   "Free blood around the spleen with no visible active leak. Grade V?",
+   [],
+   -1,
+   "Insufficient evidence. Look for the actual injury, a shattered spleen or another grade V criterion."
+  ],
+  [
+   "Stable grade III with an early transfusion need.",
+   [],
+   -1,
+   "Monitor closely and discuss embolization. Transfusion need raises the risk of observation failing."
+  ],
+  [
+   "Stable grade IV without arterial blush.",
+   [],
+   -1,
+   "Consider early angiography with possible embolization. A vascular lesion can be missed on imaging."
+  ],
+  [
+   "Grade II with persistent shock from intra-abdominal bleeding.",
+   [],
+   -1,
+   "Urgent laparotomy. Physiology overrides the low grade."
+  ],
+  [
+   "What does the crowbar measure?",
+   [],
+   -1,
+   "Laceration depth, with grade II from 1 to 3 cm."
+  ],
+  [
+   "Why a crescent?",
+   [],
+   -1,
+   "A subcapsular collection hugs and indents the surface."
+  ],
+  [
+   "Why a tray inside?",
+   [],
+   -1,
+   "It represents a collection within the splenic tissue. Measure diameter."
+  ],
+  [
+   "Who owns exactly $5?",
+   [],
+   -1,
+   "Grade III begins at 5 cm for an intraparenchymal hematoma."
+  ],
+  [
+   "What do the red drops mean?",
+   [],
+   -1,
+   "Active contrast leakage. A quiet blood collection is graded differently."
+  ],
+  [
+   "Name the two vascular shortcuts to IV.",
+   [],
+   -1,
+   "Pseudoaneurysm and arteriovenous fistula."
+  ],
+  [
+   "What fraction of lost flow suggests IV?",
+   [],
+   -1,
+   "More than one quarter from segmental or hilar vessel laceration."
+  ],
+  [
+   "What breaks the safe completely?",
+   [],
+   -1,
+   "A shattered spleen qualifies for V even without a visible leak."
+  ],
+  [
+   "What is the officer carrying?",
+   [],
+   -1,
+   "A coil for splenic artery embolization. Discuss early for stable adults with IV–V."
+  ],
+  [
+   "When does the officer skip the coil?",
+   [],
+   -1,
+   "Persistent instability from abdominal bleeding or diffuse peritonitis requires urgent laparotomy."
+  ]
+ ],
+ {
+  "s1": "<p>Draw a black organ outline with its critical structure entering medially. Put a blue ruler outside for dimensions, a red mark at the actual vascular lesion and a green pulse above the organ for perfusion. Tap your wrist first. Then trace where blood or contents can travel. Keep management above the drawing and anatomy inside it.</p>\n<p><b>What transfers?</b> Spleen and liver share the 1 and 3 cm depth landmarks and 10 and 50% surface landmarks. Liver grade II also has a length criterion. The same contained arterial lesion can mean spleen IV or liver III. Active intraperitoneal escape can mean spleen V or liver IV [2]. Never export the splenic 5 cm hematoma cutoff, multiplicity rule or vascular grades by default.</p>\n<p><b>Switch the structure.</b> In pancreas trace the duct. In bowel check wall continuity and perfusion. In bladder map the leak to the peritoneum. In vascular trauma name the injured vessel and assess downstream flow. A grade is local to its scale. Formal mixed-organ testing follows the next completed module.</p>",
+  "s2": "<details><summary>Abbreviations and WSES classes</summary><p>NOM = nonoperative management. SAE = splenic artery embolization. IR = interventional radiology. PSA = pseudoaneurysm. AVF = arteriovenous fistula. CEUS = contrast-enhanced ultrasound. LMWH = low molecular weight heparin.</p><p>WSES spleen classes in stable patients map I to AAST I–II, II to III and III to IV–V. Unstable patients are WSES IV at any anatomical grade [5].</p></details><aside><b>First question — does perfusion hold after resuscitation?</b> A transient response can conceal ongoing hemorrhage. The spleen is a highly vascular immune organ with a capsule that can temporarily contain blood. That explains delayed bleeding, the value of salvage and the danger of waiting in shock. A stable adult with a high grade may still keep the spleen. A stable child with a blush often needs observation alone [4–7].</aside><div class=scroll><table><tr><th>AAST</th><th>Depth or vascular finding</th><th>Other qualifying feature</th><th>What changes</th></tr><tr><td>I</td><td>Capsular tear or depth &lt;1 cm</td><td>Subcapsular &lt;10%</td><td>Superficial. Observe if eligible.</td></tr><tr><td>II</td><td>Depth 1–3 cm inclusive</td><td>Surface 10–50% inclusive or intraparenchymal &lt;5 cm</td><td>First intraparenchymal hematoma tier.</td></tr><tr><td>III</td><td>Depth &gt;3 cm</td><td>Surface &gt;50%, ruptured subcapsular hematoma or intraparenchymal ≥5 cm. Expanding subcapsular at operation also qualifies.</td><td>More surveillance. A deep cut alone stops here.</td></tr><tr><td>IV</td><td>Pseudoaneurysm, AV fistula or active bleeding held by capsule on CT</td><td>Or segmental/hilar vessel laceration taking &gt;25% of perfusion</td><td>Vascular lesion can override a tiny cut. Discuss adult angiography.</td></tr><tr><td>V</td><td>Active splenic vascular extravasation into peritoneum or shattered spleen</td><td>At operation/pathology also hilar injury devascularizing entire spleen</td><td>Escaped contrast or destruction. Urgent control planning.</td></tr></table></div><p><b>Read each row as alternatives.</b> Assign the highest finding across CT, operation and pathology. For multiple distinct grade I or II splenic injuries advance one grade, capped at III. Two descriptors of one wound do not make two injuries. A grade III plus another cut stays III unless higher criteria exist [2].</p>\n<p><b>Read the phases.</b> An arterial focus that tracks the blood pool and fades on delay suggests pseudoaneurysm. Early venous filling suggests AV fistula. An enlarging or intensifying pool on later phases favors active bleeding. Specify whether it crosses the capsule. Hemoperitoneum alone cannot establish V. An unenhanced wedge suggests lost perfusion. Exactly 25% does not satisfy &gt;25%. Report rupture and size separately if the intraparenchymal hematoma description is ambiguous [2,9].</p>",
+  "s4": "<div class=scroll><table><tr><th>Ask in order</th><th>Act</th></tr><tr><td>1 · Is there shock?</td><td>ABCDE, warm patient, blood-based resuscitation and massive transfusion pathway as indicated. Examine chest, abdomen, pelvis and external sources in parallel. Obtain eFAST, CBC, type/cross, coagulation studies, lactate/base deficit. Initial Hb can appear normal.</td></tr><tr><td>2 · Can this patient wait?</td><td>Persistent or recurrent shock with suspected abdominal hemorrhage and positive FAST → laparotomy. Negative FAST in shock → reassess other sources, repeat focused imaging or consider DPL if unclear. Peritonitis or another clear operative injury → OR even with normal BP.</td></tr><tr><td>3 · Sustained response and no OR indication?</td><td>IV contrast CT abdomen/pelvis. Arterial and portal venous phases help detect vascular lesions and parenchymal injury. Select delayed views for equivocal pooling. Check diaphragm, stomach, bowel, pancreas and left kidney.</td></tr><tr><td>4 · Safe to observe?</td><td>Require serial exams and labs, blood, monitoring and rapid OR rescue. Arrange IR or safe early transfer when needed. NOM includes embolization. No routine role for GI endoscopy in an isolated splenic injury.</td></tr><tr><td>5 · Adult arterial blush, PSA or AVF?</td><td>Prompt angiography with intent to embolize if stable and accessible. Reassess continuously. WSES favors SAE for arterial blush. EAST cautions against basing intervention on a blush alone. Small selected PSAs may be surveilled under specialist protocols.</td></tr><tr><td>6 · No blush?</td><td>I–II usually observe. III monitor, lower threshold for IR if age >55, anticoagulation, transfusion, high injury burden or concerning blood volume. IV–V discuss early angiography ± SAE even without blush, particularly before prone surgery. WSES conditional.</td></tr><tr><td>7 · Course changes?</td><td>New pain, falling Hb or rising transfusion demand → re-examine and look for other sources. Stable → CT/angiography and possible repeat SAE. Recurrent instability, peritonitis or uncontrolled hemorrhage → OR. No universal unit cutoff.</td></tr></table></div><aside><b>Whiteboard tree</b> · Shock from abdomen or peritonitis → OR. Holds → CT. Arterial target or high-risk adult → IR discussion. Low risk → serial assessment. Deterioration → start again at the pulse [4–6].</aside><details><summary>Penetrating injury changes the search [5,13,14]</summary><p>In a stable, reliably examinable patient, map trajectory and rule out bowel and diaphragm injury. Selective NOM requires an experienced center and close serial exams. Gunshot trajectories warrant particular caution. For a left thoracoabdominal stab with uncertain diaphragm integrity, favor diagnostic laparoscopy when appropriate even if CT appears reassuring. Shock or peritonitis mandates exploration.</p></details><details><summary>Proximal or distal SAE? [6,9]</summary><p>Proximal occlusion reduces pressure across a diffusely injured spleen while collateral pathways maintain flow. Selective distal treatment can isolate a focal branch at the cost of segmental infarction. Combined approaches are possible. WSES weakly favors proximal SAE. If CT and angiography disagree, review phases, risk and possible intermittent bleeding with IR before deciding on empiric treatment or monitored surveillance.</p></details>",
+  "s5": "<article><b>Expose and compress</b> · Generous midline laparotomy. Evacuate enough blood to localize, pack all quadrants, compress the spleen against the diaphragm and coordinate blood resuscitation. Reassess other sources before removing effective packs. Avoid pulling on the fragmented organ.</article><article><b>Bring the spleen to the incision</b> · Release splenocolic attachments and lateral peritoneal reflections. Sweep behind the spleen, freeing splenorenal and splenophrenic attachments under control. Rotate medially with your hand behind it. Protect the flexure. A full Mattox rotation is unnecessary for routine isolated splenectomy.</article><article><b>Control the pedicle</b> · Compress the hilum manually. If necessary obtain proximal splenic arterial control along the superior pancreatic border through the lesser sac. Identify the tail in the splenorenal ligament. Separate it from the pedicle before ligation or vascular stapling near the spleen. Control short gastrics deliberately while protecting the fundus. Sequence follows exposure and bleeding.</article><article><b>Preserve only when it is safe</b> · A focal tear in a stable patient may respond to pressure, topical agents or pledgeted splenorrhaphy. Selected isolated polar injuries permit partial resection with intact residual perfusion. A shattered bleeding organ or uncontrolled hilar injury in shock favors rapid splenectomy. Avoid prolonged salvage attempts during coagulopathy.</article><article><b>Check before closing</b> · Reinspect pedicle, short gastric stumps, fundus, pancreatic tail, diaphragm and colon. Inspect the rest of the abdomen. No routine drain for uncomplicated splenectomy. Suspected pancreatic injury needs assessment of duct integrity and selective drainage or resection. Persistent physiologic exhaustion → pack residual diffuse ooze after source control, temporary closure, ICU correction and planned return for pack removal and reassessment. Rebleeding with shock warrants urgent return.</article><small>Operative principles [5,10,18]. Sequence and drainage depend on findings.</small>",
+  "s6": "<div class=scroll><table><tr><th>Setting</th><th>Plan and strength</th></tr><tr><td>Adult NOM [4,6]</td><td>Trend perfusion, exam, urine output and Hb. WSES suggests about 1 day for I–II and up to 3 for III–V with higher grades monitored. Examples are Hb every 8 h for III–V and 12–24 h for low grades if stable. Intensify for change.</td></tr><tr><td>Mobilize and feed</td><td>Once stable with no imminent procedure or bowel concern, advance oral intake. Mobilize low grades within 24 h as tolerated. For IV–V one consensus approach uses three Hb values 8 h apart within 10% of each other plus stable clinical parameters.</td></tr><tr><td>VTE prevention</td><td>Mechanical when feasible. Once bleeding controlled and competing injuries permit, WSES suggests LMWH within 24 h for I–II and 48–72 h for III–V. Other protocols start earlier. Reassess daily. After surgery base timing on hemostasis.</td></tr><tr><td>Imaging</td><td>WSES suggests contrast-enhanced US or CT at 48–72 h after admission in adult III–V NOM even after SAE. Consider day 5–7 if important change or symptoms. EAST favors clinical triggers. Low grades usually symptom-driven.</td></tr><tr><td>Discharge</td><td>Stable trajectory and Hb, oral intake, mobility, pain control and reliable return. Arrange review or phone contact around 5–7 days. Return urgently for syncope, increasing LUQ or shoulder pain, dyspnea, fever or weakness.</td></tr><tr><td>Activity</td><td>WSES adult NOM suggestion for major exertion, contact and heavy lifting is 3–5 weeks for I–II and 2–4 months for III–V. Confirm healing with imaging before major high-grade activity. Individualize operative recovery.</td></tr><tr><td>After SAE</td><td>Pain and low fever may reflect infarction or postembolization syndrome. Worsening symptoms or sepsis → contrast CT for abscess, necrosis or bleeding. Cultures, antibiotics and drainage if feasible for abscess. Operate for failed source control.</td></tr><tr><td>After splenectomy</td><td>Watch for bleeding, pneumonia, pancreatic leak, reactive thrombocytosis and portal/splenic venous thrombosis. New abdominal pain → evaluate with contrast CT. Confirmed thrombosis requires individualized anticoagulation after bleeding assessment. Amylase-rich output → assess collections and duct, drain and consider ERCP for selected leaks.</td></tr></table></div><article><b>Immune protection [5,8,11,12]</b><p>After splenectomy or functional asplenia, reconcile pneumococcal, MenACWY, MenB, Hib and annual influenza coverage. Use current CDC age, prior-dose and booster schedules. WSES favors vaccination at about day 14 after emergency removal if follow-up is reliable. If likely to miss it, vaccinate once stable before discharge per local policy. Document the series and reminders.</p>\n<p>EAST 2022 conditionally advises against routine postsplenectomy vaccines after adult trauma SAE. Extensive infarction or suspected functional loss needs individual assessment. WSES flags loss of ≥50% of splenic mass or grade V for discussion. This is separate from the grade IV perfusion criterion.</p>\n<p>No routine prolonged antibiotics for uncomplicated closed NOM. Use surgical prophylaxis per protocol and treat contamination separately. After splenectomy, daily prophylaxis depends on age, immune status and local practice, especially in young children. Provide medical identification and a fever plan. Fever after splenectomy warrants immediate ED assessment and prompt empiric antibiotics. Use prescribed rescue antibiotics en route if instructed. Do not wait for culture results.</p></article>",
+  "s7": "<p>Children can preserve blood pressure until late. Follow age-adjusted heart rate, mental status, peripheral perfusion and response to blood. A negative FAST cannot exclude injury. Use selective pediatric-dose contrast CT when stable and indicated. Limit repeat radiation [7,16].</p><div class=scroll><table><tr><th>Decision</th><th>Pediatric distinction</th></tr><tr><td>Bed</td><td>Abnormal vitals after initial resuscitation → ICU. Normalized vitals → ward if otherwise appropriate, even with high grade. ICU bed rest until vitals normalize, CBC about every 6 h initially. Stable ward patients can eat and mobilize.</td></tr><tr><td>Blood</td><td>APSA includes Hb &lt;7 g/dL or signs of bleeding/instability. Treat hemorrhagic shock promptly regardless of initial Hb.</td></tr><tr><td>Blush</td><td>Stable without ongoing blood loss → observe. Continued bleeding despite RBCs with adequate stability may justify SAE. Persistent instability despite blood → operative control. Preserve spleen when feasible.</td></tr><tr><td>Home</td><td>Normal vitals, tolerates food, minimal pain and safe disposition. Symptoms drive follow-up imaging. Traditional APSA activity restriction = grade + 2 weeks. WSES suggests 4 weeks irrespective of grade in children. Evidence limited. Follow pediatric protocol.</td></tr></table></div>",
+  "s9": "<p>Cover the answer. Give both actions aloud, then identify the mechanism that changed the decision.</p><details><summary>Positive abdominal FAST, no peritonitis. After blood, perfusion A holds or B collapses again.</summary><p>A → CT if safe. B → laparotomy for presumed ongoing abdominal bleeding. Duration of response buys or removes time [4].</p></details><details><summary>Stable blunt injury with contained arterial blush, no ongoing clinical loss. A adult or B age 8.</summary><p>A → prompt angiography with intent to treat under WSES. B → observation under APSA. Age changes the intervention threshold [6,7].</p></details><details><summary>Stable adult, isolated 2 cm cut. A no vascular finding or B new sizable pseudoaneurysm.</summary><p>A → II, observe. B → IV, IR assessment for embolization. Vascular anatomy overrides depth [2,6].</p></details><details><summary>Stable adult with active splenic bleeding. A pool stops inside capsule or B extends into peritoneum.</summary><p>A → IV. B → V. Both warrant urgent IR evaluation if otherwise appropriate. The grade changed while the immediate treatment may stay the same [2,6].</p></details><details><summary>Stable adult, minor splenic cut. A benign abdomen or B generalized peritonitis.</summary><p>A → NOM. B → exploration for possible associated injury. Peritonitis overrides selection for observation [4].</p></details><details><summary>Same stable minor splenic injury under left costal margin. A blunt strike or B thoracoabdominal stab.</summary><p>A → usual observation if isolated. B → reconstruct track and actively exclude diaphragm and hollow viscus injury. Diagnostic laparoscopy may be indicated [13].</p></details><details><summary>Stable after hemorrhage control. A proximal SAE with viable tissue or B splenectomy.</summary><p>A → no routine asplenia vaccines solely for SAE. B → vaccine and fever plan because filtering function is lost [8,11,12].</p></details>",
+  "s10": "<aside><b>Traps</b> · An isolated deep cut can stop at III. A pinhole can be IV. Free blood can accompany either. Grade V can be treated without laparotomy in selected stable patients. A rising pulse can precede hypotension. Embolization is part of NOM. Age alone and a fixed transfusion count are poor substitutes for serial physiology.</aside><details><summary>What goes above the capsule?</summary><p>A green pulse. Establish durable perfusion before measuring.</p></details><details><summary>Which two marks bracket II?</summary><p>Depth 1–3 cm, endpoints included.</p></details><details><summary>Which numbers go on the rim?</summary><p>10 and 50% surface area, endpoints in II.</p></details><details><summary>Where does 5 belong?</summary><p>Inside the organ. A 5 cm intraparenchymal clot reaches III.</p></details><details><summary>Which hidden rule turns two I injuries into II?</summary><p>Multiplicity. Advance once up to III.</p></details><details><summary>Rebuild IV without using depth.</summary><p>PSA, AVF, intracapsular active bleeding, or segmental/hilar injury with >25% devascularization.</p></details><details><summary>Which ink must cross the capsule?</summary><p>Actively extravasating contrast. Free blood is insufficient.</p></details><details><summary>What earns V without a visible leak?</summary><p>Shattering, or complete hilar devascularization at operation/pathology.</p></details><details><summary>What sits behind the hilar stapler?</summary><p>Identify and exclude the pancreatic tail.</p></details><details><summary>What changes in a stable child with blush?</summary><p>Observe if no evidence of ongoing loss. APSA intervention follows physiology.</p></details><pre>- What decides whether suspected splenic hemorrhage can wait for CT?\n    - Sustained perfusion without peritonitis or another operative indication.\n    - What if the response to blood fades and abdominal FAST is positive?\n        - Immediate laparotomy with ongoing resuscitation.\n    - What if a stable adult has a contained arterial blush?\n        - Grade IV. Prompt angiography with intent to embolize if feasible.\n        - What if active contrast reaches the peritoneum?\n            - Grade V. Reassess physiology before choosing IR versus OR.\n    - What if a stable child has a blush without ongoing blood loss?\n        - Observe under pediatric trauma care.</pre>\n<p><b>Proposed mastery check.</b> Redraw in 60 seconds today and in a week. Explain the vascular overrides and the age switch without prompts. Aim for ≥90% on shuffled first attempts with no missed unstable-patient decisions. Retest misses tomorrow and again in a week. If the same cue fails twice, simplify that part of the board. These are study targets, not clinical standards.</p>",
+  "s11": "<p>Reviewed 28 December 2026. AAST defines anatomy. EAST and WSES address selection for NOM. WSES follow-up timing reflects Delphi consensus with variable evidence. APSA provides pediatric blunt guidance. Operative details are technique teaching. The 2026 AAST/ACS protocol is indexed below. Its full text was unavailable for comparison, so no specific thresholds are attributed to it.</p><p id=r1>[1] <a href=\"https://www.aast.org/static/1f4dadd1-4370-4465-b93235cce352a7f5/InjuryScoringTables-3.pdf\">AAST · compiled legacy OIS tables, 1989–1996</a></p><p id=r2>[2] <a href=\"https://pubmed.ncbi.nlm.nih.gov/30462622/\">Kozar et al. · AAST 2018, Table 1 and grading notes</a></p><p id=r3>[3] <a href=\"https://www.aast.org/resources/trauma-tools/organ-injury-scale.html\">AAST · 2018–2025 revision register</a></p><p id=r4>[4] <a href=\"https://www.east.org/education-resources/practice-management-guidelines/details/splenic-injury-blunt-selective-nonoperative-management-of\">EAST 2012 · adult blunt splenic NOM</a></p><p id=r5>[5] <a href=\"https://doi.org/10.1186/s13017-017-0151-4\">WSES 2017 · adult and pediatric splenic trauma</a></p><p id=r6>[6] <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9560023/\">WSES 2022 · surveillance, SAE and recovery consensus</a></p><p id=r7>[7] <a href=\"https://doi.org/10.1016/j.jpedsurg.2023.03.012\">APSA 2023 · pediatric blunt liver and spleen injury</a></p><p id=r8>[8] <a href=\"https://www.east.org/education-resources/practice-management-guidelines/details/vaccination-after-spleen-embolization-a-practice-management-guideline-from-the-eastern-association-for-the-surgery-of-trauma\">EAST 2022 · vaccination after embolization</a></p><p id=r9>[9] <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7056344/\">SAE technique review 2020</a></p><p id=r10>[10] <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC13877164/\">SBAIT 2026 · splenic injury including operative techniques</a></p><p id=r11>[11] <a href=\"https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html\">CDC · adult vaccination schedule notes, check current version</a></p><p id=r12>[12] <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7727556/\">Lee 2020 · preventing infection in asplenia</a></p><p id=r13>[13] <a href=\"https://www.east.org/Content/documents/practicemanagementguidelines/Diaphragmatic_Injuries_E_and_M_McDonald_July2018_JTACS.pdf\">EAST 2018 · traumatic diaphragm injury</a></p><p id=r14>[14] <a href=\"https://www.east.org/mobile/practice-management-guideline/78\">EAST 2010 · selective penetrating NOM</a></p><p id=r15>[15] <a href=\"https://pubmed.ncbi.nlm.nih.gov/34137742/\">AAST bowel and mesentery 2020 update, published 2021</a></p><p id=r16>[16] <a href=\"https://apsapedsurg.org/wp-content/uploads/2020/10/APSA_Solid-Organ-Injury-Guidelines-2019-2.pdf\">APSA 2019 · pediatric bedside algorithm</a></p><p id=r17>[17] <a href=\"https://pubmed.ncbi.nlm.nih.gov/42771873/\">Werner et al. AAST/ACS 2026 · protocol record only</a></p><p id=r18>[18] <a href=\"https://www.ncbi.nlm.nih.gov/books/NBK560824/\">Operative anatomy · Splenectomy, StatPearls</a></p>"
+ },
+ [
+  "Abdomen",
+  "Urinary",
+  "Chest & neck",
+  "Vascular",
+  "Reproductive",
+  "Head & spine",
+  "Scores & zones",
+  "Pelvis & limbs",
+  "Burns & cold",
+  "WSES"
+ ]
+]

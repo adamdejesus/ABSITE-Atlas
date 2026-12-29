@@ -72,6 +72,18 @@ for a in pc_manifest['assets']:
 
 for p in (ROOT/'src').iterdir():shutil.copy2(p,OUT/p.name)
 (OUT/'study-data.js').write_text('window.ATLAS_DATA = '+json.dumps(dict(pages=pages,photos=photos,refs=refs,pcPhotos=pc_manifest),ensure_ascii=False)+';\n')
+# Package the trauma curriculum locally with the versioned app shell.
+lessons=ROOT/'lessons'
+def trauma_records(name):
+ return json.loads((lessons/(name+'.json')).read_text())
+guides=trauma_records('organs')+trauma_records('scores')
+assert len(guides)==len({g['id'] for g in guides})==57
+assert all((OUT/'trauma'/f'board{i}.webp').is_file() for i in range(8))
+payload=json.dumps([guides,*trauma_records('cases')],ensure_ascii=False,separators=(',',':'))
+styles=json.dumps((lessons/'trauma.css').read_text())
+bundle=(lessons/'trauma.js').read_text()
+shell=OUT/'app.js'
+shell.write_text("'use strict';\nconst traumaData="+payload+";\nconst traumaStyles="+styles+";\n"+bundle+"\n"+shell.read_text())
 # Give the application shell content-addressed filenames. An older service worker
 # cannot intercept a new URL from a newly published index.html.
 index=OUT/'index.html'

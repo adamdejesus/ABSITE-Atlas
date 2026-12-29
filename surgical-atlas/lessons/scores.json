@@ -1,0 +1,1973 @@
+[
+ {
+  "n": "Glasgow Coma Scale",
+  "t": "The talking helmet",
+  "s": "Draw eyes on a helmet, a speech bubble and a moving hand. Count up the maximum as you move down.",
+  "c": [
+   "Eyes 4",
+   "Voice 5",
+   "Motor 6"
+  ],
+  "g": [
+   [
+    "Eyes",
+    "Spontaneous 4, sound 3, pressure 2, none 1",
+    "Opens eyes to voice. Which component earns 3",
+    "Check barriers to opening."
+   ],
+   [
+    "Verbal",
+    "Oriented 5, confused 4, words 3, sounds 2, none 1",
+    "Confused conversation earns 4",
+    "Record untestable speech when intubated."
+   ],
+   [
+    "Motor",
+    "Obeys 6, localizes 5, normal flexion 4, abnormal flexion 3, extends 2, none 1",
+    "Localizes pressure. Which component earns 5",
+    "Use the best response and also document lateral differences."
+   ]
+  ],
+  "v": "Report components. Do not assign a fictitious total when one component cannot be tested. Evaluate airway protection and ventilation directly.",
+  "q": "Opens to voice, confused, localizes pressure. Total?",
+  "a": "3 + 4 + 5 = 12. Localization reaches toward the stimulus.",
+  "x": "Withdrawal without localization lowers motor to 4 and total to 11.",
+  "r": [
+   [
+    "What is GCS - Glasgow Coma Scale",
+    "https://www.glasgowcomascale.org/what-is-gcs/"
+   ],
+   [
+    "Approach to the Trauma Patient - Injuries; Poisoning - MSD Manual Professional Edition",
+    "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient?ItemId=v8517409"
+   ],
+   [
+    "Glasgow scale FAQ",
+    "https://www.glasgowcomascale.org/faq/"
+   ],
+   [
+    "Traumatic brain injury management",
+    "https://www.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Head & spine",
+  "art": 36,
+  "id": "glasgow-coma-scale",
+  "flip": "The patient withdraws but no longer localizes.",
+  "decision": {
+   "title": "Which responses can actually be tested?",
+   "type": "R",
+   "paths": [
+    [
+     "Reliable examination",
+     "Record eye, verbal and motor components separately. Follow changes after resuscitation. A falling motor response or new asymmetry warrants urgent reassessment even when the total changes little."
+    ],
+    [
+     "Airway or testing barrier",
+     "Protect a threatened airway immediately. An intubated patient has an untestable verbal response. Document that limitation, sedation and paralysis. Avoid an invented total and use the pre-intubation exam if available."
+    ]
+   ],
+   "q": "A patient opens eyes to voice and follows commands while intubated. Can you score verbal as 1 and use the total to judge deterioration?",
+   "a": "No. Record eyes 3, verbal not testable and motor 6. Look for a change in testable findings and confounders. A tube prevents speech even in an alert patient.",
+   "refs": [
+    [
+     "Glasgow scale FAQ",
+     "https://www.glasgowcomascale.org/faq/"
+    ],
+    [
+     "Traumatic brain injury management",
+     "https://www.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Injury severity scores",
+  "t": "Three baskets",
+  "s": "Put injury scores into regional baskets. Square one winner per basket, then repeat without baskets.",
+  "c": [
+   "Severity of one",
+   "Three regions",
+   "Three injuries"
+  ],
+  "g": [
+   [
+    "Abbreviated Injury Scale",
+    "Anatomic severity of an individual injury, 1 to 6",
+    "Registry coder assigns severity to a single lesion",
+    "Use trained coding and the correct manual."
+   ],
+   [
+    "Injury Severity Score",
+    "Sum squares of highest scores in three distinct most affected regions. Any 6 gives 75",
+    "Two severe injuries in one region but only the worse one counts",
+    "Use for injury burden and outcomes analysis."
+   ],
+   [
+    "New Injury Severity Score",
+    "Square and add three highest injuries regardless of region. Maximum 75",
+    "Two chest injuries both contribute to the total",
+    "Captures clustering within a region."
+   ]
+  ],
+  "v": "None of these scores is an operative threshold. Organ grade is not a substitute for an Abbreviated Injury Scale code.",
+  "q": "Chest scores 4 and 3, abdomen 2, extremity 1. Conventional total?",
+  "a": "16 + 4 + 1 = 21. The second chest injury drops out.",
+  "x": "Remove the regional restriction and the new score becomes 16 + 9 + 4 = 29.",
+  "r": [
+   [
+    "# INJURY SEVERITY SCORE",
+    "https://dam.assets.ohio.gov/image/upload/ems.ohio.gov/links/ems_Guidelines-Procedures-Manual.pdf#page=98"
+   ],
+   [
+    "Injury scoring · registry methods",
+    "https://biolincc.nhlbi.nih.gov/media/studies/rochs_tbi/Manual%20of%20Operations.pdf?link_time=2025-07-16_08%3A11%3A11.692656#page=98"
+   ],
+   [
+    "Injury coding manual",
+    "https://www.monash.edu/__data/assets/pdf_file/0009/2998818/VSTR_VOTOR_DataDictionary_V6.2.pdf"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Scores & zones",
+  "art": 37,
+  "id": "injury-severity-scores",
+  "flip": "Use the three worst injuries without regard to region.",
+  "decision": {
+   "title": "Is the question about injury burden or treatment?",
+   "type": "R",
+   "paths": [
+    [
+     "Injury Severity Score",
+     "Square the highest Abbreviated Injury Scale severity in each of the three worst distinct regions and sum them, using the applicable coding rules."
+    ],
+    [
+     "New Injury Severity Score",
+     "Use the three highest severities even if two share a region. Neither score localizes active hemorrhage or determines the need for surgery. Treat immediate threats while coding separately."
+    ]
+   ],
+   "q": "Two chest injuries score 5 and 4, an abdominal injury 3 and a limb injury 2. Which score captures both chest injuries, and does it choose the operation?",
+   "a": "The New Injury Severity Score gives 25 + 16 + 9 = 50. The conventional score gives 25 + 9 + 4 = 38 because it counts only the worst chest injury. Neither identifies the source of bleeding.",
+   "refs": [
+    [
+     "Injury scoring · registry methods",
+     "https://biolincc.nhlbi.nih.gov/media/studies/rochs_tbi/Manual%20of%20Operations.pdf?link_time=2025-07-16_08%3A11%3A11.692656#page=98"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Marshall head imaging",
+  "t": "The crowded helmet",
+  "s": "Draw a skull with two cisterns and a center line. Close the cisterns, shift the line, then add a mass.",
+  "c": [
+   "Cisterns",
+   "Shift over 5 mm",
+   "Mass over 25 mL",
+   "Evacuated or retained"
+  ],
+  "g": [
+   [
+    "I",
+    "Normal scan",
+    "No visible intracranial pathology",
+    "Reassess clinically."
+   ],
+   [
+    "II",
+    "Visible cisterns, shift ≤5 mm, abnormal scan without mass over 25 mL",
+    "Small contusions, open cisterns, shift 2 mm",
+    "Monitor neurologic trajectory."
+   ],
+   [
+    "III",
+    "Compressed or absent cisterns, shift ≤5 mm, no mass over 25 mL",
+    "Effaced cisterns with 3 mm shift and no mass",
+    "Urgent assessment for intracranial hypertension."
+   ],
+   [
+    "IV",
+    "Shift over 5 mm without mass over 25 mL",
+    "Diffuse swelling with 7 mm shift and no discrete clot",
+    "Urgent neurosurgical evaluation."
+   ],
+   [
+    "V",
+    "Surgically evacuated lesion",
+    "Small hematoma already evacuated",
+    "Postoperative monitoring."
+   ],
+   [
+    "VI",
+    "Unevacuated high or mixed density lesion over 25 mL",
+    "30 mL retained clot",
+    "Urgent neurosurgical review. Management depends on lesion type, neurologic exam and mass effect."
+   ]
+  ],
+  "v": "Computed tomography classification is descriptive. Do not use its volume cutoff as a universal surgical trigger.",
+  "q": "A 30 mL mass is still in situ. What category?",
+  "a": "VI. Volume and lack of evacuation define it.",
+  "x": "After surgical evacuation it is V, regardless of original volume.",
+  "r": [
+   [
+    "Marshall CT Score : FITBIR : Federal Interagency Traumatic Brain Injury Research Informatics System",
+    "https://fitbir.nih.gov/dictionary/publicData/dataElementAction%21view.action?dataElementName=MarshallCTScore&publicArea=true&style.key=fitbir-style"
+   ],
+   [
+    "Evaluation of Sequential Head Computed Tomography in Traumatic Brain Injuries",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9449334/"
+   ],
+   [
+    "Brain Trauma Foundation surgical criteria",
+    "https://braintrauma.org/coma/guidelines/surgical"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Head & spine",
+  "art": 38,
+  "id": "marshall-head-imaging",
+  "flip": "The lesion has been surgically evacuated.",
+  "decision": {
+   "title": "What kind of mass is causing the shift?",
+   "type": "E",
+   "paths": [
+    [
+     "Acute traumatic subdural hematoma",
+     "Thickness over 10 mm OR midline shift over 5 mm warrants urgent surgical evacuation under Brain Trauma Foundation criteria regardless of coma score. Smaller lesions can still require intervention with deterioration, pupillary change or elevated intracranial pressure."
+    ],
+    [
+     "Acute epidural hematoma",
+     "Volume over 30 mL warrants evacuation regardless of coma score. Smaller lesions require separate assessment of thickness, shift and examination. The Marshall 25 mL category cutoff is not the operative threshold."
+    ]
+   ],
+   "q": "An adult with an acute subdural hematoma is alert. Thickness is 12 mm and midline shift is 3 mm. Does the small shift allow observation alone?",
+   "a": "No. Thickness alone meets the surgical criterion. Obtain emergency neurosurgical care. Do not wait for a worse coma score or for the lesion to exceed a Marshall volume category.",
+   "refs": [
+    [
+     "Brain Trauma Foundation surgical criteria",
+     "https://braintrauma.org/coma/guidelines/surgical"
+    ]
+   ],
+   "cue": "Acute subdural → thickness or shift. Epidural → check volume."
+  }
+ },
+ {
+  "n": "Rotterdam head imaging",
+  "t": "The missing shield",
+  "s": "Draw two cisterns and a line. Add points for compression and shift, then check which blood pattern is missing.",
+  "c": [
+   "Cisterns 0–2",
+   "Shift 1",
+   "No epidural 1",
+   "Other blood 1",
+   "Add 1"
+  ],
+  "g": [
+   [
+    "Cisterns",
+    "Normal 0, compressed 1, absent 2",
+    "Which component can add two points",
+    "Assess swelling."
+   ],
+   [
+    "Shift",
+    "Over 5 mm adds 1",
+    "Midline displaced 7 mm. Which item scores",
+    "Evaluate mass effect."
+   ],
+   [
+    "Epidural",
+    "Absent adds 1, present 0",
+    "Which blood collection scores when absent",
+    "An epidural collection may still need immediate surgery."
+   ],
+   [
+    "Other blood",
+    "Intraventricular or traumatic subarachnoid blood adds 1",
+    "Blood in the ventricles. Which positive blood item scores",
+    "Arrange injury-specific neurologic assessment."
+   ]
+  ],
+  "v": "Add one to the subtotal for a 1–6 prognostic score. A lower number cannot clear a patient for discharge.",
+  "q": "Normal cisterns, no shift, no epidural blood, traumatic subarachnoid blood. Total?",
+  "a": "0 + 0 + 1 + 1 + baseline 1 = 3.",
+  "x": "Absent cisterns add two more points, giving 5.",
+  "r": [
+   [
+    "Evaluation of Sequential Head Computed Tomography in Traumatic Brain Injuries",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9449334/"
+   ],
+   [
+    "Marshall CT Score : FITBIR : Federal Interagency Traumatic Brain Injury Research Informatics System",
+    "https://fitbir.nih.gov/dictionary/publicData/dataElementAction%21view.action?dataElementName=MarshallCTScore&publicArea=true&style.key=fitbir-style"
+   ],
+   [
+    "Brain Trauma Foundation surgical criteria",
+    "https://braintrauma.org/coma/guidelines/surgical"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Head & spine",
+  "art": 39,
+  "id": "rotterdam-head-imaging",
+  "flip": "The cisterns are now absent.",
+  "decision": {
+   "title": "Does a favorable score conceal an operable hematoma?",
+   "type": "E",
+   "paths": [
+    [
+     "Prognostic calculation",
+     "Epidural blood present contributes zero to this component of Rotterdam. That describes the statistical model. It does not establish safety."
+    ],
+    [
+     "Actual epidural lesion",
+     "Evacuate an acute traumatic epidural hematoma over 30 mL. Nonoperative care can be considered with volume under 30 mL, thickness under 15 mm, shift under 5 mm, Glasgow Coma Scale over 8 and no focal deficit, with serial scans and close neurosurgical observation."
+    ]
+   ],
+   "q": "An awake adult has a 35 mL epidural hematoma with little shift and a favorable Rotterdam score. Observe based on the score?",
+   "a": "No. The volume warrants evacuation. Prognostic scoring and indications for surgical treatment answer different questions.",
+   "refs": [
+    [
+     "Brain Trauma Foundation surgical criteria",
+     "https://braintrauma.org/coma/guidelines/surgical"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Le Fort fractures",
+  "t": "The rising mask",
+  "s": "Lift teeth, then a triangular nose, then the entire face off the skull.",
+  "c": [
+   "Palate",
+   "Pyramid",
+   "Whole face"
+  ],
+  "g": [
+   [
+    "I",
+    "Horizontal maxilla",
+    "Mobile tooth-bearing palate below nose",
+    "Assess airway and occlusion."
+   ],
+   [
+    "II",
+    "Pyramidal midface",
+    "Nasal bridge and maxilla move together through inferior orbital rims",
+    "Assess airway, eyes and bleeding."
+   ],
+   [
+    "III",
+    "Craniofacial separation",
+    "Zygomatic arches and entire midface detached",
+    "Secure threatened airway and coordinate craniofacial care."
+   ]
+  ],
+  "v": "Pterygoid plate fracture is necessary in classic patterns but insufficient alone. Mixed asymmetric patterns occur.",
+  "q": "Massive facial bleeding, gurgling and falling oxygenation. Obtain facial images first?",
+  "a": "Secure airway with suction and rescue plan first. Imaging waits for stabilization.",
+  "x": "After stabilization, characterize fractures and evaluate associated ocular and vascular injuries.",
+  "r": [
+   [
+    "LeFort Fractures - PMC",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8604624/"
+   ],
+   [
+    "# 6315.03 Facial & Neck Trauma",
+    "https://novascotia.ca/dhw/ehs/documents/CPG/EHS6315.03%20Facial%20and%20Neck%20Trauma.pdf#page=2"
+   ],
+   [
+    "Midface fractures",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5423797/"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Head & spine",
+  "art": 40,
+  "id": "le-fort-fractures",
+  "flip": "The airway is secured and hemorrhage controlled.",
+  "decision": {
+   "title": "Is the airway safe and can the teeth meet normally?",
+   "type": "E",
+   "paths": [
+    [
+     "Airway or hemorrhage threat",
+     "Clear blood, secure the airway with a rescue plan and control hemorrhage before fracture mapping. Suspected skull-base disruption makes blind nasal instrumentation hazardous."
+    ],
+    [
+     "Stable but displaced midface",
+     "Check visual function, occlusion and facial stability. Restore the preinjury bite and reconstruct displaced facial buttresses with the facial trauma team. A fracture label alone does not specify fixation."
+    ]
+   ],
+   "q": "A Le Fort injury has a secure airway but a mobile maxilla and a new open bite. What functional target guides definitive reduction?",
+   "a": "Restore preinjury dental occlusion and stable facial support. Evaluate the eyes and associated injuries before definitive fixation.",
+   "refs": [
+    [
+     "Midface fractures",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5423797/"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Blunt cerebrovascular injury",
+  "t": "The damaged straw",
+  "s": "Narrow a straw, blow a bubble, plug it and finally cut it open.",
+  "c": [
+   "Under 25%",
+   "At least 25%",
+   "Bubble",
+   "Block",
+   "Burst"
+  ],
+  "g": [
+   [
+    "I",
+    "Irregularity or dissection with under 25% narrowing",
+    "Carotid intimal irregularity narrowing lumen 15%",
+    "Antithrombotic therapy when safe."
+   ],
+   [
+    "II",
+    "Dissection or mural hematoma with ≥25% narrowing, flap or luminal thrombus",
+    "Vertebral dissection with 40% stenosis",
+    "Antithrombotic treatment when safe. Routine stenting is discouraged."
+   ],
+   [
+    "III",
+    "Pseudoaneurysm",
+    "Traumatic arterial outpouching",
+    "Discuss surveillance and therapy. Select intervention for progression or symptoms."
+   ],
+   [
+    "IV",
+    "Occlusion",
+    "No residual lumen across injury",
+    "Urgent specialist stroke and antithrombotic assessment."
+   ],
+   [
+    "V",
+    "Transection with free extravasation",
+    "Artery divided with free contrast leak",
+    "Emergency hemorrhage control."
+   ]
+  ],
+  "v": "Denver or Biffl describes the lesion, whereas the cervical vessel scale describes the vessel. Coordinate antithrombotic timing with concurrent bleeding risks.",
+  "q": "Asymptomatic blunt dissection with 40% narrowing and no bleeding contraindication. Routine stent?",
+  "a": "Start appropriate antithrombotic therapy. Routine stenting of grade II and III lesions is discouraged.",
+  "x": "Progressive symptomatic pseudoaneurysm warrants specialist intervention review.",
+  "r": [
+   [
+    "Best practice guidelines for blunt cerebrovascular injury (BCVI)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6206718/"
+   ],
+   [
+    "Blunt Cerebrovascular Injury - Practice Management Guideline",
+    "https://www.east.org/education-resources/practice-management-guidelines/details/blunt-cerebrovascular-injury"
+   ],
+   [
+    "Blunt cerebrovascular injury",
+    "https://www.east.org/content/documents/east_visual_abstract_final.pdf"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Head & spine",
+  "art": 41,
+  "id": "blunt-cerebrovascular-injury",
+  "flip": "The lesion is an enlarging symptomatic pseudoaneurysm.",
+  "decision": {
+   "title": "Can antithrombotics start, and is the lesion changing?",
+   "type": "E",
+   "paths": [
+    [
+     "Asymptomatic dissection or stable pseudoaneurysm",
+     "Begin antithrombotic treatment as soon as bleeding risk permits in coordination with the trauma team. Routine stenting of grade II or III lesions is discouraged. Some protocols repeat angiographic imaging near 7 days and 3 months."
+    ],
+    [
+     "New deficit, growth or active hemorrhage",
+     "New neurologic symptoms require urgent stroke evaluation. An enlarging pseudoaneurysm warrants neurovascular review for selective intervention. Free extravasation needs immediate hemorrhage control."
+    ]
+   ],
+   "q": "A grade III carotid pseudoaneurysm enlarges during follow-up despite medical treatment. Does the recommendation against routine stenting rule out intervention?",
+   "a": "No. Obtain specialist assessment for selective intervention. A stable asymptomatic lesion and an enlarging or symptomatic lesion have different risk profiles.",
+   "refs": [
+    [
+     "Cervical vessel follow-up",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6206718/"
+    ],
+    [
+     "Blunt cerebrovascular injury",
+     "https://www.east.org/content/documents/east_visual_abstract_final.pdf"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Neck zones",
+  "t": "The collar ladder",
+  "s": "Stack a collar, a chin strap and a helmet on the neck.",
+  "c": [
+   "Clavicle",
+   "Cricoid",
+   "Mandible",
+   "Skull"
+  ],
+  "g": [
+   [
+    "I",
+    "Thoracic inlet to cricoid",
+    "Penetration just above the clavicle",
+    "Plan thoracic inlet control."
+   ],
+   [
+    "II",
+    "Cricoid to mandibular angle",
+    "Wound across thyroid cartilage",
+    "Assess vascular and aerodigestive structures."
+   ],
+   [
+    "III",
+    "Mandibular angle to skull base",
+    "Wound behind the jaw near skull base",
+    "Consider difficult distal access and endovascular options."
+   ]
+  ],
+  "v": "External zone does not predict the full path. Stable patients often undergo selective evaluation with computed tomography angiography.",
+  "q": "Stable zone II platysma penetration without hard signs. Mandatory exploration based on zone?",
+  "a": "No. Use trajectory, imaging and targeted aerodigestive evaluation.",
+  "x": "Expanding hematoma or severe active hemorrhage requires immediate control.",
+  "r": [
+   [
+    "Vascular Trauma in the Head and Neck and Endovascular Neurointerventional Management",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7451169/"
+   ],
+   [
+    "Editor's Choice -- European Society for Vascular Surgery (ESVS) 2025 Clinical Practice Guidelines on the Management of Vascular Trauma - ScienceDirect",
+    "https://www.sciencedirect.com/science/article/pii/S1078588424013741"
+   ],
+   [
+    "Penetrating neck evaluation",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928798/"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Head & spine",
+  "art": 42,
+  "id": "neck-zones",
+  "flip": "The neck hematoma begins expanding.",
+  "decision": {
+   "title": "What structures does the tract cross?",
+   "type": "E",
+   "paths": [
+    [
+     "Hard signs",
+     "Secure the threatened airway and control hemorrhage immediately for uncontrolled bleeding, rapidly expanding hematoma or hemodynamic collapse. The surface zone helps plan exposure."
+    ],
+    [
+     "Stable without hard signs",
+     "Use computed tomography angiography to define trajectory and vessels. Painful swallowing or a tract near the pharynx or esophagus may need targeted contrast esophagography or endoscopy even with normal arterial imaging."
+    ]
+   ],
+   "q": "A stable zone II stab wound has normal arteries on imaging but painful swallowing and a tract beside the esophagus. Is vascular clearance enough?",
+   "a": "No. Promptly investigate a possible aerodigestive perforation with the trauma team. Avoid oral intake until assessed.",
+   "refs": [
+    [
+     "Penetrating neck evaluation",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928798/"
+    ],
+    [
+     "Editor's Choice -- European Society for Vascular Surgery (ESVS) 2025 Clinical Practice Guidelines on the Management of Vascular Trauma - ScienceDirect",
+     "https://www.sciencedirect.com/science/article/pii/S1078588424013741"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Spinal cord impairment",
+  "t": "The sacral switch",
+  "s": "Test the last switch at sacral levels four and five, then count strong muscles below the injury.",
+  "c": [
+   "No sacral sparing",
+   "Sensory",
+   "Motor below half",
+   "At least half",
+   "Recovered"
+  ],
+  "g": [
+   [
+    "A",
+    "Complete. No sacral sensory or motor sparing",
+    "No sacral sensation, deep anal pressure or voluntary anal contraction",
+    "Protect spine and resuscitate."
+   ],
+   [
+    "B",
+    "Sensory incomplete without qualifying motor sparing",
+    "Sacral sensation only and no motor function below injury",
+    "Perform standardized sensory and motor testing."
+   ],
+   [
+    "C",
+    "Motor incomplete, fewer than half of key muscle functions below neurological level grade 3 or better",
+    "Voluntary anal contraction with 30% of below-level key muscle functions antigravity",
+    "Urgent spine review and functional assessment."
+   ],
+   [
+    "D",
+    "Motor incomplete, at least half grade 3 or better",
+    "Motor incomplete with 60% antigravity",
+    "Reassess serially and plan rehabilitation."
+   ],
+   [
+    "E",
+    "Normal examination after previous deficit",
+    "Documented cord deficit resolved on formal exam",
+    "Document recovery and assess structural stability separately."
+   ]
+  ],
+  "v": "Motor incomplete requires voluntary anal contraction or sacral sensory sparing with motor function preserved more than three levels below the motor level on either side. Use formal 2019 standards.",
+  "q": "Motor incomplete and exactly half of key functions below the neurological level are antigravity. Class?",
+  "a": "D. Grade 3 means movement against gravity.",
+  "x": "Below half becomes C if motor incomplete criteria still hold.",
+  "r": [
+   [
+    "International Standards for Neurological Classification of Spinal Cord Injury: Revised 2019 - PMC",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/"
+   ],
+   [
+    "BEST PRACTICES GUIDELINES: **SPINE INJURY**",
+    "https://www.facs.org/media/3iknlu30/acs-tqip-best-practices-spine-injury-guidelines.pdf#page=28"
+   ],
+   [
+    "Acute spinal cord decompression",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10964895/"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Head & spine",
+  "art": 43,
+  "id": "spinal-cord-impairment",
+  "flip": "Fewer than half achieve antigravity strength.",
+  "decision": {
+   "title": "Is there ongoing cord compression?",
+   "type": "E",
+   "paths": [
+    [
+     "Examination",
+     "Sacral sparing distinguishes incomplete from complete injury. Document the neurologic level and repeat the exam after resuscitation. The impairment letter alone does not establish structural stability."
+    ],
+    [
+     "Acute compression or instability",
+     "Maintain spinal protection, prevent hypoxia and hypotension and obtain urgent spine assessment. Offer early decompression within 24 hours for adults with acute cord injury when medically feasible and indicated. Deterioration requires immediate review."
+    ]
+   ],
+   "q": "An adult has motor-incomplete injury and persistent cord compression. Should surgery wait for a final impairment grade after rehabilitation?",
+   "a": "No. Seek urgent decompression and stability assessment. Early surgery is preferred when feasible. The examination classification can evolve.",
+   "refs": [
+    [
+     "Acute spinal cord decompression",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10964895/"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Thoracolumbar injury score",
+  "t": "The three locks",
+  "s": "Check the broken shape, the posterior strap and the nerves. Add the locks before deciding stability.",
+  "c": [
+   "Shape",
+   "Ligaments",
+   "Neurology",
+   "Four is the fork"
+  ],
+  "g": [
+   [
+    "Shape",
+    "Compression 1, burst 2 total, translation or rotation 3, distraction 4",
+    "Burst morphology alone contributes 2 to which category",
+    "Identify the dominant morphology."
+   ],
+   [
+    "Ligaments",
+    "Posterior complex intact 0, uncertain 2, disrupted 3",
+    "Which item adds 3 for a torn posterior tension band",
+    "Clarify posterior integrity with spine team."
+   ],
+   [
+    "Neurology",
+    "Intact 0, root or complete cord 2, incomplete cord or cauda equina 3",
+    "Which item scores 3 for incomplete cord injury",
+    "Urgent evaluation of new deficits."
+   ]
+  ],
+  "v": "Thoracolumbar Injury Classification and Severity Score. Totals ≤3 generally favor nonsurgical care, 4 individualized, ≥5 surgery. Clinical exceptions exist.",
+  "q": "Burst fracture, intact exam and uncertain posterior complex. Score?",
+  "a": "2 + 0 + 2 = 4. Either pathway can be reasonable after specialist assessment.",
+  "x": "Confirmed posterior disruption changes the total to 5, favoring stabilization.",
+  "r": [
+   [
+    "Thoracolumbar injury score",
+    "https://ispn.guide/spinal-diseases-and-anomalies-in-children/thoracolumbar-spine-trauma-in-children-homepage/history-of-management-of-thoracolumbar-spine-trauma-in-children/thoracolumbar-injury-classification-and-severity-score-system/"
+   ],
+   [
+    "BEST PRACTICES GUIDELINES: **SPINE INJURY**",
+    "https://www.facs.org/media/3iknlu30/acs-tqip-best-practices-spine-injury-guidelines.pdf#page=27"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Head & spine",
+  "art": 44,
+  "id": "thoracolumbar-injury-score",
+  "flip": "Posterior ligamentous disruption is confirmed.",
+  "decision": {
+   "title": "Which finding moves a borderline score?",
+   "type": "R",
+   "paths": [
+    [
+     "Burst with intact neurology",
+     "A burst contributes 2. An intact posterior ligamentous complex adds zero. An uncertain complex adds 2, producing a discretionary total of 4."
+    ],
+    [
+     "Definite posterior disruption",
+     "Add 3 to the burst morphology for a total of 5, usually favoring surgery. Confirm uncertain ligament status with the spine team and appropriate imaging. New neurologic deficits require urgent reassessment."
+    ]
+   ],
+   "q": "A neurologically intact burst fracture scores 4. Magnetic resonance imaging confirms posterior ligamentous disruption. What changed?",
+   "a": "Replace the uncertain 2 with 3. The total becomes 5 and generally favors operative stabilization. Do not add both ligament scores.",
+   "refs": [
+    [
+     "Spine injury guidance",
+     "https://www.facs.org/media/3iknlu30/acs-tqip-best-practices-spine-injury-guidelines.pdf"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "AO Spine · thoracolumbar",
+  "t": "The broken stack",
+  "s": "Crush a block, break its strap, then slide the top block sideways.",
+  "c": [
+   "Compression",
+   "Tension band",
+   "Translation"
+  ],
+  "g": [
+   [
+    "A",
+    "Compression spectrum including minor A0 through complete burst A4",
+    "Burst without tension failure or displacement",
+    "Assess posterior wall and stability."
+   ],
+   [
+    "B",
+    "Anterior or posterior tension band failure without translation",
+    "Posterior tension band disrupted without translation",
+    "Urgent stability assessment by spine service."
+   ],
+   [
+    "C",
+    "Translation or displacement",
+    "One vertebra displaced relative to its neighbor",
+    "Maintain protection and obtain urgent stabilization assessment."
+   ]
+  ],
+  "v": "Thoracolumbar families only. Cervical and sacral classifications differ. Record neurologic status and modifiers separately.",
+  "q": "Burst morphology with definite posterior tension failure. Pure A injury?",
+  "a": "No. A tension-band injury moves the pattern to B in the absence of translation.",
+  "x": "Displacement moves it to C.",
+  "r": [
+   [
+    "AO Spine Thoracolumbar Injury",
+    "https://media.aofoundation.org/spine/-/media/project/aocd/aospine/documents/aos_injury_classification_systems_poster_thoracolumbar.pdf#page=1"
+   ],
+   [
+    "BEST PRACTICES GUIDELINES: **SPINE INJURY**",
+    "https://www.facs.org/media/3iknlu30/acs-tqip-best-practices-spine-injury-guidelines.pdf#page=28"
+   ],
+   [
+    "Thoracolumbar classification",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7438146/"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Head & spine",
+  "art": 45,
+  "id": "ao-spine-thoracolumbar",
+  "flip": "The fractured vertebra is translated relative to the next vertebra.",
+  "decision": {
+   "title": "Is it compression alone, tension failure or displacement?",
+   "type": "E",
+   "paths": [
+    [
+     "Compression pattern",
+     "Assess the posterior wall, ligament integrity and neurologic exam. Selected stable, neurologically intact compression or burst injuries may permit nonoperative care and follow-up."
+    ],
+    [
+     "Tension failure or translation",
+     "A disrupted tension band signals a B pattern without translation. Vertebral translation makes it C. Maintain protection and seek prompt stabilization review, even with normal motor function."
+    ]
+   ],
+   "q": "A fracture initially called a burst shows vertebral translation on further imaging. Does preserved leg strength make the pattern stable?",
+   "a": "No. Translation makes this a C pattern. Mechanical instability can exist with a normal neurologic exam.",
+   "refs": [
+    [
+     "Thoracolumbar classification",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7438146/"
+    ],
+    [
+     "Spine injury guidance",
+     "https://www.facs.org/media/3iknlu30/acs-tqip-best-practices-spine-injury-guidelines.pdf"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Thoracic aorta",
+  "t": "The four coats",
+  "s": "Scratch the lining, bruise the wall, bulge the outline and break the vessel.",
+  "c": [
+   "Intima",
+   "Wall",
+   "Bulge",
+   "Rupture"
+  ],
+  "g": [
+   [
+    "I",
+    "Intimal tear",
+    "Small flap with preserved contour",
+    "Nonoperative care. No routine follow-up scan per 2026 guidance."
+   ],
+   [
+    "II",
+    "Intramural hematoma",
+    "Blood in wall without outward pouch",
+    "Nonoperative care with one follow-up computed tomography angiogram. Account for concurrent brain injury."
+   ],
+   [
+    "III",
+    "Pseudoaneurysm",
+    "Contained traumatic outpouching",
+    "Stable patients usually undergo delayed endovascular repair after competing priorities."
+   ],
+   [
+    "IV",
+    "Rupture",
+    "Free aortic leak",
+    "Emergency repair and hemorrhage control."
+   ]
+  ],
+  "v": "Society for Vascular Surgery 2026 update. Blood pressure goals must account for brain perfusion and shock. Involve vascular surgery early.",
+  "q": "Stable contained pseudoaneurysm with competing major injuries. Immediate repair in every case?",
+  "a": "Delayed thoracic endovascular aortic repair beyond 24 hours may allow other urgent care first.",
+  "x": "Instability attributable to the aorta demands urgent or emergent intervention.",
+  "r": [
+   [
+    "Society for Vascular Surgery Releases Clinical Practice Guideline on the Management of Blunt Thoracic Aortic Injury",
+    "https://vascular.org/news-advocacy/articles-press-releases/society-vascular-surgery-releases-clinical-practice-guideline"
+   ],
+   [
+    "SVS Management of Blunt Thoracic Aortic Injury Guideline Summary - Guideline Central",
+    "https://www.guidelinecentral.com/guideline/5153399/"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Scores & zones",
+  "art": 46,
+  "id": "thoracic-aorta",
+  "flip": "The aorta is the source of ongoing instability.",
+  "decision": {
+   "title": "What else needs perfusion while the aorta is treated?",
+   "type": "E",
+   "paths": [
+    [
+     "Grade I or II with brain injury",
+     "Under the 2026 Society for Vascular Surgery guidance, manage these low-grade blunt injuries nonoperatively. With concomitant traumatic brain injury prioritize brain perfusion and avoid routine anti-impulse treatment that lowers blood pressure. Grade II needs a follow-up angiographic scan."
+    ],
+    [
+     "Pseudoaneurysm or rupture",
+     "A stable grade III lesion generally permits delayed thoracic endovascular aortic repair beyond 24 hours to address competing injuries. Individualize pressure targets. Instability from the aorta or free rupture requires urgent or emergency control."
+    ]
+   ],
+   "q": "An adult with a blunt aortic intimal tear and serious brain injury needs adequate cerebral perfusion. Lower pressure automatically to protect the aorta?",
+   "a": "No. In low-grade blunt aortic injury with brain injury, prioritize cerebral perfusion. Involve vascular and neurotrauma teams.",
+   "refs": [
+    [
+     "2026 blunt aortic injury update",
+     "https://vascular.org/news-advocacy/articles-press-releases/society-vascular-surgery-releases-clinical-practice-guideline"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Retroperitoneal zones",
+  "t": "The three rooms",
+  "s": "Draw a central hallway, two kidney rooms and a pelvic basement. Decide whether opening the door releases tamponade.",
+  "c": [
+   "Central",
+   "Flanks",
+   "Pelvis"
+  ],
+  "g": [
+   [
+    "I",
+    "Central major vessels",
+    "Expanding midline hematoma at trauma laparotomy",
+    "Central hematoma generally requires control and exploration at laparotomy."
+   ],
+   [
+    "II",
+    "Lateral perirenal",
+    "Contained left flank hematoma",
+    "Stable contained blunt lesions usually remain intact."
+   ],
+   [
+    "III",
+    "Pelvic",
+    "Low pelvic hematoma beside pelvic fracture",
+    "Avoid opening contained blunt pelvic hematoma. Stabilize pelvis and control bleeding."
+   ]
+  ],
+  "v": "Mechanism, expansion, pulsatility and known imaging matter. Penetrating injury often requires a different exploration strategy.",
+  "q": "Blunt pelvic fracture with contained zone III clot at laparotomy. Open the peritoneum over it?",
+  "a": "Generally preserve tamponade. Use stabilization, preperitoneal packing or embolization according to physiology and source.",
+  "x": "An expanding central hematoma changes the plan toward proximal control and exploration.",
+  "r": [
+   [
+    "Retroperitoneal Hematoma - StatPearls - NCBI Bookshelf",
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK558928/?report=reader"
+   ],
+   [
+    "Editor's Choice -- European Society for Vascular Surgery (ESVS) 2025 Clinical Practice Guidelines on the Management of Vascular Trauma - ScienceDirect",
+    "https://www.sciencedirect.com/science/article/pii/S1078588424013741"
+   ],
+   [
+    "Pelvic trauma: WSES classification and guidelines",
+    "https://link.springer.com/article/10.1186/s13017-017-0117-6"
+   ],
+   [
+    "Abdominal vascular injury",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5891707/"
+   ],
+   [
+    "Kidney and urinary trauma",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6886230/"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Scores & zones",
+  "art": 47,
+  "id": "retroperitoneal-zones",
+  "flip": "The hematoma is central and expanding.",
+  "decision": {
+   "title": "Which zone, which mechanism and is it expanding?",
+   "type": "E",
+   "paths": [
+    [
+     "Blunt hematoma at laparotomy",
+     "Central zone I usually warrants planned control and exploration. Preserve stable contained lateral perirenal zone II and pelvic zone III hematomas unless another finding demands intervention. Expansion, pulsatility or limb ischemia changes the assessment."
+    ],
+    [
+     "Penetrating trajectory",
+     "At laparotomy penetrating retroperitoneal hematomas more often warrant directed exploration after vascular control. Consider prior imaging, known isolated renal injury and precise trajectory. Do not unroof a contained retrohepatic hematoma blindly."
+    ]
+   ],
+   "q": "A stable blunt zone II hematoma becomes pulsatile and expands during laparotomy. Does the zone still protect it from exploration?",
+   "a": "No. Plan vascular control and investigate urgently. A quiet contained perirenal clot and an expanding vascular injury are different situations.",
+   "refs": [
+    [
+     "Abdominal vascular injury",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5891707/"
+    ],
+    [
+     "Kidney and urinary trauma",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6886230/"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Young–Burgess pelvis",
+  "t": "The book press",
+  "s": "Open a book, squeeze it sideways, slide one cover upward or combine forces.",
+  "c": [
+   "Open",
+   "Crush",
+   "Shear",
+   "Mixed"
+  ],
+  "g": [
+   [
+    "Anterior compression",
+    "Opening injury. I minor opening, II anterior sacroiliac failure with posterior hinge, III complete posterior disruption",
+    "Symphysis opens with anterior sacroiliac widening",
+    "Stabilize suspected unstable pelvis and assess bleeding."
+   ],
+   [
+    "Lateral compression",
+    "I sacral impaction, II iliac crescent fracture, III opposite side opens",
+    "Sided crush with crescent fracture",
+    "Evaluate posterior injury and avoid excessive compression."
+   ],
+   [
+    "Vertical shear",
+    "Hemipelvis migrates vertically",
+    "One hemipelvis moves upward after fall",
+    "Urgent stabilization and hemorrhage assessment."
+   ],
+   [
+    "Combined",
+    "Mixed force patterns",
+    "Multiple incompatible displacement vectors",
+    "Assess mechanical and circulatory instability separately."
+   ]
+  ],
+  "v": "Apply a pelvic binder over greater trochanters when indicated. Mechanism alone cannot localize the bleeding source.",
+  "q": "Compression on one side opens the opposite side. Which subtype?",
+  "a": "Lateral compression III, also called windswept pelvis.",
+  "x": "A crescent fracture without opposite opening suggests lateral compression II.",
+  "r": [
+   [
+    "Pelvic trauma: WSES classification and guidelines",
+    "https://link.springer.com/article/10.1186/s13017-017-0117-6"
+   ],
+   [
+    "Pelvic fracture stability",
+    "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG_Management_of_Abdominal_Trauma_in_Adults_2025-v2.pdf#page=115"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Pelvis & limbs",
+  "art": 48,
+  "id": "young-burgess-pelvis",
+  "flip": "Instead there is a crescent fracture with no opposite opening.",
+  "decision": {
+   "title": "Does the fracture pattern explain the shock?",
+   "type": "E",
+   "paths": [
+    [
+     "Suspected unstable ring with hemorrhage",
+     "Resuscitate, place a pelvic binder at the greater trochanters when indicated and rapidly evaluate other sources. Avoid repeated pelvic manipulation. Assess compression carefully in an internally rotated pattern."
+    ],
+    [
+     "After initial stabilization",
+     "Ongoing shock may require rapid pelvic stabilization and preperitoneal packing. Arterial extravasation favors angiography and embolization if feasible. The pattern alone cannot choose between them."
+    ]
+   ],
+   "q": "An open-book pelvis is bound correctly but the patient remains in shock with convincing intraperitoneal bleeding. Go straight to isolated pelvic embolization?",
+   "a": "No. Address the abdominal hemorrhage urgently, usually by laparotomy, while coordinating pelvic control. More than one compartment can bleed.",
+   "refs": [
+    [
+     "Pelvic trauma management",
+     "https://link.springer.com/article/10.1186/s13017-017-0117-6"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Tile pelvic stability",
+  "t": "The door hinge",
+  "s": "Swing a door on intact hinges, loosen rotation, then lift it off the frame.",
+  "c": [
+   "Stable",
+   "Spins",
+   "Slides"
+  ],
+  "g": [
+   [
+    "A",
+    "Stable ring",
+    "Stable isolated pelvic avulsion",
+    "Analgesia and mobilization as appropriate."
+   ],
+   [
+    "B",
+    "Rotationally unstable but vertically stable",
+    "Opens like a book without vertical motion",
+    "Specialist stabilization assessment."
+   ],
+   [
+    "C",
+    "Rotationally and vertically unstable",
+    "Posterior arch completely disrupted with cranial displacement",
+    "Urgent stabilization planning and bleeding control."
+   ]
+  ],
+  "v": "Mechanical stability does not guarantee circulatory stability. Reassess for extra-pelvic hemorrhage.",
+  "q": "Open-book pelvis with preserved vertical stability. Class?",
+  "a": "B. Rotation is lost but the vertical restraint remains.",
+  "x": "Cranial migration with complete instability suggests C.",
+  "r": [
+   [
+    "Pelvic fracture stability",
+    "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG_Management_of_Abdominal_Trauma_in_Adults_2025-v2.pdf#page=115"
+   ],
+   [
+    "Pelvic trauma: WSES classification and guidelines",
+    "https://link.springer.com/article/10.1186/s13017-017-0117-6"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Pelvis & limbs",
+  "art": 49,
+  "id": "tile-pelvic-stability",
+  "flip": "There is complete posterior disruption with cranial migration.",
+  "decision": {
+   "title": "Mechanical stability or circulatory stability?",
+   "type": "R",
+   "paths": [
+    [
+     "Ring unstable, circulation stable",
+     "A vertically and rotationally unstable type C injury needs specialist stabilization planning. Assess bleeding and associated injuries before definitive fixation."
+    ],
+    [
+     "Ring stable, circulation unstable",
+     "Resuscitate and look for thoracic, intraperitoneal, pelvic and external sources. A mechanically stable pattern does not exclude arterial bleeding. Match control to the source."
+    ]
+   ],
+   "q": "A patient with a type A pelvic fracture is hypotensive. Can you dismiss the shock because the ring is stable?",
+   "a": "No. Mechanical classification does not measure circulating volume. Evaluate all bleeding sites and act on physiology.",
+   "refs": [
+    [
+     "Pelvic trauma management",
+     "https://link.springer.com/article/10.1186/s13017-017-0117-6"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Pelvic trauma · WSES",
+  "t": "The book and the pulse",
+  "s": "Try to rotate the book, then slide it. If the pulse fails, close the book and control bleeding.",
+  "c": [
+   "Stable",
+   "Rotation",
+   "Vertical",
+   "Shock"
+  ],
+  "g": [
+   [
+    "I",
+    "Stable circulation and mechanically stable ring",
+    "Stable patient with minor lateral compression I",
+    "Observe and assess associated injury."
+   ],
+   [
+    "II",
+    "Stable circulation with major compression pattern",
+    "Stable patient with anterior compression II",
+    "Stabilize ring and evaluate arterial bleeding."
+   ],
+   [
+    "III",
+    "Stable circulation with vertical shear or combined mechanism",
+    "Normotensive patient with vertical shear",
+    "Plan mechanical fixation and hemorrhage surveillance."
+   ],
+   [
+    "IV",
+    "Hemodynamic instability regardless of pattern",
+    "Shock from pelvic hemorrhage after mild-looking fracture",
+    "Resuscitate, stabilize, exclude other sources and expedite packing or embolization as indicated."
+   ]
+  ],
+  "v": "World Society of Emergency Surgery (WSES). Preperitoneal packing addresses predominantly venous and bony bleeding. Embolization targets arterial bleeding.",
+  "q": "Stable pelvic fracture with arterial contrast extravasation. Is blood pressure alone reassuring?",
+  "a": "No. Promptly consider angiography and embolization.",
+  "x": "Persistent shock requires rapid source control, which may include packing and stabilization before angiography depending on resources.",
+  "r": [
+   [
+    "Pelvic trauma: WSES classification and guidelines",
+    "https://link.springer.com/article/10.1186/s13017-017-0117-6"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Pelvis & limbs",
+  "art": 50,
+  "id": "pelvic-trauma-wses",
+  "flip": "Pelvic hemorrhage is causing persistent shock.",
+  "decision": {
+   "title": "Which bleeding compartment needs control first?",
+   "type": "R",
+   "paths": [
+    [
+     "Persistent shock with likely pelvic source",
+     "Resuscitate and stabilize the ring. Exclude other major bleeding. Rapid preperitoneal packing with stabilization addresses venous and bony bleeding, especially if angiography would be delayed."
+    ],
+    [
+     "Arterial target",
+     "An arterial blush or ongoing pelvic hemorrhage after stabilization and packing warrants consideration of angiography and embolization. Available expertise, hybrid facilities and other bleeding determine sequence."
+    ]
+   ],
+   "q": "A binder and preperitoneal packing improve pressure but continued blood loss and a pelvic arterial blush persist. What complements packing?",
+   "a": "Pursue prompt angiography and embolization if feasible while reassessing all sources. Venous packing may leave an arterial lesion untreated.",
+   "refs": [
+    [
+     "Pelvic trauma management",
+     "https://link.springer.com/article/10.1186/s13017-017-0117-6"
+    ]
+   ],
+   "cue": "Packing targets pelvic veins and bone. Embolization targets arteries."
+  }
+ },
+ {
+  "n": "Gustilo–Anderson",
+  "t": "The missing coat",
+  "s": "A puncture becomes a tear, then the bone needs a coat. Check whether the artery also needs repair.",
+  "c": [
+   "Small",
+   "Larger",
+   "Cover A",
+   "Flap B",
+   "Artery C"
+  ],
+  "g": [
+   [
+    "I",
+    "Clean low-energy wound under 1 cm",
+    "Small clean puncture communicating with fracture",
+    "Prompt antibiotics, tetanus assessment and debridement."
+   ],
+   [
+    "II",
+    "Larger wound usually 1–10 cm without major soft-tissue damage",
+    "4 cm clean laceration with little crush",
+    "Antibiotics, debridement and fixation planning."
+   ],
+   [
+    "IIIA",
+    "Severe injury with adequate local bone coverage",
+    "High-energy open injury with viable coverage",
+    "Urgent orthopedic debridement and stabilization."
+   ],
+   [
+    "IIIB",
+    "Loss of cover with periosteal stripping requiring reconstruction",
+    "Exposed stripped tibia needing flap",
+    "Coordinate fixation and plastic surgical coverage."
+   ],
+   [
+    "IIIC",
+    "Arterial injury requiring repair",
+    "Open fracture with limb-threatening arterial disruption requiring repair",
+    "Emergency vascular and orthopedic coordination to restore flow."
+   ]
+  ],
+  "v": "Classify after adequate debridement. A tiny wound can hide major injury. Do not delay antibiotics for the final grade.",
+  "q": "A 2 cm wound overlies open tibia with popliteal artery disruption requiring repair. Grade II?",
+  "a": "IIIC. Arterial repair dominates skin length.",
+  "x": "Exposed denuded bone needing flap without arterial repair points to IIIB.",
+  "r": [
+   [
+    "Orthopaedic Trauma: Extremity Fractures, 26 Feb 2020",
+    "https://tccc.org.ua/files/downloads/orthopaedic-trauma-extremity-fractures-cpg-en.pdf#page=16"
+   ],
+   [
+    "Recommendations",
+    "https://www.nice.org.uk/guidance/ng37/chapter/recommendations"
+   ],
+   [
+    "Open fracture standards",
+    "https://www.boa.ac.uk/resource/boast-4-pdf.html"
+   ],
+   [
+    "Penetrating lower limb trauma",
+    "https://www.east.org/education-resources/practice-management-guidelines/details/penetrating-lower-extremity-arterial-trauma%2C-evaluation-and-management-of"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Pelvis & limbs",
+  "art": 51,
+  "id": "gustilo-anderson",
+  "flip": "An artery is intact but exposed bone requires a flap.",
+  "decision": {
+   "title": "Is the clock driven by blood supply or soft tissue?",
+   "type": "E",
+   "paths": [
+    [
+     "All open fractures",
+     "Give appropriate intravenous antibiotics promptly, ideally within an hour of injury, and assess tetanus protection. Dress, splint, document neurovascular findings and arrange debridement. Do not await final classification."
+    ],
+    [
+     "Arterial compromise or exposed bone",
+     "A threatened limb needs emergency coordinated reperfusion and debridement. A temporary shunt can restore flow before prolonged fixation. Exposed bone requiring flap coverage needs coordinated skeletal and plastic surgery planning even with intact pulses."
+    ]
+   ],
+   "q": "A tiny open tibial wound accompanies a cold foot and a popliteal transection. Wait for routine debridement and fixation?",
+   "a": "No. Give antibiotics while mobilizing emergency vascular and orthopedic care. An artery requiring repair defines IIIC even with a tiny skin wound.",
+   "refs": [
+    [
+     "Open fracture standards",
+     "https://www.boa.ac.uk/resource/boast-4-pdf.html"
+    ],
+    [
+     "Penetrating lower limb trauma",
+     "https://www.east.org/education-resources/practice-management-guidelines/details/penetrating-lower-extremity-arterial-trauma%2C-evaluation-and-management-of"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Mangled Extremity Severity Score",
+  "t": "The six-hour clock",
+  "s": "Put four hands on a clock. Only the ischemia hand doubles past six hours.",
+  "c": [
+   "Energy",
+   "Ischemia ×2 after 6 h",
+   "Shock",
+   "Age"
+  ],
+  "g": [
+   [
+    "Energy",
+    "Low to very high energy 1–4",
+    "Which term scores mechanism and soft tissue destruction",
+    "Debride and stabilize."
+   ],
+   [
+    "Ischemia",
+    "Reduced pulse with perfusion 1, pulseless plus sensory changes 2, cold insensate paralyzed 3. Double after 6 hours",
+    "Which component doubles after prolonged loss of flow",
+    "Restore flow without waiting for a threshold."
+   ],
+   [
+    "Shock",
+    "No hypotension 0, transient 1, persistent 2",
+    "Which item changes when hypotension persists",
+    "Resuscitate and control hemorrhage."
+   ],
+   [
+    "Age",
+    "Under 30 scores 0, 30–50 scores 1, over 50 scores 2",
+    "Which component contributes a point at 40 years",
+    "Use as context only."
+   ]
+  ],
+  "v": "Historical cutoff of 7 cannot independently decide amputation. Weigh patient condition, function and reconstructive options.",
+  "q": "Energy 2, ischemia 2 for seven hours, transient hypotension and age 40. Total?",
+  "a": "2 + 4 + 1 + 1 = 8. Double ischemia alone. Obtain multidisciplinary assessment.",
+  "x": "At four hours the same components total 6. Neither number mandates amputation.",
+  "r": [
+   [
+    "Mangled Extremity Severity Score (MESS) : Wheeless' Textbook of Orthopaedics",
+    "https://www.wheelessonline.com/bones/mangled-extremity-severity-score-mess/"
+   ],
+   [
+    "Recommendations",
+    "https://www.nice.org.uk/guidance/ng37/chapter/recommendations"
+   ],
+   [
+    "Limb salvage or amputation",
+    "https://www.aaos.org/globalassets/quality-and-practice-resources/limb-salvage/lsa_cpg.pdf"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Pelvis & limbs",
+  "art": 52,
+  "id": "mangled-extremity-severity-score",
+  "flip": "The duration is four hours.",
+  "decision": {
+   "title": "Can the patient survive salvage, and will the limb function?",
+   "type": "R",
+   "paths": [
+    [
+     "Potentially viable limb",
+     "Control hemorrhage, minimize ischemia and assess reconstructibility, muscle viability, nerve function and soft tissue. Coordinate vascular and orthopedic teams early."
+    ],
+    [
+     "Life-threatening or irreversible injury",
+     "Uncontrollable hemorrhage or an irreversibly nonviable limb may require amputation. Integrate patient condition and functional prospects. A numerical cutoff alone cannot mandate it."
+    ]
+   ],
+   "q": "A score of 8 accompanies a potentially reconstructible limb in a stable adult. Is primary amputation obligatory?",
+   "a": "No. The score summarizes risk. Urgent multidisciplinary assessment of viability, reperfusion and likely function drives the choice.",
+   "refs": [
+    [
+     "Limb salvage or amputation",
+     "https://www.aaos.org/globalassets/quality-and-practice-resources/limb-salvage/lsa_cpg.pdf"
+    ],
+    [
+     "Recommendations",
+     "https://www.nice.org.uk/guidance/ng37/chapter/recommendations"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Burn depth",
+  "t": "The fading fingerprint",
+  "s": "Touch a red surface, see a wet blister, then a pale dry patch and finally leather. Deeper injury can hurt less.",
+  "c": [
+   "Red",
+   "Wet",
+   "Pale",
+   "Leather"
+  ],
+  "g": [
+   [
+    "Superficial",
+    "Epidermal, red and blanching",
+    "Dry sunburn without blister",
+    "Exclude from burn area calculation."
+   ],
+   [
+    "Superficial partial",
+    "Moist, blistered, painful and brisk blanching",
+    "Wet pink blister bed with brisk refill",
+    "Clean, dress, provide analgesia and reassess."
+   ],
+   [
+    "Deep partial",
+    "Pale or mottled with reduced blanching and sensation",
+    "Drier pale mottled wound with sluggish refill",
+    "Burn specialist evaluation for healing and graft needs."
+   ],
+   [
+    "Full thickness",
+    "Dry leathery, nonblanching, reduced pinprick sensation",
+    "Insensate waxy eschar",
+    "Urgent burn consultation and excision planning."
+   ]
+  ],
+  "v": "Check circumferential burns for evolving perfusion or chest restriction. Airway and inhalation injury come first.",
+  "q": "Circumferential full thickness forearm burn, worsening hand perfusion despite elevation. Next concern?",
+  "a": "Constricting eschar may require urgent escharotomy. Assess flow and involve burn surgery now.",
+  "x": "Persistent deep compartment hypertension after release may require fasciotomy.",
+  "r": [
+   [
+    "Burn Patient Referral Guidelines",
+    "https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral"
+   ],
+   [
+    "# Burn Surface Area Reference Guide",
+    "https://medicine.arizona.edu/sites/default/files/2025-08/Burn_1.1.2025_0.pdf#page=3"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Burns & cold",
+  "art": 53,
+  "id": "burn-depth",
+  "flip": "Deep compartment pressure remains high after releasing the eschar.",
+  "decision": {
+   "title": "Does location or constriction override burn size?",
+   "type": "E",
+   "paths": [
+    [
+     "Special site or airway risk",
+     "Deep partial or full-thickness burns of hands, feet, face, genitalia, perineum or major joints warrant immediate burn consultation and consideration of transfer. Suspected inhalation injury needs urgent airway assessment."
+    ],
+    [
+     "Circumferential restriction",
+     "Declining distal perfusion or chest restriction from rigid eschar may require urgent escharotomy. Persistent deeper compartment pressure after adequate release may require fasciotomy."
+    ]
+   ],
+   "q": "An isolated deep partial-thickness hand burn covers 1% of body surface. Does the small area eliminate the need for burn consultation?",
+   "a": "No. Depth and hand function justify immediate burn specialist consultation and consideration of transfer even at a small surface area.",
+   "refs": [
+    [
+     "Burn referral guidance",
+     "https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral"
+    ],
+    [
+     "Burn Patient Referral Guidelines",
+     "https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Burn area",
+  "t": "The nines jersey",
+  "s": "Draw an adult jersey with 9 on the helmet and each sleeve, 18 on each leg and each trunk side, 1 at the perineum.",
+  "c": [
+   "9 head or arm",
+   "18 trunk side or leg",
+   "1 perineum",
+   "Adjust for age"
+  ],
+  "g": [
+   [
+    "9%",
+    "Adult whole head and neck or one whole arm",
+    "One entire adult upper limb",
+    "Count partial and full thickness only."
+   ],
+   [
+    "18%",
+    "Whole leg, anterior trunk or posterior trunk",
+    "Entire anterior adult trunk",
+    "Use area with weight, age and clinical response to guide resuscitation."
+   ],
+   [
+    "1%",
+    "Perineum or approximate whole patient hand including digits for scattered burns",
+    "Adult perineum alone",
+    "Avoid counting the palm without fingers as a whole hand."
+   ],
+   [
+    "Lund–Browder",
+    "Age-adjusted regional chart",
+    "Best chart for toddler with proportionately larger head",
+    "Use age-specific head and leg proportions."
+   ]
+  ],
+  "v": "Total body surface area guides resuscitation and referral. Small burns in high-risk locations may still need specialist care.",
+  "q": "Entire adult arm and anterior trunk partial thickness plus superficial face redness. Area?",
+  "a": "9 + 18 = 27%. Exclude superficial erythema.",
+  "x": "For a young child use the age-adjusted Lund–Browder chart rather than adult proportions.",
+  "r": [
+   [
+    "Burn Patient Referral Guidelines",
+    "https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral"
+   ],
+   [
+    "# Burn Surface Area Reference Guide",
+    "https://medicine.arizona.edu/sites/default/files/2025-08/Burn_1.1.2025_0.pdf#page=3"
+   ],
+   [
+    "Adult burn resuscitation",
+    "https://pubmed.ncbi.nlm.nih.gov/38051821/"
+   ],
+   [
+    "Burn resuscitation summary",
+    "https://www.aafp.org/afp/2025/0800/practice-guidelines-resuscitation-patients-burns"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Burns & cold",
+  "art": 54,
+  "id": "burn-area",
+  "flip": "The burn involves a toddler.",
+  "decision": {
+   "title": "Referral threshold or resuscitation estimate?",
+   "type": "E",
+   "paths": [
+    [
+     "Referral",
+     "Count partial and full-thickness burns. Partial thickness involving at least 10% of total body surface area warrants immediate burn consultation with consideration of transfer. Full-thickness burns and certain locations also qualify independently."
+    ],
+    [
+     "Adult burn shock resuscitation",
+     "For adults with burns of at least 20% total body surface area, the American Burn Association recommends starting from 2 mL × kg × percent burned over the first 24 hours from injury. Use balanced crystalloid and titrate to response and urine output. Pediatric and electrical protocols differ."
+    ]
+   ],
+   "q": "An 80 kg adult has 25% partial-thickness thermal burns. What is the initial 24-hour estimate under current American Burn Association guidance?",
+   "a": "2 × 80 × 25 = 4,000 mL. This is a starting estimate, not a fixed prescription. Account for time since injury and fluid already received. The classic Parkland formula uses a different coefficient.",
+   "refs": [
+    [
+     "Adult burn resuscitation",
+     "https://pubmed.ncbi.nlm.nih.gov/38051821/"
+    ],
+    [
+     "Burn referral guidance",
+     "https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral"
+    ],
+    [
+     "Burn resuscitation summary",
+     "https://www.aafp.org/afp/2025/0800/practice-guidelines-resuscitation-patients-burns"
+    ]
+   ],
+   "cue": "In adults, separate the threshold for calling the burn center from the threshold for starting a resuscitation formula."
+  }
+ },
+ {
+  "n": "Cauchy frostbite",
+  "t": "The climbing frost line",
+  "s": "After rewarming, trace blue color from the fingertip toward the hand.",
+  "c": [
+   "None",
+   "Tip",
+   "More proximal digit",
+   "Hand or foot"
+  ],
+  "g": [
+   [
+    "I",
+    "No initial cyanotic lesion",
+    "No cyanosis after rewarming",
+    "Protect and reassess."
+   ],
+   [
+    "II",
+    "Distal phalanx",
+    "Cyanosis limited to fingertip",
+    "Wound care and follow-up."
+   ],
+   [
+    "III",
+    "Middle or proximal phalanx",
+    "Blue reaches proximal finger",
+    "Urgent frostbite center evaluation."
+   ],
+   [
+    "IV",
+    "Beyond digit into hand or foot",
+    "Cyanosis over metacarpals",
+    "Time-critical reperfusion assessment at experienced center."
+   ]
+  ],
+  "v": "Classic four-tier Cauchy extent after warming. Other variants exist. Avoid thawing if refreezing is likely. Do not rub or use direct dry heat.",
+  "q": "Blue fingers to proximal phalanges after thawing. Wait for demarcation before seeking care?",
+  "a": "No. Severe injury may qualify for time-sensitive reperfusion treatment. Seek expert evaluation promptly.",
+  "x": "Definitive amputation usually waits for demarcation unless infection or another emergency intervenes.",
+  "r": [
+   [
+    "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Frostbite: 2024 Update",
+    "https://journals.sagepub.com/doi/full/10.1177/10806032231222359"
+   ],
+   [
+    "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Frostbite: 2024 Update",
+    "https://journals.sagepub.com/doi/pdf/10.1177/10806032231222359#page=3"
+   ],
+   [
+    "Frostbite treatment review",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13054576/"
+   ]
+  ],
+  "tag": "Companion",
+  "region": "Burns & cold",
+  "art": 55,
+  "id": "cauchy-frostbite",
+  "flip": "There is no infection or other surgical emergency. When should definitive amputation be considered?",
+  "decision": {
+   "title": "Can the tissue stay thawed, and how much time has passed?",
+   "type": "E",
+   "paths": [
+    [
+     "Before thawing",
+     "Treat serious hypothermia first. Protect the part and avoid thawing if refreezing is likely. Once safe, use rapid controlled water-bath rewarming at 37–39 °C with analgesia. Avoid rubbing or direct dry heat."
+    ],
+    [
+     "Deep ischemia after thawing",
+     "Contact a frostbite center immediately. Assess severe injuries for time-sensitive thrombolysis, generally within 24 hours of thawing, after screening bleeding risk. Intravenous iloprost may be considered for qualifying deep injuries up to 72 hours after rewarming under specialist protocols."
+    ]
+   ],
+   "q": "A patient presents 30 hours after thawing with deep digital ischemia. Has every opportunity for tissue salvage passed?",
+   "a": "No. Seek immediate specialist assessment for iloprost eligibility. Thrombolysis has a narrower window and significant bleeding risk. Do not wait for demarcation before referral.",
+   "refs": [
+    [
+     "Frostbite guidance",
+     "https://journals.sagepub.com/doi/full/10.1177/10806032231222359"
+    ],
+    [
+     "Frostbite treatment review",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC13054576/"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Spleen · WSES",
+  "t": "The pulse elevator",
+  "s": "Draw a spleen next to a monitor. Put stable anatomy on three floors. Shock takes the express elevator to floor four.",
+  "c": [
+   "Stable minor",
+   "Stable moderate",
+   "Stable severe",
+   "Unstable IV"
+  ],
+  "g": [
+   [
+    "I",
+    "Stable with I–II",
+    "Small capsular tear with sustained perfusion",
+    "Observe"
+   ],
+   [
+    "II",
+    "Stable with III",
+    "4 cm deep uncomplicated tear with sustained perfusion",
+    "Monitor and assess bleeding risk"
+   ],
+   [
+    "III",
+    "Stable with IV–V",
+    "Shattered spleen with sustained perfusion",
+    "Consider angiography and embolization"
+   ],
+   [
+    "IV",
+    "Unstable at any anatomic grade",
+    "Persistent shock attributable to this injury",
+    "Immediate resuscitation and operative source control as indicated."
+   ]
+  ],
+  "v": "World Society of Emergency Surgery (WSES), 2017. These classes use the anatomic definitions from that publication. Avoid substituting later revised organ labels without checking the lesion.",
+  "q": "Is a stable shattered spleen class IV?",
+  "a": "III while stable. It is anatomic grade V.",
+  "x": "Persistent instability makes the injury class IV regardless of anatomy.",
+  "r": [
+   [
+    "Splenic trauma: WSES classification and guidelines for adult and pediatric patients",
+    "https://link.springer.com/article/10.1186/s13017-017-0151-4"
+   ],
+   [
+    "World Society of Emergency Surgery · splenic follow-up, 2022",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9560023/"
+   ],
+   [
+    "Splenic trauma follow-up consensus",
+    "https://link.springer.com/article/10.1186/s13017-022-00457-5"
+   ]
+  ],
+  "tag": "World Society of Emergency Surgery",
+  "region": "WSES",
+  "art": 56,
+  "id": "spleen-wses",
+  "flip": "The patient becomes persistently unstable.",
+  "decision": {
+   "title": "Which stable spleen merits an angiogram?",
+   "type": "R",
+   "paths": [
+    [
+     "Stable lower-risk lesion",
+     "Use observation and serial assessment for uncomplicated injuries. In stable adults, blush or a vascular lesion favors angiography. Transfusion needs or other risk factors lower the threshold in intermediate injuries."
+    ],
+    [
+     "Stable high grade or worsening circulation",
+     "For stable adults with high-grade injury, consider angiography and embolization even without blush. Persistent hemorrhagic shock requires operative hemorrhage control. Pediatric thresholds differ."
+    ]
+   ],
+   "q": "Two adults have class II splenic injuries. One needs early transfusion and is anticoagulated. Should both have identical observation plans?",
+   "a": "No. The higher-risk patient merits a lower threshold for angiography and possible embolization. Reassess whether stability is sustained.",
+   "refs": [
+    [
+     "Splenic trauma follow-up consensus",
+     "https://link.springer.com/article/10.1186/s13017-022-00457-5"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Liver · WSES",
+  "t": "The pulse elevator",
+  "s": "Put liver anatomy on three floors. Shock takes the express elevator to floor four.",
+  "c": [
+   "Stable minor",
+   "Stable moderate",
+   "Stable severe",
+   "Unstable IV"
+  ],
+  "g": [
+   [
+    "I",
+    "Stable with I–II",
+    "Shallow liver cut with sustained perfusion",
+    "Observe"
+   ],
+   [
+    "II",
+    "Stable with III",
+    "4 cm deep uncomplicated cut with sustained perfusion",
+    "Monitor and assess for arterial bleeding"
+   ],
+   [
+    "III",
+    "Stable with IV–V",
+    "60% of a lobe disrupted with sustained perfusion",
+    "Select monitored care with immediate rescue capability"
+   ],
+   [
+    "IV",
+    "Unstable at any anatomic grade",
+    "Persistent shock attributable to this injury",
+    "Immediate resuscitation and operative source control as indicated."
+   ]
+  ],
+  "v": "World Society of Emergency Surgery (WSES), 2020. These classes use the anatomic definitions from that publication. Avoid substituting later revised organ labels without checking the lesion.",
+  "q": "Major lobe disruption in a stable patient. Must the liver be packed?",
+  "a": "No. Monitored management can be appropriate with rapid access to intervention.",
+  "x": "Persistent instability makes the injury class IV regardless of anatomy.",
+  "r": [
+   [
+    "Liver trauma · 2020",
+    "https://doi.org/10.1186/s13017-020-00302-7"
+   ],
+   [
+    "Liver trauma management",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7106618/"
+   ]
+  ],
+  "tag": "World Society of Emergency Surgery",
+  "region": "WSES",
+  "art": 57,
+  "id": "liver-wses",
+  "flip": "The patient becomes persistently unstable.",
+  "decision": {
+   "title": "Is physiology stable, and is the source arterial?",
+   "type": "R",
+   "paths": [
+    [
+     "Sustained stability",
+     "Even severe anatomic injury may permit monitored nonoperative care with rapid rescue. Arterial extravasation may prompt embolization. A high class alone does not require resection."
+    ],
+    [
+     "Unstable despite resuscitation",
+     "Proceed to operative control for ongoing hepatic hemorrhage, usually with compression and packing. After stabilization, embolization can complement surgery for persistent arterial bleeding."
+    ]
+   ],
+   "q": "After damage-control packing a patient is stable but angiographic imaging shows persistent hepatic arterial bleeding. What can supplement packing?",
+   "a": "Selective arterial embolization can address a residual arterial source. Continued instability requires immediate surgical reassessment.",
+   "refs": [
+    [
+     "Liver trauma management",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7106618/"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Kidney · WSES",
+  "t": "The pulse elevator",
+  "s": "Put kidney anatomy on three floors. Shock takes the express elevator to floor four.",
+  "c": [
+   "Stable minor",
+   "Stable moderate",
+   "Stable severe",
+   "Unstable IV"
+  ],
+  "g": [
+   [
+    "I",
+    "Stable with I–II",
+    "Small subcapsular collection with sustained perfusion",
+    "Observe"
+   ],
+   [
+    "II",
+    "Stable with III or segmental vessel injury",
+    "Segmental vascular lesion with sustained perfusion",
+    "Assess vascular injury and monitor"
+   ],
+   [
+    "III",
+    "Stable with IV–V or main vessel dissection or occlusion",
+    "Main renal artery occlusion with sustained perfusion",
+    "Urgent urologic and vascular review"
+   ],
+   [
+    "IV",
+    "Unstable at any anatomic grade",
+    "Persistent shock attributable to this injury",
+    "Immediate resuscitation and operative source control as indicated."
+   ]
+  ],
+  "v": "World Society of Emergency Surgery (WSES), 2019. These classes use the anatomic definitions from that publication. Avoid substituting later revised organ labels without checking the lesion.",
+  "q": "A stable segmental vascular lesion versus a main artery occlusion?",
+  "a": "Segmental is II. Main vessel occlusion is III when stable.",
+  "x": "Persistent instability makes the injury class IV regardless of anatomy.",
+  "r": [
+   [
+    "Kidney and uro-trauma: WSES-AAST guidelines",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6886230/"
+   ]
+  ],
+  "tag": "World Society of Emergency Surgery",
+  "region": "WSES",
+  "art": 58,
+  "id": "kidney-wses",
+  "flip": "The patient becomes persistently unstable.",
+  "decision": {
+   "title": "Is the renal vessel leaking or occluded?",
+   "type": "E",
+   "paths": [
+    [
+     "Segmental arterial bleeding",
+     "Stable patients with active arterial leakage may benefit from selective embolization. Protect functioning parenchyma, particularly in a solitary kidney."
+    ],
+    [
+     "Main artery occlusion",
+     "Urgently assess ischemia time, opposite kidney and salvage potential. Selected early cases may permit endovascular revascularization at an experienced center. Embolization cannot restore inflow."
+    ]
+   ],
+   "q": "A solitary kidney abruptly loses perfusion after a main renal artery dissection. Is routine embolization the goal?",
+   "a": "No. Seek immediate vascular and urologic evaluation for potential reperfusion. The time window, anatomy and remaining function matter.",
+   "refs": [
+    [
+     "Kidney and urinary trauma",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6886230/"
+    ]
+   ]
+  }
+ },
+ {
+  "n": "Duodenum and pancreas · WSES",
+  "t": "The pulse elevator",
+  "s": "Put duodenum and pancreas anatomy on three floors. Shock takes the express elevator to floor four.",
+  "c": [
+   "Stable minor",
+   "Stable moderate",
+   "Stable severe",
+   "Unstable IV"
+  ],
+  "g": [
+   [
+    "I",
+    "Stable with pancreas I–II or duodenum I",
+    "Pancreatic bruise with intact duct with sustained perfusion",
+    "Assess for occult duct injury"
+   ],
+   [
+    "II",
+    "Stable with pancreas III or duodenum II",
+    "Distal pancreatic transection with sustained perfusion",
+    "Evaluate distal resection for duct transection"
+   ],
+   [
+    "III",
+    "Stable with pancreas IV–V or duodenum III–V",
+    "Destructive pancreatic head injury with sustained perfusion",
+    "Complex source control and specialist planning"
+   ],
+   [
+    "IV",
+    "Unstable at any anatomic grade",
+    "Persistent shock attributable to this injury",
+    "Immediate resuscitation and operative source control as indicated."
+   ]
+  ],
+  "v": "World Society of Emergency Surgery (WSES), 2019. These classes use the anatomic definitions from that publication. Avoid substituting later revised organ labels without checking the lesion.",
+  "q": "Is stable duodenal grade III the same class as stable pancreatic grade III?",
+  "a": "Duodenal III is class III. Pancreatic III is class II in the original mapping.",
+  "x": "Persistent instability makes the injury class IV regardless of anatomy.",
+  "r": [
+   [
+    "Duodenum, pancreas and biliary trauma · 2019",
+    "https://doi.org/10.1186/s13017-019-0278-6"
+   ],
+   [
+    "Duodenum, pancreas and biliary trauma",
+    "https://link.springer.com/article/10.1186/s13017-019-0278-6"
+   ]
+  ],
+  "tag": "World Society of Emergency Surgery",
+  "region": "WSES",
+  "art": 59,
+  "id": "duodenum-and-pancreas-wses",
+  "flip": "The patient becomes persistently unstable.",
+  "decision": {
+   "title": "Which organ put the patient in class II?",
+   "type": "E",
+   "paths": [
+    [
+     "Duodenum under the original classification",
+     "A stable multi-segment wall hematoma without perforation often receives bowel rest, decompression and surveillance. A full-thickness leak requires prompt source control and repair when feasible."
+    ],
+    [
+     "Pancreas under the original classification",
+     "A stable complete distal pancreatic duct transection typically favors distal pancreatectomy. Confirm duct anatomy rather than translating a newer grade directly into this older framework."
+    ]
+   ],
+   "q": "Both injuries are class II under the 2019 system. One patient has an intact duodenal hematoma and the other a complete distal pancreatic transection. Same treatment?",
+   "a": "No. Observe and decompress the intact duodenal hematoma when appropriate. The complete distal duct injury generally favors distal resection. The class alone cannot choose an operation.",
+   "refs": [
+    [
+     "Duodenum, pancreas and biliary trauma",
+     "https://link.springer.com/article/10.1186/s13017-019-0278-6"
+    ]
+   ]
+  }
+ }
+]
