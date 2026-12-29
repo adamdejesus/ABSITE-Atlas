@@ -127,15 +127,25 @@
     }
   ],
   "references": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9038818/"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9038818/",
+    "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/01/2022-incid-GB-polyp-recs-SRU.pdf",
+    "https://www.aasld.org/sites/default/files/2023-01/Hepatology%20-%202022%20-%20Bowlus%20-%20AASLD%20practice%20guidance%20on%20primary%20sclerosing%20cholangitis%20and%20cholangiocarcinoma.pdf",
+    "https://pubmed.ncbi.nlm.nih.gov/32421183/"
   ],
   "related": [
     "1-gallbladder"
   ],
   "parent": null,
   "video": "",
-  "reviewed": "2026-12-22",
+  "reviewed": "2026-12-29",
   "note": "Educational memory aid for the 2022 European joint guideline, not a universal treatment rule or patient-specific recommendation. Distinguish true polyps from definite pseudopolyps; consider symptoms and surgical suitability. Independent clinical editorial review remains outstanding.",
   "visual_status": "Owner-approved original stick-figure whiteboard illustration, locally hosted in lossless WebP.",
-  "source_status": "Medical thresholds and surveillance details verified against Foley et al., European Radiology (2022), DOI 10.1007/s00330-021-08384-w."
+  "source_status": "Medical thresholds and surveillance details verified against Foley et al., European Radiology (2022), DOI 10.1007/s00330-021-08384-w.",
+  "clinicalBackground": "## Start with the ultrasound\nA polyp is a shape on imaging. It does not tell you the histology. Many small lesions are benign cholesterol deposits. A true adenoma is a neoplastic lesion with malignant potential. Size and attachment help estimate risk when ultrasound cannot distinguish the two.\n**Before using PASS**, check whether the lesion stays attached when the patient changes position. A mobile, shadowing focus favors a stone. A clear comet-tail artifact suggests a pseudopolyp such as focal adenomyomatosis. A definite pseudopolyp falls outside this surveillance pathway. A large infiltrating mass needs evaluation for suspected cancer. If there are several polyps, use the largest diameter.\n## Keep the polyp at 7 mm. Change one clue.\nUse the 2022 European pathway for these examples. Assume an asymptomatic patient who is fit for surgery and would accept it.\n@T|Ultrasound and history|Decision|Why\n7 mm, thin stalk, age 60, no other risks|Ultrasound at 6, 12 and 24 months|The age cutoff is over 60.\nSame lesion at age 61|Offer cholecystectomy|One PASS factor changes the decision.\nSame patient at 60, now a sessile lesion|Offer cholecystectomy|A broad base counts even without wall thickening.\nSame patient at 60, sessile lesion measuring 5 mm|Ultrasound at 6, 12 and 24 months|Risk moves this smaller lesion to surveillance.\n@end\n**PASS is a yes-or-no check.** Primary sclerosing cholangitis, Asian ethnicity, sessile morphology (including focal wall thickening over 4 mm), or age over 60 qualifies. Two risk factors do not move a 5 mm lesion up two steps. At 10 mm or more the European guideline recommends cholecystectomy regardless of PASS.\n## Growth changes the question\n**6 → 8 mm in one year.** Recheck the current size, attachment and risk factors. Growth of at least 2 mm within two years prompts reassessment. In a large 20-year cohort, small polyps commonly grew by this amount. Growth alone does not establish malignancy. Discuss uncertain cases with a multidisciplinary team.\n**8 → 10 mm in one year.** The change is also 2 mm, but the lesion has reached the European operative threshold. The final diameter changes the recommendation.\n**Stable or gone?** Stop after two years without growth. If the lesion disappears, surveillance can end at that scan.\n## When the clinical context changes\n**Pain with a small polyp.** Polyps themselves rarely explain biliary pain. Look for stones and other causes. If symptoms plausibly arise from the gallbladder and no alternative explanation emerges, discuss cholecystectomy and the possibility that symptoms will persist.\n**An uncertain scan.** Transabdominal ultrasound is first line. Selected difficult cases may benefit from endoscopic or contrast-enhanced ultrasound at an experienced center, especially when clarification would change the operative decision.\n## Why a radiology report may give a different answer\n**Incidental 7 mm polyp on a thin stalk, no other risks.** The European algorithm follows it. The 2022 Society of Radiologists in Ultrasound (SRU) consensus classifies a clearly thin-stalked lesion as extremely low risk and recommends no follow-up through 9 mm in its eligible population. A sessile lesion belongs to a different SRU category.\n**7 mm polyp with PSC.** European PASS favors cholecystectomy. The AASLD guidance specific to primary sclerosing cholangitis allows ultrasound every six months for polyps up to and including 8 mm. Above 8 mm, consider cholecystectomy, preferably at an experienced center if liver disease is advanced. Weigh cancer risk against operative risk.\n**Teach it back.** Why can two 7 mm lesions get different plans? Name the guideline, describe the attachment, check patient risk factors and compare with prior imaging.",
+  "readingLabels": [
+    "European joint guidance · PASS thresholds and surveillance",
+    "SRU consensus · Ultrasound morphology and follow-up",
+    "AASLD guidance · Gallbladder polyps in PSC",
+    "Szpakowski & Tucker · Growth and cancer in a 20-year cohort"
+  ]
 }
