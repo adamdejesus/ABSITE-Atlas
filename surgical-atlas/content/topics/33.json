@@ -1,9 +1,9 @@
 {
   "id": "33",
-  "title": "Parathyroid",
+  "title": "Parathyroid locations — Thyroid Apartments",
   "cat": "Endocrine",
-  "cue": "RLN × inferior thyroid artery",
-  "body": "## Original mnemonic — board transcription / reading\nS / I — superior / inferior; M / L — medial / lateral.\nSPT upper lateral; IPT lower medial in the drawn quadrant schematic.\n## Teaching explanation and clinical distinctions\nOriginal diagram: RLN vertical, inferior thyroid artery horizontal; superior PT superolateral and inferior PT inferomedial as a teaching schematic. More reliable surgical relationship: superior gland posterior/dorsal to RLN plane, inferior gland anterior/ventral. Superior arises fourth pharyngeal pouch; inferior third with thymus, migrates farther, more variable. Inferior thyroid artery is a key landmark and commonly provides blood supply. Gland location varies; not a fixed quadrant rule.",
+  "cue": "My PAL on FOUR takes a TRIP. THREE AIMs up with a T-shaped grip. Chin up, chest out!",
+  "body": "## Original mnemonic — board transcription / reading\nS / I — superior / inferior; M / L — medial / lateral.\nSPT upper lateral; IPT lower medial in the drawn quadrant schematic.\n## Teaching explanation and clinical distinctions\nOriginal diagram: RLN vertical, inferior thyroid artery horizontal; superior PT superolateral and inferior PT inferomedial as a teaching schematic. More reliable surgical relationship: superior gland posterior/dorsal to RLN plane, inferior gland anterior/ventral. Superior arises fourth pharyngeal pouch; inferior third with thymus, migrates farther, more variable. Inferior thyroid artery is a key landmark and commonly provides blood supply. Gland location varies; not a fixed quadrant rule.\n## Draw the cross\nDraw the right thyroid lobe from the front. Run the recurrent laryngeal nerve (RLN) vertically and the inferior thyroid artery (ITA) horizontally.\nThe nerve divides the rooms. The artery divides the floors.\nThe patient’s right is on your left. The midline is to your right. Front and back are depth, so the cross alone cannot show them. The diagram simplifies the course of both structures.\n## Meet the fourth-floor PAL\nAdd a big belly marked S, a window facing the city and a fridge at the back. Place the belly above the artery and toward the outer wall.\nMy PAL on four goes to the back for a sandwich.\nThe window faces laterally, the floor is above the ITA, and the back fridge cues posterior to the RLN plane. Four is the fourth pharyngeal pouch. The belly represents the superior gland.\n## Follow the sandwich\nAdd TRIP beside PAL. Point from the sandwich to the food passage, then trace it toward the back of the chest.\nFour follows food. My PAL takes a TRIP.\nTracheoesophageal groove, retroesophageal, intrathyroidal, posterior mediastinum. Inside the thyroid is the exception. Either gland may be embedded there. Beside the esophagus is another possible superior site.\n## Meet the third-floor tenant\nDraw the skinny tenant up front, below the artery and toward the midline. Put the gland on the heavy T-anchor.\nThree AIMs to lift the T. Chin up, chest out!\nThe inferior parathyroid develops alongside the thymus and travels farther during descent. AIM means anterior to the RLN plane, inferior to the ITA and medial to the RLN in this typical view.\n## Trace the three Ts\nAdd the tiny thyroid, connecting band and thymus at the bottom. Trace the anchor rope down from the chin.\nChin to chest, three Ts in between.\nThyroid, thyrothymic ligament, thymus. A gland that stops high can lie near the angle of the mandible. A gland that accompanies the thymus farther can reach the anterior mediastinum. The thyroid is a possible hiding site, not a normal waypoint inside the gland.\n## Teach the whole building\nFinish both lists. Trace PAL and AIM, then cover the board and redraw it from the cross in 60 seconds.\nMy PAL on FOUR takes a TRIP. THREE AIMs up with a T-shaped grip. Chin up, chest out!\nA descended superior adenoma. It can drop below an inferior gland while its pedicle stays posterior to the nerve. Height alone is misleading. Use the whole pattern.",
   "qa": [
     {
       "question": "Superior parathyroid embryology?",
@@ -29,9 +29,130 @@
       "question": "Which migrates farther?",
       "answer": "Inferior, more variable.",
       "key": "4"
+    },
+    {
+      "key": "apt-recall-1",
+      "question": "What do the two axes represent?",
+      "answer": "Vertical RLN and horizontal ITA. The crossing is a reference point."
+    },
+    {
+      "key": "apt-recall-2",
+      "question": "On this right-lobe view, what does the city window tell you?",
+      "answer": "The outside wall is lateral, on the viewer’s left. The midline is to the viewer’s right."
+    },
+    {
+      "key": "apt-recall-3",
+      "question": "What does the refrigerator at the back of the apartment encode?",
+      "answer": "The superior gland usually lies posterior to the RLN plane."
+    },
+    {
+      "key": "apt-recall-4",
+      "question": "Decode PAL and name the structure each letter refers to.",
+      "answer": "Posterior to the RLN plane, above the ITA, lateral to the RLN in the usual teaching view."
+    },
+    {
+      "key": "apt-recall-5",
+      "question": "What does “Four follows food” make you look for?",
+      "answer": "A fourth-pouch superior gland near the tracheoesophageal groove, beside or behind the esophagus, or in the posterior mediastinum."
+    },
+    {
+      "key": "apt-recall-6",
+      "question": "Expand TRIP. Which letter can apply to either tenant?",
+      "answer": "Tracheoesophageal groove, retroesophageal, intrathyroidal, posterior mediastinum. I applies to either."
+    },
+    {
+      "key": "apt-recall-7",
+      "question": "What is missing if you erase the T-anchor beneath the third-floor tenant?",
+      "answer": "The thymus. It shares the third pouch with the inferior gland and explains its longer migration."
+    },
+    {
+      "key": "apt-recall-8",
+      "question": "Decode AIM using the two axes.",
+      "answer": "Anterior to the RLN plane, inferior to the ITA and medial to the RLN in this view."
+    },
+    {
+      "key": "apt-recall-9",
+      "question": "From chin to chest, name both extremes and the three Ts in anatomical order.",
+      "answer": "Submandibular region, thyroid, thyrothymic ligament, thymus, anterior mediastinum. These are possible locations."
+    },
+    {
+      "key": "apt-recall-10",
+      "question": "What happens to the depth cue when the fourth-floor tenant drops below the third?",
+      "answer": "A descended superior adenoma can still have a pedicle posterior to the RLN. The number reflects origin, not final height."
+    },
+    {
+      "key": "apt-case-1",
+      "question": "During right neck exploration a surgeon identifies the crossing of the RLN and ITA. Where is a normally positioned superior parathyroid most likely to lie? A. At the thoracic inlet anterior to the nerve  B. About 1 cm above the crossing, deep to the nerve plane  C. At the carotid bifurcation  D. Below the lower pole within thymic fat",
+      "answer": "B. About 1 cm above the crossing, deep to the nerve plane. The usual superior search area is near the cricothyroid junction. The thymic track fits an inferior gland better."
+    },
+    {
+      "key": "apt-case-2",
+      "question": "A patient has a paraesophageal adenoma below the lower thyroid pole. Its pedicle lies posterior to the RLN. Which origin best explains this? A. Inferior gland accompanying the thymus  B. Ectopic cervical thymus  C. Descended superior gland  D. Thyroglossal duct remnant",
+      "answer": "C. Descended superior gland. A superior adenoma can descend in a posterior plane. The low position alone would misclassify it."
+    },
+    {
+      "key": "apt-case-3",
+      "question": "Imaging shows a hyperfunctioning gland within anterior mediastinal thymic tissue. Which embryologic origin is most likely? A. Dorsal wing of pouch III  B. Ventral wing of pouch III  C. Dorsal wing of pouch IV  D. Second pharyngeal cleft",
+      "answer": "A. Dorsal wing of pouch III. The inferior gland arises dorsally in pouch III. The ventral wing gives rise to its traveling companion, the thymus."
+    },
+    {
+      "key": "apt-case-4",
+      "question": "A left inferior gland is absent at the lower pole. Imaging shows a small candidate along the band joining thyroid and cervical thymus. Which structure contains it? A. Berry ligament  B. Carotid sheath  C. Tracheoesophageal groove  D. Thyrothymic ligament",
+      "answer": "D. Thyrothymic ligament. The band marks the thymic descent pathway. Berry ligament instead anchors the thyroid to the airway."
+    },
+    {
+      "key": "apt-case-5",
+      "question": "Three glands were documented at prior surgery, including both superior glands. A convincing parathyroid focus lies high near the mandibular angle. Which mechanism fits best? A. Excess descent of a superior gland  B. Arrested descent of a third-pouch gland  C. Migration along the posterior esophagus  D. Failure of the thyroid isthmus to form",
+      "answer": "B. Arrested descent of a third-pouch gland. An inferior gland can remain high along its developmental route. Its name does not require a low final location."
+    },
+    {
+      "key": "apt-case-6",
+      "question": "An exploration identifies both inferior glands and one superior gland. A scan localizes a focus behind the esophagus. Which gland is most likely missing? A. A third-pouch gland  B. A second thymic remnant  C. A fourth-pouch gland  D. An inferior gland in the thyrothymic ligament",
+      "answer": "C. A fourth-pouch gland. The remaining superior gland fits the retroesophageal position and the operative inventory."
+    },
+    {
+      "key": "apt-case-7",
+      "question": "A small focus entirely inside a thyroid lobe is confirmed to be parathyroid tissue. What can be concluded about pouch of origin from that location alone? A. Either III or IV remains possible  B. Only III is possible  C. Only IV is possible  D. It must be a fifth gland",
+      "answer": "A. Either III or IV remains possible. Both superior and inferior intrathyroidal glands have been reported. Ectopia describes location, not gland count."
+    },
+    {
+      "key": "apt-case-8",
+      "question": "A patient with persistent primary hyperparathyroidism has a focus deep in the posterior superior mediastinum alongside the esophagus. Which finding favors a superior origin? A. A stalk entering the cervical thymus  B. A lesion superficial to the RLN  C. A gland in the anterior thymic tongue  D. A pedicle dorsal to the RLN plane",
+      "answer": "D. A pedicle dorsal to the RLN plane. The posterior course and deep pedicle favor a descended superior gland. Thymic associations favor inferior origin."
+    },
+    {
+      "key": "apt-case-9",
+      "question": "An enlarged parathyroid sits lower than expected. Its relationship to the ITA differs from a textbook drawing. Which observation is most helpful for distinguishing its origin? A. Distance from the skin  B. Pedicle depth relative to the RLN together with neighboring structures  C. Size of the gland  D. Whether it is yellow or brown",
+      "answer": "B. Pedicle depth relative to the RLN together with neighboring structures. Nerve depth and the migration pathway help when enlargement distorts height. A single arterial branch cannot reliably assign origin."
+    },
+    {
+      "key": "apt-case-10",
+      "question": "A patient has repeatedly elevated calcium with an inappropriately elevated PTH and confirmed primary hyperparathyroidism. Surgery is indicated, but ultrasound and sestamibi are nonlocalizing. What is the best interpretation? A. Imaging excludes the biochemical diagnosis  B. Only an intrathyroidal adenoma is possible  C. The patient remains a surgical candidate and needs an experienced localization and exploration plan  D. Both superior glands must be normal",
+      "answer": "C. The patient remains a surgical candidate and needs an experienced localization and exploration plan. Localization helps plan surgery. Negative imaging does not overturn a biochemical diagnosis or independently rule out surgery."
+    },
+    {
+      "key": "apt-case-11",
+      "question": "During thyroid lobectomy, a normal gland lies on the thyroid capsule with a fine vascular pedicle. What best protects its function? A. Preserve it in situ with its blood supply when feasible  B. Divide the pedicle to confirm its identity  C. Remove it because of its proximity to the thyroid  D. Biopsy every normal gland",
+      "answer": "A. Preserve it in situ with its blood supply when feasible. An anatomically intact gland can still become ischemic. Preserving perfusion matters as much as recognizing the tissue."
+    },
+    {
+      "key": "apt-case-12",
+      "question": "A surgeon sees a normal lower-pole gland anterior to the RLN. Why is its position more variable than that of the superior gland? A. It develops inside the thyroid  B. It originates in the fourth pouch  C. The RLN pulls it downward  D. It migrates farther with the thymus",
+      "answer": "D. It migrates farther with the thymus. Third-pouch derivatives travel together before separation. Variation in descent accounts for many high and low sites."
+    },
+    {
+      "key": "apt-case-13",
+      "question": "A report describes a candidate lateral to the RLN on a frontal reconstruction. What additional information is needed before calling it posterior? A. Whether the patient faces the observer  B. Its depth relative to the nerve plane  C. The diameter of the ITA  D. The number of thyroid nodules",
+      "answer": "B. Its depth relative to the nerve plane. Lateral describes distance from midline. Posterior describes depth. A frontal grid cannot establish both by itself."
+    },
+    {
+      "key": "apt-case-14",
+      "question": "A series identified 10 esophagus-related sites among 14 ectopic superior glands. Which conclusion follows? A. Seven in ten patients with hyperparathyroidism have a retroesophageal gland  B. The remaining four glands were inferior  C. About 71% of this selected superior subgroup had an esophagus-related location  D. An ectopic superior gland is always in the tracheoesophageal groove",
+      "answer": "C. About 71% of this selected superior subgroup had an esophagus-related location. The denominator is 14 ectopic superior glands. The grouped sites include the groove, retroesophageal and paraesophageal locations."
     }
   ],
   "photos": [
+    "thyroid-apartments.png",
     "IMG_1426.jpeg"
   ],
   "related": [
@@ -39,25 +160,53 @@
   ],
   "note": "Quadrant schematic is an aid; anterior/posterior relationship to RLN is more dependable.",
   "parent": null,
-  "reviewed": "2026-12-06",
+  "reviewed": "2026-12-30",
   "video": "",
-  "references": [],
+  "references": [
+    "https://www.vumc.org/global-surgical-atlas/sites/default/files/public_files/PDF/Neck%20Exploration%20and%20Subtotal%20Parathyroidectomy%20.pdf",
+    "https://www.ncbi.nlm.nih.gov/books/NBK557724/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8067482/",
+    "https://iowaprotocols.medicine.uiowa.edu/protocols/parathyroidectomy",
+    "https://pubmed.ncbi.nlm.nih.gov/16490559/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6394670/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8263421/",
+    "https://pubmed.ncbi.nlm.nih.gov/27532368/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/"
+  ],
   "chat_position": 33,
   "original_cue_text": "S / I — superior / inferior; M / L — medial / lateral.\nSPT upper lateral; IPT lower medial in the drawn quadrant schematic.",
-  "source_status": "Reconstructed from original uploaded board + prior Atlas teaching notes; earlier assistant response not available verbatim.",
+  "source_status": "Thyroid Apartments with the original sketch retained in source images.",
   "primaryRows": [
     {
-      "cue": "Superior",
-      "meaning": "Typically posterior to RLN plane"
+      "cue": "4 · PAL",
+      "meaning": "Posterior to the RLN plane, above the ITA, lateral to the RLN."
     },
     {
-      "cue": "Inferior",
-      "meaning": "Typically anterior to RLN plane"
+      "cue": "TRIP",
+      "meaning": "Tracheoesophageal groove, retroesophageal, intrathyroidal, posterior mediastinum."
     },
     {
-      "cue": "Quadrant",
-      "meaning": "Superior-lateral / inferior-medial schematic; variable anatomy"
+      "cue": "3 · AIM",
+      "meaning": "Anterior to the RLN plane, inferior to the ITA, medial to the RLN."
+    },
+    {
+      "cue": "Chin → three Ts → chest",
+      "meaning": "Submandibular, thyroid, thyrothymic ligament, thymus, anterior mediastinum."
     }
   ],
-  "visual_status": "Reconstructed study visual based on this chat and source notes; not a pixel-identical export."
+  "visual_status": "Original approved whiteboard illustration",
+  "primaryImage": "thyroid-apartments.png",
+  "primaryImageCaption": "Right lobe, viewed from the front. RLN vertical, ITA horizontal. The back fridge cues depth.",
+  "readingLabels": [
+    "Neck exploration and subtotal parathyroidectomy",
+    "Embryology, Pharyngeal Pouch",
+    "Preoperative Localization for Primary Hyperparathyroidism",
+    "Parathyroidectomy",
+    "Incidence and location of ectopic abnormal parathyroid glands",
+    "The prevalence and anatomy of parathyroid glands",
+    "Practice guidelines for parathyroid imaging",
+    "Guidelines for definitive management of primary hyperparathyroidism",
+    "Adult differentiated thyroid cancer guidelines"
+  ],
+  "clinicalBackground": "## Why does three end up below four?\nThe numbers identify pharyngeal pouches. The dorsal wing of pouch IV gives rise to the superior parathyroid. Its shorter journey usually leaves it on the back of the thyroid near the cricothyroid joint. The inferior gland comes from the dorsal wing of pouch III. Its ventral neighbor becomes thymic epithelium. The two descend together before separating. Picture the T-anchor pulling the third-floor tenant past his upstairs neighbor. [2] [3]\n## Three directions on a flat board\nSide. Imagine facing the patient’s right thyroid lobe. The city window is lateral. The isthmus points medially. Mirror these screen directions for the other side.\nHeight. Start at the RLN–ITA crossing. The usual superior search area centers roughly 1 cm above it. The inferior gland more often sits near the lower pole. The artery can branch and its relationship to the nerve varies. The lines in this sketch do not predict a particular patient’s vascular anatomy. [1] [3]\nDepth. Imagine walking to the back fridge or standing at the front of the apartment. The superior pedicle usually lies dorsal to the nerve plane, the inferior gland ventral. The familiar lateral and medial associations are tendencies in the operative view. Retraction and enlargement can change that view. Depth and neighboring structures help resolve a mismatch. [1] [4]\n## When a gland goes missing\nFour follows food. The tracheoesophageal groove lies between the airway and esophagus. Paraesophageal means beside the esophagus and retroesophageal means behind it. A superior adenoma can descend along these planes into the posterior mediastinum while remaining behind the nerve. A low lesion can therefore be the upstairs tenant. The I in TRIP is a separate possibility, an intrathyroidal gland. [4] [5]\nThree travels with T. The board lists three Ts. For a top-to-bottom mental sweep, follow the small sketch beneath the lobe. Start under the jaw, consider a gland embedded in the thyroid, then trace the thyrothymic ligament to the thymus in the anterior mediastinum. These are possible sites. A gland does not normally travel through thyroid tissue. The thymus and anterior chest overlap anatomically. [3] [7]\nShared hiding places. Either origin can be intrathyroidal. A high undescended gland near the carotid bifurcation and a gland in the carotid sheath are distinct descriptions. The sheath alone does not establish origin. [5] [7]\n## What does “seven in ten” actually count?\nPhitayakorn and McHenry identified 37 patients with ectopic glands among 231 operations for hyperparathyroidism. These are counts within that selected subgroup. The rows follow frequency within each column. [5]\nOur food grouping combines groove, retroesophageal and paraesophageal sites (6 + 3 + 1 = 10/14). Our thymic grouping combines intrathymic, anterosuperior mediastinal and ligament sites (7 + 5 + 4 = 16/23). Both round to seven in ten. This memory aid depends on our grouping of one small series. The broader meta-analysis groups locations differently and includes other populations. [6]\n## From localization to the operating room\nCalcium and PTH testing establish the biochemical problem. Imaging helps plan the operation. Ultrasound and sestamibi imaging can be complementary. A negative scan does not exclude disease or preclude surgery in an appropriate candidate. A previously operated neck warrants careful review of old operative findings, pathology and localization with an experienced team. [7] [8]\nDuring thyroid surgery, preserving a gland includes protecting its blood supply, often from ITA branches. A drawing helps predict where tissue might be. It cannot establish vascular viability or prove a lesion’s origin. [1] [9]"
 }
