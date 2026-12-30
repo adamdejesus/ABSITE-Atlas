@@ -1,0 +1,185 @@
+{
+  "id": "johnson-ulcers",
+  "title": "Johnson gastric ulcers — One stomach, five types",
+  "cat": "GI / HPB",
+  "cue": "Two and three, acid spree. One and four, mucosa sore. Five is the V in AdVil.",
+  "body": "## 1. Find the two doors\nSketch one stomach. Mark the gastroesophageal junction at the entrance and the pylorus at the exit. Continue into the duodenal bulb.\n**In at the top, out through the stop.**\nWhich border connects the two doors by the shorter route? The lesser curvature. Its angular notch, the incisura, is the first landmark. The duodenal bulb lies beyond the pylorus.\n## 2. Follow the lesser curve\nPlace a blue 1 at the incisura and a blue 4 just below the gastroesophageal junction on the same curve.\n**One, the lesser son. Four, at the door.**\nIf both are on the lesser curvature, which clue separates them? Height. Type I is near the angular notch. Type IV sits high, close to the esophageal entrance. A high lesion can be difficult to include in a distal resection.\n## 3. Draw two twos and a ruler\nPut one red 2 in the body and another in the duodenal bulb. Measure back from the pylorus into the stomach and mark a red 3.\n**Two, body plus duo. Three, three before.**\nDoes a pair of gastric ulcers make a Type II? No. The pair spans two organs. Type II combines a gastric ulcer with a duodenal ulcer. For Type III, the 3 means within about 3 cm of the pylorus on the gastric side.\n## 4. Drop in the pill\nWrite AdVil on a pill and emphasize the V. Move the pill around the stomach in your mind.\n**Five, the V in AdVil.**\nWhat makes V different from the other four? Type V is defined by NSAID injury. It can occur anywhere in the stomach. The pill is movable because its position does not define the type.\n## 5. Pair the colors\nBracket II and III in red and I and IV in blue. Add the frequency bars from longest to shortest.\n**Two and three, acid spree. One and four, mucosa sore.**\nWhich type takes about half, and which two tie? I accounts for about half in the teaching series. II and III each account for about one fifth and are associated with higher acid output. I and IV typically have low or normal output. These are patterns, not diagnostic tests.\n## 6. Choose the operation\nAdd the surgical row. Circle the red pair for truncal vagotomy. Trace how far a resection must reach to include I versus IV.\n**Two and three? Vagotomy! Four? Reach the door.**\nBefore using this row, what must the stem establish? The question should concern elective treatment of a refractory benign ulcer. I generally calls for distal gastrectomy including the ulcer. II and III classically add truncal vagotomy to antrectomy. IV needs an approach tailored to its high location. V usually starts with withdrawal of the offending NSAID if possible and a PPI.",
+  "clinicalBackground": "## Start at the pylorus\nA scope reaches a crater 2 cm before crossing the pylorus. That makes the lesion prepyloric, or Type III. Move that crater 2 cm beyond the pylorus and it is duodenal. A duodenal ulcer alone has no gastric Johnson type. Add a gastric body ulcer and the combination becomes Type II. This is why the board uses two copies of the number 2 and one short ruler. [1]\n## Why the blue pair share a curve\nTrace the lesser curvature from the angular notch toward the esophagus. The notch marks Type I. The high lesser curve near the gastroesophageal junction marks Type IV. Both can ulcerate despite normal or low acid output. The phrase “mucosa sore” recalls impaired mucosal protection. It does not identify a single cause or replace testing for H. pylori. [1] [3]\n## What the frequency bars mean\nQuick Answers Surgery estimates I at 50%, II and III at 20% each, IV at 5–10% and V below 5%. The SAGES manual puts I closer to 60%. Memorize the most common type and the tie. The numbers are rounded teaching estimates from different clinical settings, so use anatomy and drug history to classify an individual ulcer. [2] [3]\n## Why add a vagotomy?\nFor an elective question about a medically refractory benign ulcer, ask what the operation must accomplish. Antrectomy removes much of the gastrin-producing tissue. Truncal vagotomy reduces vagal stimulation of acid secretion. Combining them addresses the classic high-acid pattern of II and III. Plan the resection to include the gastric ulcer, extending it if necessary. [3]\nFor Type I, distal gastrectomy generally removes the ulcer without routine vagotomy. For Type IV, the distance to the gastroesophageal junction drives the choice. A distal resection can leave the lesion behind. A subtotal gastrectomy extending high along the lesser curvature is one option. The exact operation depends on anatomy and the ability to preserve a safe junction. [3]\n## Before elective surgery\nMost uncomplicated ulcers begin with medical care. Evaluate a gastric ulcer for malignancy and obtain appropriate biopsies. Review NSAIDs and adherence, test for H. pylori and treat infection. For NSAID-associated disease, stop the culprit if possible and give acid suppression. NICE recommends eight weeks of a full-dose PPI or an H2 blocker in this setting. Persistent ulceration warrants reassessment for missed malignancy, ongoing ulcerogenic drugs, persistent infection or a rarer cause of hypersecretion. [3] [4]\nConfirm H. pylori eradication with a stool antigen test, urea breath test or appropriate biopsy-based test at least four weeks after antibiotics. Hold PPIs or potassium-competitive acid blockers for at least two weeks before testing to reduce false negatives. [5]\n## When the stem changes the answer\nRecurrent bleeding after successful endoscopic hemostasis usually calls for repeat therapeutic endoscopy after stabilization. If endoscopic therapy fails, transcatheter arterial embolization is an important next option where available. A free perforation with diffuse peritonitis requires urgent surgical source control alongside resuscitation and antibiotics. The elective surgery row cannot decide either emergency. [6] [7]",
+  "primaryImage": "johnson-ulcers.png",
+  "primaryImageCaption": "Modified Johnson classification · Blue marks I and IV. Red marks II and III. The purple pill can go anywhere.",
+  "photos": [
+    "johnson-ulcers.png"
+  ],
+  "references": [
+    "https://www.east.org/content/documents/2020_mis_course_handout_condensed.pdf#page=59",
+    "https://accesssurgery.mhmedical.com/content.aspx?bookid=853&sectionid=49662099",
+    "https://www.sages.org/wp-content/uploads/2020/01/The-SAGES-Manual-of-Foregut-Surgery.pdf#page=630",
+    "https://www.nice.org.uk/guidance/cg184/chapter/recommendations",
+    "https://gi.org/journals-publications/ebgi/schoenfeld_sep2024/",
+    "https://pubmed.ncbi.nlm.nih.gov/33929377/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6947898/"
+  ],
+  "readingLabels": [
+    "1. UT Southwestern / EAST — Modified Johnson classification, Table 50.2",
+    "2. Quick Answers Surgery, McGraw Hill — Gastric Ulcer",
+    "3. SAGES — The SAGES Manual of Foregut Surgery",
+    "4. NICE CG184 — Peptic ulcer disease, section 1.7",
+    "5. American College of Gastroenterology, 2024 — H. pylori treatment and proof of eradication",
+    "6. American College of Gastroenterology, 2021 — Upper gastrointestinal and ulcer bleeding",
+    "7. World Society of Emergency Surgery, 2020 — Perforated and bleeding peptic ulcer"
+  ],
+  "related": [
+    "h-pylori-therapy",
+    "1-stomach"
+  ],
+  "parent": null,
+  "video": "",
+  "reviewed": "2026-12-30",
+  "note": "The surgery row describes classic elective choices after medical failure and exclusion of cancer. Bleeding and perforation require separate decisions.",
+  "visual_status": "Single-stomach whiteboard based on the original handwritten sketch.",
+  "source_status": "See Read more for the numbered references.",
+  "primaryRows": [
+    {
+      "cue": "I · Lesser son",
+      "meaning": "Incisura on the lesser curve. Distal gastrectomy including the ulcer, without routine vagotomy."
+    },
+    {
+      "cue": "II · Body + duo",
+      "meaning": "Gastric and duodenal ulcers. Classic antrectomy with truncal vagotomy."
+    },
+    {
+      "cue": "III · Three before",
+      "meaning": "Within about 3 cm before the pylorus. Same acid-reducing operation as II."
+    },
+    {
+      "cue": "IV · At the door",
+      "meaning": "High lesser curve near the GE junction. Tailor resection to include the ulcer, sometimes with subtotal gastrectomy."
+    },
+    {
+      "cue": "V · AdVil",
+      "meaning": "NSAID injury anywhere in the stomach. Stop the NSAID when possible and give a PPI."
+    }
+  ],
+  "qa": [
+    {
+      "key": "recall-1",
+      "question": "Where does the lesser son sit?",
+      "answer": "Type I lies along the lesser curvature near the incisura angularis."
+    },
+    {
+      "key": "recall-2",
+      "question": "Why draw two separate 2s?",
+      "answer": "One marks a gastric ulcer and the other a duodenal ulcer. The combination is Type II."
+    },
+    {
+      "key": "recall-3",
+      "question": "Which side of the pylorus gets the 3?",
+      "answer": "The gastric side, within about 3 cm before the pylorus."
+    },
+    {
+      "key": "recall-4",
+      "question": "Which door is Type IV guarding?",
+      "answer": "The gastroesophageal junction, high on the lesser curvature."
+    },
+    {
+      "key": "recall-5",
+      "question": "Why can the AdVil pill move?",
+      "answer": "V is an NSAID-associated ulcer at any gastric site."
+    },
+    {
+      "key": "recall-6",
+      "question": "Which types make up the acid spree?",
+      "answer": "II and III are classically associated with higher secretion. I and IV tend to have low or normal secretion."
+    },
+    {
+      "key": "recall-7",
+      "question": "Which types tie in the frequency column?",
+      "answer": "II and III at roughly 20% each. I is most common, followed by the tied pair, then IV and V in this teaching estimate."
+    },
+    {
+      "key": "recall-8",
+      "question": "What does the classic II and III operation remove and divide?",
+      "answer": "Antrectomy removes the gastrin-producing antrum. Truncal vagotomy divides the vagal trunks to reduce acid stimulation. The gastric ulcer should be included in the resection."
+    },
+    {
+      "key": "recall-9",
+      "question": "Why can a routine distal resection miss a Type IV ulcer?",
+      "answer": "The ulcer is near the GE junction. The surgeon may need to extend the resection proximally to include it."
+    },
+    {
+      "key": "recall-10",
+      "question": "What two issues should you address even if a gastric ulcer looks benign?",
+      "answer": "Exclude malignancy with appropriate endoscopic assessment and biopsy, and test for H. pylori. Treat infection and confirm eradication."
+    },
+    {
+      "key": "case-1",
+      "question": "EGD shows a solitary ulcer at the incisura angularis. The duodenal bulb is normal and there is no NSAID exposure. Which type fits best?  A. Type IV  B. Type I  C. Type III  D. Type II",
+      "answer": "B. Type I. The incisura is the bend on the lesser curvature. Type IV shares the curve but lies much higher."
+    },
+    {
+      "key": "case-2",
+      "question": "An ulcer in the gastric body accompanies a second crater in the duodenal bulb. Which pattern is expected?  A. Type I with low output  B. Type III with high output  C. Type IV with normal output  D. Type II with higher acid output",
+      "answer": "D. Type II with higher acid output. The two organs define Type II. A gastric body ulcer by itself would not establish this pattern."
+    },
+    {
+      "key": "case-3",
+      "question": "A solitary benign ulcer is 18 mm proximal to the pyloric ring. No NSAID use is identified. Which type is this?  A. III  B. I  C. IV  D. II",
+      "answer": "A. III. 18 mm is 1.8 cm. The ulcer is on the gastric side within the prepyloric zone."
+    },
+    {
+      "key": "case-4",
+      "question": "A benign ulcer sits on the lesser curvature immediately distal to the gastroesophageal junction. Why might a conventional distal gastrectomy be inadequate?  A. A Type II ulcer requires a duodenectomy  B. Type III mandates esophagectomy  C. A Type IV ulcer could remain in the proximal stomach  D. All lesser-curve ulcers require total gastrectomy",
+      "answer": "C. A Type IV ulcer could remain in the proximal stomach. The high ulcer may lie above the usual resection line. Plan around the junction and the lesion."
+    },
+    {
+      "key": "case-5",
+      "question": "A patient taking daily naproxen has a nonbleeding gastric ulcer with benign biopsies and negative H. pylori testing. Naproxen can be discontinued. What is the best initial plan?  A. Truncal vagotomy alone  B. Stop naproxen and give a PPI  C. Antrectomy now  D. Continue naproxen without protection",
+      "answer": "B. Stop naproxen and give a PPI. Type V can occur anywhere. Removing the offending NSAID and allowing healing with acid suppression are first steps."
+    },
+    {
+      "key": "case-6",
+      "question": "An exam asks about the same frequency estimates shown on this board. Which pair accounts for roughly two fifths of ulcers together?  A. I and IV  B. IV and V  C. I and II  D. II and III",
+      "answer": "D. II and III. The two red types each account for about one fifth in this reference. The proportions are approximate."
+    },
+    {
+      "key": "case-7",
+      "question": "A biopsy-proven benign Type I ulcer persists despite appropriate treatment and an elective definitive resection is selected. What is the classic operation?  A. Distal gastrectomy including the ulcer without routine vagotomy  B. Vagotomy alone  C. Pyloroplasty alone  D. Proximal gastrectomy leaving the ulcer behind",
+      "answer": "A. Distal gastrectomy including the ulcer without routine vagotomy. Remove the lesion. Type I lacks the classic hypersecretory rationale for adding vagotomy."
+    },
+    {
+      "key": "case-8",
+      "question": "A patient has refractory prepyloric ulcer disease. Cancer has been excluded. Which classic operation addresses both antral gastrin production and vagal acid stimulation?  A. Pyloroplasty alone  B. Gastrojejunostomy alone  C. Antrectomy with truncal vagotomy  D. Isolated wedge excision",
+      "answer": "C. Antrectomy with truncal vagotomy. Type III belongs to the acid pair. Removing the antrum and dividing the vagal trunks address both stimuli."
+    },
+    {
+      "key": "case-9",
+      "question": "For a refractory Type II ulcer, the gastric crater is proximal to the planned antrectomy margin. Which principle guides the definitive operation?  A. Leave the crater because vagotomy treats all ulcers  B. Extend the planned gastric resection to include the crater when feasible  C. Resect the esophagus  D. Resect only the duodenal bulb",
+      "answer": "B. Extend the planned gastric resection to include the crater when feasible. The classic acid-reducing operation also needs to address the gastric lesion. A fixed antral margin can miss it."
+    },
+    {
+      "key": "case-10",
+      "question": "A patient has an isolated duodenal bulb ulcer with an entirely normal stomach. Which modified Johnson category applies?  A. Type II  B. Type III  C. Type I  D. None of these gastric ulcer categories",
+      "answer": "D. None of these gastric ulcer categories. The word duodenal alone is insufficient for II. Look for the second lesion in the stomach."
+    },
+    {
+      "key": "case-11",
+      "question": "A presumed benign gastric ulcer persists after adequate therapy. Weight loss continues. What should happen before planning a benign ulcer operation?  A. Repeat endoscopic evaluation with appropriate biopsies  B. Assume excess acid based on symptoms  C. Proceed directly to elective vagotomy  D. Reclassify as V based on duration",
+      "answer": "A. Repeat endoscopic evaluation with appropriate biopsies. Nonhealing and weight loss raise concern for missed malignancy. A location label does not establish benign disease."
+    },
+    {
+      "key": "case-12",
+      "question": "A patient completed H. pylori antibiotics yesterday and remains on a PPI. Which plan best confirms cure?  A. Serum antibody testing today  B. Breath testing tomorrow on the PPI  C. Stool antigen testing at least four weeks after antibiotics and two weeks off the PPI  D. No testing if the pain resolves",
+      "answer": "C. Stool antigen testing at least four weeks after antibiotics and two weeks off the PPI. Testing too soon or during potent acid suppression can give false negatives. Antibodies may persist after cure."
+    },
+    {
+      "key": "case-13",
+      "question": "A patient has recurrent overt bleeding after initially successful endoscopic treatment of a Type I ulcer. After resuscitation the patient is stable. Repeat endoscopy is available. What is usually next?  A. Elective distal gastrectomy by type  B. Repeat therapeutic upper endoscopy  C. Observation alone  D. Immediate truncal vagotomy",
+      "answer": "B. Repeat therapeutic upper endoscopy. Recurrent bleeding generally warrants repeat endoscopic hemostasis. If endoscopic control fails, consider embolization."
+    },
+    {
+      "key": "case-14",
+      "question": "CT shows free contrast extravasation from a prepyloric ulcer with diffuse peritonitis. Resuscitation and broad-spectrum antibiotics have begun. What takes priority?  A. Outpatient test of cure  B. Elective acid studies  C. Wait for the eight-week course of PPI  D. Urgent operative source control",
+      "answer": "D. Urgent operative source control. A free perforation with peritonitis requires urgent intervention. The elective Type III mnemonic does not mandate an antrectomy with vagotomy here."
+    }
+  ]
+}
